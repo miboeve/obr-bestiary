@@ -3,7 +3,7 @@
     {
       "name": "戈霍恩，人造血神",
       "ENG_name": "G'huun, the Artificial Blood God",
-      "source": "自制",
+      "source": "HOMEBREW",
       "size": [
         "G"
       ],
@@ -189,7 +189,7 @@
     {
       "name": "拆解者米斯拉克斯",
       "ENG_name": "Mythrax the Unraveler",
-      "source": "自制",
+      "source": "HOMEBREW",
       "size": [
         "H"
       ],
@@ -375,7 +375,7 @@
     {
       "name": "黑暗幼体",
       "ENG_name": "Dark Young",
-      "source": "自制",
+      "source": "HOMEBREW",
       "size": [
         "L"
       ],
@@ -470,7 +470,7 @@
     {
       "name": "喋喋不休的恐魔",
       "ENG_name": "Gibbering Horror",
-      "source": "自制",
+      "source": "HOMEBREW",
       "size": [
         "L"
       ],
@@ -579,7 +579,7 @@
     {
       "name": "戈霍恩幼体",
       "ENG_name": "Spawn of G'huun",
-      "source": "自制",
+      "source": "HOMEBREW",
       "size": [
         "S"
       ],

@@ -1,0 +1,49 @@
+{
+  "x": [
+    {
+      "id": 1,
+      "c": 1,
+      "n": "G'huun, the Artificial Blood God",
+      "cn": "戈霍恩，人造血神",
+      "s": "HOMEBREW",
+      "u": "g-huun-the-artificial-blood-god"
+    },
+    {
+      "id": 2,
+      "c": 1,
+      "n": "Mythrax the Unraveler",
+      "cn": "拆解者米斯拉克斯",
+      "s": "HOMEBREW",
+      "u": "mythrax-the-unraveler"
+    },
+    {
+      "id": 3,
+      "c": 1,
+      "n": "Dark Young",
+      "cn": "黑暗幼体",
+      "s": "HOMEBREW",
+      "u": "dark-young"
+    },
+    {
+      "id": 4,
+      "c": 1,
+      "n": "Gibbering Horror",
+      "cn": "喋喋不休的恐魔",
+      "s": "HOMEBREW",
+      "u": "gibbering-horror"
+    },
+    {
+      "id": 5,
+      "c": 1,
+      "n": "Spawn of G'huun",
+      "cn": "戈霍恩幼体",
+      "s": "HOMEBREW",
+      "u": "spawn-of-g-huun"
+    }
+  ],
+  "m": {
+    "s": {
+      "HOMEBREW": 9001
+    }
+  }
+}
