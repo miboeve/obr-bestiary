@@ -2334,7 +2334,11 @@
             "紧接火矮人对一个目标造成火焰伤害后触发。感知豁免检定： DC 13。失败： 目标陷入恐慌状态，持续至火矮人的下个回合结束。成功： 目标在 24 小时内免疫科苏斯之怒。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/azer-zealot-of-kossuth.webp"
+      }
     },
     {
       "name": "火矮人监工",
@@ -3265,7 +3269,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3（巢穴内 4）。紧接另一生物的回合结束后，眼魔可以消耗一次使用次数来执行以下动作之一。眼魔在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/beholder-elder-orb.webp"
+      }
     },
     {
       "name": "烈焰之眼眼魔",
@@ -4730,7 +4738,11 @@
             "啵灵蛙执行躲藏动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/bullywug-swampstalker.webp"
+      }
     },
     {
       "name": "啵灵蛙巫医",
@@ -5465,7 +5477,11 @@
             "人马移动至多等于其速度的距离且不引发借机攻击，并可以穿过中型或更小体型生物的空间。每名人马进入其空间的生物都将成为以下效应的目标一次。力量豁免检定： DC 14。失败： 11（{@damage 2d6 + 4}）钝击伤害，且目标陷入倒地状态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/centaur-skirmisher.webp"
+      }
     },
     {
       "name": "人马风暴萨满",
@@ -9748,7 +9764,11 @@
             "触发： 魔鬼能看见的一个生物在其 30尺内开始自己的回合，且该生物能看见魔鬼。响应——感知豁免检定： DC 15，触发该反应的生物。失败： 目标陷入恐慌状态，直至其回合结束。成功： 目标在 24 小时内免疫此魔鬼的骇人凝视。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/chain-devil-inquisitor.webp"
+      }
     },
     {
       "name": "罪魔恐惧勇士",
@@ -11663,7 +11683,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3（巢穴内 4）。紧接另一生物的回合结束后，该巨龙可以消耗一次使用次数来执行以下动作之一。该巨龙在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/elder-blue-dragon.webp"
+      }
     },
     {
       "name": "青壮年蓝龙",
@@ -11899,7 +11923,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3（巢穴内 4）。紧接另一生物的回合结束后，该巨龙可以消耗一次使用次数来执行以下动作之一。该巨龙在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/elder-green-dragon.webp"
+      }
     },
     {
       "name": "青壮年绿龙",
@@ -12110,7 +12138,11 @@
             }
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/young-adult-red-dragon.webp"
+      }
     },
     {
       "name": "长老红龙",
@@ -12332,7 +12364,11 @@
             "体质豁免检定： DC 17，60尺锥状区域内的每个生物。失败： 49（{@damage 11d8}）冷冻伤害。成功： 一半伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/young-adult-white-dragon.webp"
+      }
     },
     {
       "name": "长老白龙",
@@ -13132,7 +13168,11 @@
             "卓尔响应法术触发条件施展炼狱叱喝 Hellish Rebuke（3环版本），使用与施法相同的施法属性。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/drow-demonbinder.webp"
+      }
     },
     {
       "name": "卓尔罗丝恐牙",
@@ -13381,7 +13421,11 @@
             }
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/drow-sergeant-of-lolth.webp"
+      }
     },
     {
       "name": "卓尔罗丝散兵",
@@ -13869,7 +13913,11 @@
             "灰矮人恢复 16（1d10 + 11）点生命值。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/duergar-champion.webp"
+      }
     },
     {
       "name": "灰矮人拉杜格祭司",
@@ -14730,7 +14778,11 @@
             "近战攻击检定： +4，触及 5尺。命中： 5（{@damage 1d6 + 2}）火焰伤害。若目标为生物或可燃物件，其开始燃烧。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/fire-elemental-medium.webp"
+      }
     },
     {
       "name": "巨型火元素",
@@ -16302,7 +16354,11 @@
             "触发： 一个生物或明亮光照源移动至距离尖叫菌 30尺内。响应： 尖叫菌发出 300尺内可闻的尖啸，持续 1分钟或直至尖叫菌死亡。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/zuggtmoy-touched-shrieker.webp"
+      }
     },
     {
       "name": "巨型紫腐菌",
@@ -20840,7 +20896,11 @@
             "弯刀、镶钉皮甲"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/goblin-blackblade.webp"
+      }
     },
     {
       "name": "地精护卫",
@@ -21667,7 +21727,11 @@
             "魔像将一名被其擒抱的中型或更小生物投掷至自身 30尺内一处可见且非空中的空间。敏捷豁免检定： DC 18，被投掷的生物以及目标空间内的每个生物。失败： 13（{@damage 3d8}）钝击伤害，且目标陷入倒地状态。成功： 仅受一半伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/flesh-golem-abomination.webp"
+      }
     },
     {
       "name": "石魔像哨兵",
@@ -23695,7 +23759,11 @@
             "敏捷豁免检定： DC 14，位于 30尺锥状区域内的每个生物。失败： 31（{@damage 9d6}）火焰伤害。成功： 半数伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/half-red-dragon-allosaurus.webp"
+      }
     },
     {
       "name": "半红龙霸王龙",
@@ -26660,7 +26728,11 @@
             "狗头人执行疾走、撤离或躲藏动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/kobold-sneak.webp"
+      }
     },
     {
       "name": "狗头人提亚马特龙祭司",
@@ -28217,7 +28289,11 @@
             "近战或远程攻击检定： +5，触及 5尺或射程 30/120尺。命中： 6（{@damage 1d6 + 3}）穿刺伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/lizardfolk-berserker.webp"
+      }
     },
     {
       "name": "塞斯伊内克的蜥蜴人勇士",
@@ -31676,7 +31752,11 @@
             "感知豁免检定： DC 12，木乃伊 60尺内可见的一名生物。失败： 目标陷入恐慌状态，直至木乃伊的下个回合结束。成功： 目标在 24 小时内免疫该木乃伊的骇人凝视。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/ogre-mummy.webp"
+      }
     },
     {
       "name": "皇家术士木乃伊",
@@ -32363,7 +32443,11 @@
             "纳迦使用施法以施展放逐术 Banishment、侦测思想 Detect Thoughts、任意门 Dimension Door、定身类人 Hold Person（3环版本）或闪电束 Lightning Bolt（4环版本）。直至纳迦的下个回合开始前，它不能再次执行此动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/spirit-naga-ancient.webp"
+      }
     },
     {
       "name": "科什玛梦魇",
@@ -32935,7 +33019,11 @@
             "食人魔发动一次标枪攻击。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/ogre-chieftain.webp"
+      }
     },
     {
       "name": "食人魔大地萨满",
@@ -33185,7 +33273,11 @@
             "巨棒、标枪（3）、环甲"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/ogre-warhulk.webp"
+      }
     },
     {
       "name": "食人魔碎颅者",
@@ -33716,7 +33808,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3。紧接另一生物的回合结束后，恶鬼可以消耗一次使用次数来执行以下动作之一。恶鬼在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/oni-lord.webp"
+      }
     },
     {
       "name": "山姥恶鬼",
@@ -34129,7 +34225,11 @@
             "近战攻击检定： +5，触及 5尺。命中： 16（{@damage 3d8 + 3}）强酸伤害。目标穿戴的非魔法护甲所提供的 AC 承受 -1 减值。若该减值使其 AC 降至 10，则该护甲被摧毁。对该护甲施展修复术 Mending 可以移除此减值。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/gray-ooze-monstrous.webp"
+      }
     },
     {
       "name": "巨化赭冻怪",
@@ -34407,7 +34507,11 @@
             "该兽人执行疾走、撤离或躲藏动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/orc-brigand.webp"
+      }
     },
     {
       "name": "兽人勇士",
@@ -36730,7 +36834,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3。紧接另一生物的回合结束后，该罗刹可以消耗一次使用次数来执行以下动作之一。该罗刹在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/rakshasa-maharajah.webp"
+      }
     },
     {
       "name": "罗刹纳兹塔鲁恩",
@@ -37314,7 +37422,11 @@
             "如果该鹏鸟擒抱了一名生物，该鹏鸟可飞行至多等于其飞行速度一半的距离且不会引发借机攻击，随后松爪丢下该生物。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/roc-young.webp"
+      }
     },
     {
       "name": "高等石绳怪",
@@ -38107,7 +38219,11 @@
             "该鲨华鱼人执行躲藏动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/sahuagin-hunter.webp"
+      }
     },
     {
       "name": "鲨华鱼人劫掠者",
@@ -38665,7 +38781,11 @@
             "力量豁免检定： DC 13，该火蜥蜴 10尺内一个它能看见的中型或更小体型的生物。失败： 5（{@damage 1d6 + 2}）钝击伤害外加 3（{@damage 1d6}）火焰伤害。目标陷入受擒状态（挣脱 DC 13），且在擒抱结束前陷入束缚状态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/salamander-flame-brother.webp"
+      }
     },
     {
       "name": "火蜥蜴贵族",
@@ -40580,7 +40700,11 @@
             }
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/dragon-skeleton-ancient.webp"
+      }
     },
     {
       "name": "成年龙骷髅",
@@ -41314,7 +41438,11 @@
             "骨棒、标枪（3）、盾牌"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/lizardfolk-skeleton.webp"
+      }
     },
     {
       "name": "食人魔骷髅",
@@ -47591,7 +47719,11 @@
             "近战攻击检定： +5，触及 5尺。命中： 6（{@damage 1d6 + 3}）穿刺伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/dire-rat.webp"
+      }
     },
     {
       "name": "巨型猎蝽",
@@ -47822,7 +47954,11 @@
             "近战攻击检定： +5，触及 15尺。命中： 若目标为中型或更小体型生物，牛蛙将目标朝自己直线拉近 10尺。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/giant-bullfrog.webp"
+      }
     },
     {
       "name": "巨型蚓螈",
@@ -48020,7 +48156,11 @@
             "敏捷豁免检定： DC 14，一名被螳螂擒抱的生物。失败： 15（{@damage 2d10 + 4}）穿刺伤害。成功： 伤害减半。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/giant-praying-mantis.webp"
+      }
     },
     {
       "name": "巨蛞蝓",
@@ -48211,7 +48351,11 @@
             "远程攻击检定： +6，射程 20/60尺。命中： 9（{@damage 2d8}）毒素伤害，且目标陷入中毒状态直到眼镜蛇的下个回合结束。中毒期间，该生物同时陷入目盲状态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/giant-spitting-cobra.webp"
+      }
     },
     {
       "name": "巨型捕鸟蛛",
@@ -48589,7 +48733,11 @@
             "若哈托里在单一回合内受到来自其体内生物的 20 点或更多伤害，则哈托里必须在该回合结束时通过一次 DC 16 的体质豁免检定，否则会吐出所有被吞咽的生物，每个生物坠落在哈托里 5尺内的一处空间并陷入倒地状态。若哈托里死亡，任何被吞咽的生物不再处于束缚状态，并可消耗 15尺移动力从尸体中逃出，出来时陷入倒地状态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/hatori.webp"
+      }
     },
     {
       "name": "怪巨蜈蚣",
@@ -48781,7 +48929,11 @@
             "近战攻击检定： +8，触及 5尺。命中： 14（{@damage 2d8 + 5}）穿刺伤害外加 16（{@damage 3d10}）毒素伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/monstrous-scorpion.webp"
+      }
     },
     {
       "name": "怪巨蜘蛛",
@@ -50230,7 +50382,11 @@
       ],
       "legendaryHeader": [
         "传奇动作次数：3。紧接另一生物的回合结束后，该恐怖领主可以消耗一次使用次数来执行以下动作之一。该恐怖领主在其每个回合开始时恢复所有已消耗的使用次数。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/dread-lord-of-bane.webp"
+      }
     },
     {
       "name": "神圣诡术师",
@@ -51317,7 +51473,11 @@
             "轻弩、长剑、鳞甲"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/sergeant.webp"
+      }
     },
     {
       "name": "影拳新徒",
@@ -52005,7 +52165,11 @@
             "该散兵执行疾走或撤离动作。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/MME1/skirmisher-elite.webp"
+      }
     },
     {
       "name": "风暴祭司",

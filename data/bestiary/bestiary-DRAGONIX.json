@@ -1725,7 +1725,11 @@
             "阿凡克水怪用尾巴猛击地面，掀起一道超自然力场波。在源自阿凡克水怪的 15尺立方区域内的每个生物都必须进行一次 DC 15 的体质豁免。豁免失败者将受到 18（{@damage 4d8}）力场伤害，并被推离阿凡克水怪 10尺。豁免成功则伤害减半，且不会被推动。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/afanc-alpha.webp"
+      }
     },
     {
       "name": "恐怖阿凡克水怪",
@@ -4210,7 +4214,11 @@
             "坎卜斯开启或停止敲响身上的铃铛与锁链。在铃链作响期间，任何在距离坎卜斯 60尺内开始其回合且能听到坎卜斯声音的生物，都必须成功通过一次 DC 14 感知豁免检定，否则对坎卜斯陷入恐慌，直至其下一回合开始。以此方式陷入恐慌期间，该生物同时陷入麻痹。如果目标豁免成功，则该目标在接下来的 24 小时内免疫该坎卜斯的铃链交鸣。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/krampus.webp"
+      }
     },
     {
       "name": "长老坎卜斯",
@@ -4673,7 +4681,11 @@
             "库尔松吹响号角，在 60尺锥状区域内迸发出一股远在 600尺外都清晰可闻的雷鸣轰响。锥状区域内的每个生物都必须成功通过一次 DC 16 体质豁免检定。豁免失败时，生物受到 31（{@damage 7d8}）雷鸣伤害，陷入耳聋 1 分钟，并陷入震慑直至库尔松的下一回合结束。豁免成功时，生物受到一半伤害，且不会陷入耳聋或震慑。此外，库尔松 60尺内每个能听到库尔松声音的盟友魔鬼在接下来 1 分钟内为抵抗被魅惑和恐慌而作的豁免检定具有优势。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/kurson.webp"
+      }
     },
     {
       "name": "库尔松将军",
@@ -5255,7 +5267,11 @@
             "延迟爆裂火球 delayed blast fireball、解除魔法 dispel magic、恐惧术 fear、火墙术 wall of fire"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/ronove-greater.webp"
+      }
     },
     {
       "name": "地狱侯爵罗诺威",
@@ -7147,7 +7163,11 @@
             }
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/infernal-young-bronze-dragon.webp"
+      }
     },
     {
       "name": "炼狱成年青铜龙",
@@ -8241,7 +8261,11 @@
             "当距离该龙兽 5尺内的一个生物以近战攻击命中它，且该龙兽的“电流涌动”处于可用状态时，该龙兽立即使用电流涌动。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/brine-drake-young.webp"
+      }
     },
     {
       "name": "成年盐水龙兽",
@@ -9404,7 +9428,11 @@
             "龙兽在 15尺立方区域内喷吐毒气。该区域内的每个生物都必须进行一次 DC 12 的体质豁免。豁免失败时，生物受到 14（{@damage 4d6}）毒素伤害，并陷入中毒 1 分钟。以此中毒的生物无需进行豁免即承受法术困惑术的效应。龙兽无需专注来维持该效应。生物可以在其每个回合结束时重复该豁免，成功则结束其身上的该效应。豁免成功时，生物受到半数伤害且不会中毒。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/forest-drake-young.webp"
+      }
     },
     {
       "name": "成年森林龙兽",
@@ -10536,7 +10564,11 @@
             "该龙兽从自身喷出覆盖一处 15尺立方区域的灰烬、硫磺与炽白余烬。该区域内的每个生物都必须进行一次 DC 13 的体质豁免。豁免失败时，生物受到 17（{@damage 5d6}）火焰伤害并中毒 1 分钟。中毒生物在其每个回合都会耗费其动作剧烈咳嗽、踉跄不稳。生物可以在其每个回合结束时重复该豁免，成功则结束其身上的该效应。无需呼吸或免疫火焰或毒素的生物在此豁免中自动成功。豁免成功时，生物受到半数伤害且不会中毒。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/mountain-drake-young.webp"
+      }
     },
     {
       "name": "成年山地龙兽",
@@ -10907,7 +10939,11 @@
             "该龙兽从自身喷出覆盖一处 15尺立方区域的强酸蒸汽。该区域内的每个生物都必须进行一次 DC 13 的敏捷豁免，豁免失败受到 18（{@damage 4d8}）强酸伤害，豁免成功则受到半数伤害。正被该龙兽擒抱的生物在此豁免中具有劣势。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/swamp-drake-young.webp"
+      }
     },
     {
       "name": "成年沼泽龙兽",
@@ -11280,7 +11316,11 @@
             "该龙兽从自身喷出覆盖一处 15尺立方区域的凛冽冻气云团。该区域内的每个生物都必须进行一次 DC 13 的体质豁免。豁免失败时，目标受到 17（{@damage 5d6}）冷冻伤害且无法使用反应，其速度减半，且在其回合内不能发动超过一次攻击。此外，目标在其回合内只能采取一个动作或一个附赠动作，而不能同时采取两者。这些效应持续 1 分钟。目标可以在其每个回合结束时重复该豁免，成功则结束其身上的该效应。豁免成功时，目标受到半数伤害且无额外效应。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/tundra-drake-young.webp"
+      }
     },
     {
       "name": "成年冻原龙兽",
@@ -12135,7 +12175,11 @@
             "若古尔兽人 30尺内一个可见盟友受到 7 点或更少的伤害，且该伤害会使其生命值降至 0，则该盟友改为生命值降至 1。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/ghourling-shaman.webp"
+      }
     },
     {
       "name": "古尔兽人战酋",
@@ -12802,7 +12846,11 @@
             }
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/forest-giant.webp"
+      }
     },
     {
       "name": "森林巨人萨满",
@@ -13485,7 +13533,11 @@
             "当位于巨人 5尺内的一个生物用近战攻击命中巨人，且巨人的电流奔涌可用时，巨人使用电流奔涌。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/swamp-giant.webp"
+      }
     },
     {
       "name": "沼泽巨人巫医",
@@ -22312,7 +22364,11 @@
       ],
       "legendaryHeader": [
         "炼狱斯芬克斯拥有 3 个传奇动作，可从下列选项中选择使用。每次只能执行一个传奇动作选项，且只能在另一生物的回合结束时执行。炼狱斯芬克斯在其回合开始时重获已消耗的传奇动作。"
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/infernal-gynosphinx.webp"
+      }
     },
     {
       "name": "炼狱男面斯芬克斯",
@@ -23649,7 +23705,11 @@
             "卡拉孔科洛斯向其 30尺内一个它可见的生物提出一道谜语。若目标能听见并理解卡拉孔科洛斯的话语，则目标必须成功通过一次 DC 13 智力、感知或魅力豁免（由目标自选）。豁免失败时，目标未能答对谜语，卡拉孔科洛斯对该目标进行的攻击检定具有优势，持续 1 分钟，或直至卡拉孔科洛斯对另一目标使用出谜、陷入失能或死亡。豁免成功时，目标成功答出谜语，卡拉孔科洛斯必须进行一次 DC 13 感知豁免。若豁免失败，卡拉孔科洛斯承受法术困惑术 confusion的效应。该效应持续 1 分钟。卡拉孔科洛斯可在其每个回合结束时进行一次豁免检定，成功则终止其身上的该效应。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/karakoncolos.webp"
+      }
     },
     {
       "name": "长老卡拉孔科洛斯",
@@ -27815,7 +27875,11 @@
             "赛壬获得 40尺的飞行速度，持续至本回合结束。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/siren.webp"
+      }
     },
     {
       "name": "赛壬女巫",
@@ -28311,7 +28375,11 @@
             "塔拉斯卡巨兽在 30尺立方区域内呼出剧毒烟雾。该区域内的每个生物都必须进行一次 DC 17 的体质豁免。豁免失败时，生物受到 35（{@damage 10d6}）毒素伤害并陷入中毒，持续 1 分钟。以此方式中毒的生物同时陷入失能。生物可以在每个其自身回合结束时重复该豁免，豁免成功则结束其身上的该效应。豁免成功时，生物受到半数伤害且不会陷入中毒。正被塔拉斯卡巨兽擒抱的生物进行此豁免检定时具有劣势。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/tarasca-elder.webp"
+      }
     },
     {
       "name": "远古塔拉斯卡巨兽",
@@ -29488,7 +29556,11 @@
             "弗莱卡拉卡斯变形为混合吸血蝠形态，或变回其真实形态。除体型和速度外，它在每种形态下的游戏数据均相同。它着装或携带的任何装备都不会随之转化。若它死亡，则会变回真实形态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/owlbear-vrykolakas.webp"
+      }
     },
     {
       "name": "石绳怪弗莱卡拉卡斯",
@@ -30266,7 +30338,11 @@
             "兹布拉托夜魔以魔法变形为一名中型类人，或变回其真实形态，同时保留其游戏数据。若兹布拉托夜魔的生命值降至 0，或其用一个附赠动作主动结束变形，该变形即告结束。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/zburator.webp"
+      }
     },
     {
       "name": "兹布拉托头领",
@@ -31906,7 +31982,11 @@
             "近战武器攻击： 命中 {@hit 4}，触及 5尺，单一目标。命中： 4（{@damage 1d4 + 2}）钝击伤害。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/ironclad-beetle-giant.webp"
+      }
     },
     {
       "name": "巨怪级铁甲虫",
@@ -32135,7 +32215,11 @@
             "近战武器攻击： 命中 {@hit 5}，触及 5尺，单一生物。命中： 10（{@damage 2d6 + 3}）穿刺伤害，且目标必须进行一次 DC 12 的体质豁免，豁免失败则受到 9（{@damage 2d8}）毒素伤害，豁免成功则伤害减半。若该毒素伤害将目标的生命值降至 0，则目标伤势稳定但陷入中毒状态 1 小时（即使恢复生命值后依然如此），并且在以此方式中毒期间陷入麻痹状态。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/jumping-spider-monstrous.webp"
+      }
     },
     {
       "name": "豹海豹",
@@ -32289,7 +32373,11 @@
             "近战武器攻击： 命中 {@hit 6}，触及 10尺，单一未被巨豹海豹擒抱的目标。命中： 8（{@damage 1d8 + 4}）钝击伤害。若目标是生物，则其必须成功通过一次 DC 14 的力量豁免，否则应声倒地。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/leopard-seal-giant.webp"
+      }
     },
     {
       "name": "巨雀尾螳螂虾",
@@ -32505,7 +32593,11 @@
             "一条泰坦巨蟒正在袭击一头板齿犀。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/phase-spider-elder.webp"
+      }
     },
     {
       "name": "巨犀（板齿犀）",
@@ -33483,7 +33575,11 @@
             "驯兽师施展猎人印记 hunter's mark，使用感知作为施法属性。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/beast-master.webp"
+      }
     },
     {
       "name": "精英驯兽师",
@@ -35349,7 +35445,11 @@
             "11（施展 法师护甲 时 14）"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/geomancer.webp"
+      }
     },
     {
       "name": "长老地脉术士",
@@ -37924,7 +38024,11 @@
             "以寒霜法师 120尺内一点为中心、半径 20尺内的地面瞬间迸发出参差锋利的冰棱与寒霜。在持续时间内，该区域变为困难地形。每当一个生物移入该区域或在区域内移动时，每移动 5尺便受到 2（{@damage 1d4}）穿刺伤害和 2（{@damage 1d4}）冷冻伤害。当寒霜法师再次使用此巢穴动作，或当寒霜法师死亡或陷入失能时，这些参差的冰棱与寒霜随之消失。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/frost-mage.webp"
+      }
     },
     {
       "name": "长老寒霜法师",
@@ -38606,7 +38710,11 @@
             "浓烟充满以烈焰士 120尺内一点为中心、半径 20尺的球状区域。该球状区域为重度遮蔽。处于浓烟球体内的生物无法呼吸。风可以吹散这团烟云。它持续至烈焰士再次使用此巢穴动作、陷入失能或死亡为止。"
           ]
         }
-      ]
+      ],
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/miboeve/obr-bestiary/main/img/tokens/DRAGONIX/pyromancer.webp"
+      }
     },
     {
       "name": "长老烈焰士",

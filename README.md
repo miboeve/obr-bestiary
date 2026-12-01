@@ -12,6 +12,7 @@ data/bestiary/bestiary-MME1.json               《怪物图鉴扩展 I》5.5e（
 dragonix_monsters.json / mme1_monsters.json    两份单文件合集（可走 URL 订阅）
 tools/build_library.py                         重新生成索引与数据文件
 archive/uldur_bosses.json                      奥迪尔首领 5 只（已移出库，仅留底）
+img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（256×256）
 ```
 
 内含 **814 只**，两个来源：
@@ -81,3 +82,5 @@ https://raw.githubusercontent.com/miboeve/obr-bestiary/main/mme1_monsters.json
 - 渲染器会把 `entries` 数组用空格拼成一整段，需要分段就拆成多条 entry
 - 行内标签用 `{@hit 12}` / `{@damage 3d6}`，但 **DC 写纯文本**（`DC 18`）——
   这套渲染器会把 `{@dc 18}` 的「DC」吃掉
+- token 图用 `"tokenHref": { "type": "external", "url": "…" }` 绑定；
+  缺这个字段时插件用统一的灰占位图（`monster-placeholder.svg`）
