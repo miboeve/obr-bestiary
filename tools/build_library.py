@@ -22,6 +22,7 @@ import unicodedata
 # 2026-12-01：奥迪尔 5 只（HOMEBREW）已按用户要求移出库，源文件挪到 archive/
 SOURCES = [
     ("DRAGONIX", "dragonix_monsters.json", 9002),
+    ("MME1", "mme1_monsters.json", 9003),
 ]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

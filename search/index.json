@@ -2543,11 +2543,3980 @@
       "cn": "传奇毒术师",
       "s": "DRAGONIX",
       "u": "toximancer-legendary"
+    },
+    {
+      "id": 319,
+      "c": 1,
+      "n": "Aarakocra Brave",
+      "cn": "鸟羽人勇士",
+      "s": "MME1",
+      "u": "aarakocra-brave"
+    },
+    {
+      "id": 320,
+      "c": 1,
+      "n": "Aarakocra Scout",
+      "cn": "鸟羽人斥候",
+      "s": "MME1",
+      "u": "aarakocra-scout"
+    },
+    {
+      "id": 321,
+      "c": 1,
+      "n": "Aarakocra Talon of Syranita",
+      "cn": "鸟羽人希兰妮塔之爪",
+      "s": "MME1",
+      "u": "aarakocra-talon-of-syranita"
+    },
+    {
+      "id": 322,
+      "c": 1,
+      "n": "Aboleth Overseer",
+      "cn": "底栖魔鱼督军",
+      "s": "MME1",
+      "u": "aboleth-overseer"
+    },
+    {
+      "id": 323,
+      "c": 1,
+      "n": "Aboleth Slime Lord",
+      "cn": "底栖魔鱼软泥领主",
+      "s": "MME1",
+      "u": "aboleth-slime-lord"
+    },
+    {
+      "id": 324,
+      "c": 1,
+      "n": "Skum",
+      "cn": "鱼魔怪",
+      "s": "MME1",
+      "u": "skum"
+    },
+    {
+      "id": 325,
+      "c": 1,
+      "n": "Skum Beast",
+      "cn": "鱼魔怪野兽",
+      "s": "MME1",
+      "u": "skum-beast"
+    },
+    {
+      "id": 326,
+      "c": 1,
+      "n": "Skum Giant",
+      "cn": "鱼魔怪巨人",
+      "s": "MME1",
+      "u": "skum-giant"
+    },
+    {
+      "id": 327,
+      "c": 1,
+      "n": "Skum Hulk",
+      "cn": "鱼魔怪巨汉",
+      "s": "MME1",
+      "u": "skum-hulk"
+    },
+    {
+      "id": 328,
+      "c": 1,
+      "n": "Deva, Shaytan",
+      "cn": "沙坦天神使徒",
+      "s": "MME1",
+      "u": "deva-shaytan"
+    },
+    {
+      "id": 329,
+      "c": 1,
+      "n": "Planetar, Shaytan",
+      "cn": "沙坦星天神使",
+      "s": "MME1",
+      "u": "planetar-shaytan"
+    },
+    {
+      "id": 330,
+      "c": 1,
+      "n": "Solar, Shaytan",
+      "cn": "沙坦炽天神侍",
+      "s": "MME1",
+      "u": "solar-shaytan"
+    },
+    {
+      "id": 331,
+      "c": 1,
+      "n": "Animated Iron Statue",
+      "cn": "活化铁像",
+      "s": "MME1",
+      "u": "animated-iron-statue"
+    },
+    {
+      "id": 332,
+      "c": 1,
+      "n": "Animated Iron Statue, Large",
+      "cn": "大型活化铁像",
+      "s": "MME1",
+      "u": "animated-iron-statue-large"
+    },
+    {
+      "id": 333,
+      "c": 1,
+      "n": "Animated Stone Statue",
+      "cn": "活化石像",
+      "s": "MME1",
+      "u": "animated-stone-statue"
+    },
+    {
+      "id": 334,
+      "c": 1,
+      "n": "Animated Stone Statue, Large",
+      "cn": "大型活化石像",
+      "s": "MME1",
+      "u": "animated-stone-statue-large"
+    },
+    {
+      "id": 335,
+      "c": 1,
+      "n": "Animated Wood Statue",
+      "cn": "活化木像",
+      "s": "MME1",
+      "u": "animated-wood-statue"
+    },
+    {
+      "id": 336,
+      "c": 1,
+      "n": "Animated Wood Statue, Large",
+      "cn": "大型活化木像",
+      "s": "MME1",
+      "u": "animated-wood-statue-large"
+    },
+    {
+      "id": 337,
+      "c": 1,
+      "n": "Ankheg Broodling",
+      "cn": "掘地虫幼体",
+      "s": "MME1",
+      "u": "ankheg-broodling"
+    },
+    {
+      "id": 338,
+      "c": 1,
+      "n": "Ankheg Brood Queen",
+      "cn": "掘地虫巢后",
+      "s": "MME1",
+      "u": "ankheg-brood-queen"
+    },
+    {
+      "id": 339,
+      "c": 1,
+      "n": "Ankheg Soldier",
+      "cn": "掘地虫兵虫",
+      "s": "MME1",
+      "u": "ankheg-soldier"
+    },
+    {
+      "id": 340,
+      "c": 1,
+      "n": "Azer Commoner",
+      "cn": "火矮人平民",
+      "s": "MME1",
+      "u": "azer-commoner"
+    },
+    {
+      "id": 341,
+      "c": 1,
+      "n": "Azer Keeper of the Flame",
+      "cn": "火矮人火焰守护者",
+      "s": "MME1",
+      "u": "azer-keeper-of-the-flame"
+    },
+    {
+      "id": 342,
+      "c": 1,
+      "n": "Azer Zealot of Kossuth",
+      "cn": "火矮人科苏斯狂热者",
+      "s": "MME1",
+      "u": "azer-zealot-of-kossuth"
+    },
+    {
+      "id": 343,
+      "c": 1,
+      "n": "Azer Taskmaster",
+      "cn": "火矮人监工",
+      "s": "MME1",
+      "u": "azer-taskmaster"
+    },
+    {
+      "id": 344,
+      "c": 1,
+      "n": "Banshee, Greater",
+      "cn": "高等报丧女妖",
+      "s": "MME1",
+      "u": "banshee-greater"
+    },
+    {
+      "id": 345,
+      "c": 1,
+      "n": "Banshee, Ancient",
+      "cn": "远古报丧女妖",
+      "s": "MME1",
+      "u": "banshee-ancient"
+    },
+    {
+      "id": 346,
+      "c": 1,
+      "n": "Basilisk, Greater",
+      "cn": "高等石化蜥蜴",
+      "s": "MME1",
+      "u": "basilisk-greater"
+    },
+    {
+      "id": 347,
+      "c": 1,
+      "n": "Behir, Ancient",
+      "cn": "远古青足龙蛇",
+      "s": "MME1",
+      "u": "behir-ancient"
+    },
+    {
+      "id": 348,
+      "c": 1,
+      "n": "Behir, Young",
+      "cn": "幼年青足龙蛇",
+      "s": "MME1",
+      "u": "behir-young"
+    },
+    {
+      "id": 349,
+      "c": 1,
+      "n": "Beholder, Elder Orb",
+      "cn": "长老眼魔",
+      "s": "MME1",
+      "u": "beholder-elder-orb"
+    },
+    {
+      "id": 350,
+      "c": 1,
+      "n": "Beholder, Eye of Flame",
+      "cn": "烈焰之眼眼魔",
+      "s": "MME1",
+      "u": "beholder-eye-of-flame"
+    },
+    {
+      "id": 351,
+      "c": 1,
+      "n": "Beholder, Eye of Frost",
+      "cn": "寒霜之眼眼魔",
+      "s": "MME1",
+      "u": "beholder-eye-of-frost"
+    },
+    {
+      "id": 352,
+      "c": 1,
+      "n": "Beholder, Ultimate Tyrant",
+      "cn": "终极暴君眼魔",
+      "s": "MME1",
+      "u": "beholder-ultimate-tyrant"
+    },
+    {
+      "id": 353,
+      "c": 1,
+      "n": "Ancient Blight",
+      "cn": "远古枯萎怪",
+      "s": "MME1",
+      "u": "ancient-blight"
+    },
+    {
+      "id": 354,
+      "c": 1,
+      "n": "Bugbear Bruiser",
+      "cn": "熊地精打手",
+      "s": "MME1",
+      "u": "bugbear-bruiser"
+    },
+    {
+      "id": 355,
+      "c": 1,
+      "n": "Bugbear Champion of Hruggek",
+      "cn": "赫鲁格克的熊地精勇士",
+      "s": "MME1",
+      "u": "bugbear-champion-of-hruggek"
+    },
+    {
+      "id": 356,
+      "c": 1,
+      "n": "Bugbear Footpad",
+      "cn": "熊地精拦路贼",
+      "s": "MME1",
+      "u": "bugbear-footpad"
+    },
+    {
+      "id": 357,
+      "c": 1,
+      "n": "Bugbear Marauder",
+      "cn": "熊地精掠夺者",
+      "s": "MME1",
+      "u": "bugbear-marauder"
+    },
+    {
+      "id": 358,
+      "c": 1,
+      "n": "Bugbear War Priest of Hruggek",
+      "cn": "赫鲁格克的熊地精战争牧师",
+      "s": "MME1",
+      "u": "bugbear-war-priest-of-hruggek"
+    },
+    {
+      "id": 359,
+      "c": 1,
+      "n": "Greater Bulette",
+      "cn": "高等鲨蜥",
+      "s": "MME1",
+      "u": "greater-bulette"
+    },
+    {
+      "id": 360,
+      "c": 1,
+      "n": "Bullywug Brute",
+      "cn": "啵灵蛙蛮兵",
+      "s": "MME1",
+      "u": "bullywug-brute"
+    },
+    {
+      "id": 361,
+      "c": 1,
+      "n": "Bullywug Chieftain",
+      "cn": "啵灵蛙酋长",
+      "s": "MME1",
+      "u": "bullywug-chieftain"
+    },
+    {
+      "id": 362,
+      "c": 1,
+      "n": "Bullywug Swampstalker",
+      "cn": "啵灵蛙沼泽潜行者",
+      "s": "MME1",
+      "u": "bullywug-swampstalker"
+    },
+    {
+      "id": 363,
+      "c": 1,
+      "n": "Bullywug Witch Doctor",
+      "cn": "啵灵蛙巫医",
+      "s": "MME1",
+      "u": "bullywug-witch-doctor"
+    },
+    {
+      "id": 364,
+      "c": 1,
+      "n": "Cambion Hell Knight",
+      "cn": "坎比翁地狱骑士",
+      "s": "MME1",
+      "u": "cambion-hell-knight"
+    },
+    {
+      "id": 365,
+      "c": 1,
+      "n": "Cambion Trickster",
+      "cn": "坎比翁诡术师",
+      "s": "MME1",
+      "u": "cambion-trickster"
+    },
+    {
+      "id": 366,
+      "c": 1,
+      "n": "Cambion Warlock of the Fiend",
+      "cn": "坎比翁邪魔邪术师",
+      "s": "MME1",
+      "u": "cambion-warlock-of-the-fiend"
+    },
+    {
+      "id": 367,
+      "c": 1,
+      "n": "Enormous Carrion Crawler",
+      "cn": "巨型食腐虫",
+      "s": "MME1",
+      "u": "enormous-carrion-crawler"
+    },
+    {
+      "id": 368,
+      "c": 1,
+      "n": "Centaur Champion",
+      "cn": "人马勇士",
+      "s": "MME1",
+      "u": "centaur-champion"
+    },
+    {
+      "id": 369,
+      "c": 1,
+      "n": "Centaur Skirmisher",
+      "cn": "人马游击手",
+      "s": "MME1",
+      "u": "centaur-skirmisher"
+    },
+    {
+      "id": 370,
+      "c": 1,
+      "n": "Centaur Storm Shaman",
+      "cn": "人马风暴萨满",
+      "s": "MME1",
+      "u": "centaur-storm-shaman"
+    },
+    {
+      "id": 371,
+      "c": 1,
+      "n": "Ancient Chimera",
+      "cn": "远古奇美拉",
+      "s": "MME1",
+      "u": "ancient-chimera"
+    },
+    {
+      "id": 372,
+      "c": 1,
+      "n": "Ankhimera",
+      "cn": "掘地奇美拉",
+      "s": "MME1",
+      "u": "ankhimera"
+    },
+    {
+      "id": 373,
+      "c": 1,
+      "n": "Gorgimera",
+      "cn": "魔牛奇美拉",
+      "s": "MME1",
+      "u": "gorgimera"
+    },
+    {
+      "id": 374,
+      "c": 1,
+      "n": "Mantimera",
+      "cn": "蝎尾奇美拉",
+      "s": "MME1",
+      "u": "mantimera"
+    },
+    {
+      "id": 375,
+      "c": 1,
+      "n": "Chuul Juggernaut",
+      "cn": "甲伏怪巨兽",
+      "s": "MME1",
+      "u": "chuul-juggernaut"
+    },
+    {
+      "id": 376,
+      "c": 1,
+      "n": "Uchuulon (Slime Chuul)",
+      "cn": "乌丘伦（粘液甲伏怪）",
+      "s": "MME1",
+      "u": "uchuulon-slime-chuul"
+    },
+    {
+      "id": 377,
+      "c": 1,
+      "n": "Cloaker Lord",
+      "cn": "斗篷怪领主",
+      "s": "MME1",
+      "u": "cloaker-lord"
+    },
+    {
+      "id": 378,
+      "c": 1,
+      "n": "Shadow Cloaker",
+      "cn": "暗影斗篷怪",
+      "s": "MME1",
+      "u": "shadow-cloaker"
+    },
+    {
+      "id": 379,
+      "c": 1,
+      "n": "Greater Cockatrice",
+      "cn": "高等蛇鸡",
+      "s": "MME1",
+      "u": "greater-cockatrice"
+    },
+    {
+      "id": 380,
+      "c": 1,
+      "n": "Greater Couatl",
+      "cn": "高等羽蛇",
+      "s": "MME1",
+      "u": "greater-couatl"
+    },
+    {
+      "id": 381,
+      "c": 1,
+      "n": "Ghastly Claw",
+      "cn": "妖鬼之爪",
+      "s": "MME1",
+      "u": "ghastly-claw"
+    },
+    {
+      "id": 382,
+      "c": 1,
+      "n": "Swarm of Crawling Claws",
+      "cn": "蠕行之爪集群",
+      "s": "MME1",
+      "u": "swarm-of-crawling-claws"
+    },
+    {
+      "id": 383,
+      "c": 1,
+      "n": "Cyclops Berserker",
+      "cn": "独眼巨人狂战士",
+      "s": "MME1",
+      "u": "cyclops-berserker"
+    },
+    {
+      "id": 384,
+      "c": 1,
+      "n": "Cyclops Storm Sorcerer",
+      "cn": "独眼巨人风暴术士",
+      "s": "MME1",
+      "u": "cyclops-storm-sorcerer"
+    },
+    {
+      "id": 385,
+      "c": 1,
+      "n": "Cyclops Warlock of the Archfey",
+      "cn": "独眼巨人至高妖精魔契师",
+      "s": "MME1",
+      "u": "cyclops-warlock-of-the-archfey"
+    },
+    {
+      "id": 386,
+      "c": 1,
+      "n": "Cyclopskin",
+      "cn": "独眼巨裔",
+      "s": "MME1",
+      "u": "cyclopskin"
+    },
+    {
+      "id": 387,
+      "c": 1,
+      "n": "Mindmantle",
+      "cn": "心幕魔兽",
+      "s": "MME1",
+      "u": "mindmantle"
+    },
+    {
+      "id": 388,
+      "c": 1,
+      "n": "Death Knight, Legendary",
+      "cn": "传奇死亡骑士",
+      "s": "MME1",
+      "u": "death-knight-legendary"
+    },
+    {
+      "id": 389,
+      "c": 1,
+      "n": "Balor Lord",
+      "cn": "炎魔领主",
+      "s": "MME1",
+      "u": "balor-lord"
+    },
+    {
+      "id": 390,
+      "c": 1,
+      "n": "Barlgura Abductor",
+      "cn": "恶猿魔劫持者",
+      "s": "MME1",
+      "u": "barlgura-abductor"
+    },
+    {
+      "id": 391,
+      "c": 1,
+      "n": "Barlgura Pack Lord",
+      "cn": "恶猿魔群主",
+      "s": "MME1",
+      "u": "barlgura-pack-lord"
+    },
+    {
+      "id": 392,
+      "c": 1,
+      "n": "Chasme Tormentor",
+      "cn": "喀嘶魔折磨者",
+      "s": "MME1",
+      "u": "chasme-tormentor"
+    },
+    {
+      "id": 393,
+      "c": 1,
+      "n": "Glabrezu Deceiver",
+      "cn": "迷诱魔欺诈者",
+      "s": "MME1",
+      "u": "glabrezu-deceiver"
+    },
+    {
+      "id": 394,
+      "c": 1,
+      "n": "Goristro Juggernaut",
+      "cn": "巨牛魔主宰",
+      "s": "MME1",
+      "u": "goristro-juggernaut"
+    },
+    {
+      "id": 395,
+      "c": 1,
+      "n": "Hezrou Pack Lord",
+      "cn": "狂蟾魔群主",
+      "s": "MME1",
+      "u": "hezrou-pack-lord"
+    },
+    {
+      "id": 396,
+      "c": 1,
+      "n": "Immolith",
+      "cn": "焚骨魔",
+      "s": "MME1",
+      "u": "immolith"
+    },
+    {
+      "id": 397,
+      "c": 1,
+      "n": "Marilith General",
+      "cn": "六臂蛇魔将军",
+      "s": "MME1",
+      "u": "marilith-general"
+    },
+    {
+      "id": 398,
+      "c": 1,
+      "n": "Nalfeshnee Warlord",
+      "cn": "判魂魔督军",
+      "s": "MME1",
+      "u": "nalfeshnee-warlord"
+    },
+    {
+      "id": 399,
+      "c": 1,
+      "n": "Shadow Demon, Greater",
+      "cn": "高等影魔",
+      "s": "MME1",
+      "u": "shadow-demon-greater"
+    },
+    {
+      "id": 400,
+      "c": 1,
+      "n": "Vrock, Greater",
+      "cn": "高等鹫魔",
+      "s": "MME1",
+      "u": "vrock-greater"
+    },
+    {
+      "id": 401,
+      "c": 1,
+      "n": "Yochlol Handmaiden of Lolth",
+      "cn": "罗丝的蜡融妖侍女",
+      "s": "MME1",
+      "u": "yochlol-handmaiden-of-lolth"
+    },
+    {
+      "id": 402,
+      "c": 1,
+      "n": "Barbed Devil Captain",
+      "cn": "猬魔队长",
+      "s": "MME1",
+      "u": "barbed-devil-captain"
+    },
+    {
+      "id": 403,
+      "c": 1,
+      "n": "Bearded Devil Enforcer",
+      "cn": "须魔执行者",
+      "s": "MME1",
+      "u": "bearded-devil-enforcer"
+    },
+    {
+      "id": 404,
+      "c": 1,
+      "n": "Bone Devil Taskmaster",
+      "cn": "骨魔监工",
+      "s": "MME1",
+      "u": "bone-devil-taskmaster"
+    },
+    {
+      "id": 405,
+      "c": 1,
+      "n": "Chain Devil Inquisitor",
+      "cn": "链魔审判官",
+      "s": "MME1",
+      "u": "chain-devil-inquisitor"
+    },
+    {
+      "id": 406,
+      "c": 1,
+      "n": "Erinyes Dread Champion",
+      "cn": "罪魔恐惧勇士",
+      "s": "MME1",
+      "u": "erinyes-dread-champion"
+    },
+    {
+      "id": 407,
+      "c": 1,
+      "n": "Horned Devil Warmaster",
+      "cn": "角魔战争大师",
+      "s": "MME1",
+      "u": "horned-devil-warmaster"
+    },
+    {
+      "id": 408,
+      "c": 1,
+      "n": "Ice Devil Overlord",
+      "cn": "冰魔霸主",
+      "s": "MME1",
+      "u": "ice-devil-overlord"
+    },
+    {
+      "id": 409,
+      "c": 1,
+      "n": "Pit Fiend Aristocrat",
+      "cn": "深狱炼魔贵族",
+      "s": "MME1",
+      "u": "pit-fiend-aristocrat"
+    },
+    {
+      "id": 410,
+      "c": 1,
+      "n": "Spined Devil Binder",
+      "cn": "棘魔束缚者",
+      "s": "MME1",
+      "u": "spined-devil-binder"
+    },
+    {
+      "id": 411,
+      "c": 1,
+      "n": "Spined Devil Harrier",
+      "cn": "棘魔侵扰者",
+      "s": "MME1",
+      "u": "spined-devil-harrier"
+    },
+    {
+      "id": 412,
+      "c": 1,
+      "n": "Mosasaurus",
+      "cn": "沧龙",
+      "s": "MME1",
+      "u": "mosasaurus"
+    },
+    {
+      "id": 413,
+      "c": 1,
+      "n": "Spinosaurus",
+      "cn": "棘龙",
+      "s": "MME1",
+      "u": "spinosaurus"
+    },
+    {
+      "id": 414,
+      "c": 1,
+      "n": "Displacer Beast Pack Lord",
+      "cn": "移位兽群主",
+      "s": "MME1",
+      "u": "displacer-beast-pack-lord"
+    },
+    {
+      "id": 415,
+      "c": 1,
+      "n": "Displacer Beast Stalker",
+      "cn": "移位兽潜行者",
+      "s": "MME1",
+      "u": "displacer-beast-stalker"
+    },
+    {
+      "id": 416,
+      "c": 1,
+      "n": "Doppelganger Assassin",
+      "cn": "变形怪刺客",
+      "s": "MME1",
+      "u": "doppelganger-assassin"
+    },
+    {
+      "id": 417,
+      "c": 1,
+      "n": "Doppelganger Dark Whisperer",
+      "cn": "变形怪暗语者",
+      "s": "MME1",
+      "u": "doppelganger-dark-whisperer"
+    },
+    {
+      "id": 418,
+      "c": 1,
+      "n": "Doppelganger Warlock",
+      "cn": "变形怪邪术师",
+      "s": "MME1",
+      "u": "doppelganger-warlock"
+    },
+    {
+      "id": 419,
+      "c": 1,
+      "n": "Elder Black Dragon",
+      "cn": "长老黑龙",
+      "s": "MME1",
+      "u": "elder-black-dragon"
+    },
+    {
+      "id": 420,
+      "c": 1,
+      "n": "Young Adult Black Dragon",
+      "cn": "青壮年黑龙",
+      "s": "MME1",
+      "u": "young-adult-black-dragon"
+    },
+    {
+      "id": 421,
+      "c": 1,
+      "n": "Elder Blue Dragon",
+      "cn": "长老蓝龙",
+      "s": "MME1",
+      "u": "elder-blue-dragon"
+    },
+    {
+      "id": 422,
+      "c": 1,
+      "n": "Young Adult Blue Dragon",
+      "cn": "青壮年蓝龙",
+      "s": "MME1",
+      "u": "young-adult-blue-dragon"
+    },
+    {
+      "id": 423,
+      "c": 1,
+      "n": "Elder Green Dragon",
+      "cn": "长老绿龙",
+      "s": "MME1",
+      "u": "elder-green-dragon"
+    },
+    {
+      "id": 424,
+      "c": 1,
+      "n": "Young Adult Green Dragon",
+      "cn": "青壮年绿龙",
+      "s": "MME1",
+      "u": "young-adult-green-dragon"
+    },
+    {
+      "id": 425,
+      "c": 1,
+      "n": "Young Adult Red Dragon",
+      "cn": "青壮年红龙",
+      "s": "MME1",
+      "u": "young-adult-red-dragon"
+    },
+    {
+      "id": 426,
+      "c": 1,
+      "n": "Elder Red Dragon",
+      "cn": "长老红龙",
+      "s": "MME1",
+      "u": "elder-red-dragon"
+    },
+    {
+      "id": 427,
+      "c": 1,
+      "n": "Young Adult White Dragon",
+      "cn": "青壮年白龙",
+      "s": "MME1",
+      "u": "young-adult-white-dragon"
+    },
+    {
+      "id": 428,
+      "c": 1,
+      "n": "Elder White Dragon",
+      "cn": "长老白龙",
+      "s": "MME1",
+      "u": "elder-white-dragon"
+    },
+    {
+      "id": 429,
+      "c": 1,
+      "n": "Drider Cavestalker",
+      "cn": "蛛化卓尔洞穴潜行者",
+      "s": "MME1",
+      "u": "drider-cavestalker"
+    },
+    {
+      "id": 430,
+      "c": 1,
+      "n": "Drider Sorcerer",
+      "cn": "蛛化卓尔术士",
+      "s": "MME1",
+      "u": "drider-sorcerer"
+    },
+    {
+      "id": 431,
+      "c": 1,
+      "n": "Drider Warlock of the Fiend",
+      "cn": "蛛化卓尔邪魔宗主邪术师",
+      "s": "MME1",
+      "u": "drider-warlock-of-the-fiend"
+    },
+    {
+      "id": 432,
+      "c": 1,
+      "n": "Drow Arcane Guard",
+      "cn": "卓尔奥术卫士",
+      "s": "MME1",
+      "u": "drow-arcane-guard"
+    },
+    {
+      "id": 433,
+      "c": 1,
+      "n": "Drow Demonbinder",
+      "cn": "卓尔恶魔缚灵师",
+      "s": "MME1",
+      "u": "drow-demonbinder"
+    },
+    {
+      "id": 434,
+      "c": 1,
+      "n": "Drow Dread Fang of Lolth",
+      "cn": "卓尔罗丝恐牙",
+      "s": "MME1",
+      "u": "drow-dread-fang-of-lolth"
+    },
+    {
+      "id": 435,
+      "c": 1,
+      "n": "Drow Sergeant of Lolth",
+      "cn": "卓尔罗丝军士",
+      "s": "MME1",
+      "u": "drow-sergeant-of-lolth"
+    },
+    {
+      "id": 436,
+      "c": 1,
+      "n": "Drow Skirmisher of Lolth",
+      "cn": "卓尔罗丝散兵",
+      "s": "MME1",
+      "u": "drow-skirmisher-of-lolth"
+    },
+    {
+      "id": 437,
+      "c": 1,
+      "n": "Dryad Witch of the Archfey",
+      "cn": "树精至高妖精女巫",
+      "s": "MME1",
+      "u": "dryad-witch-of-the-archfey"
+    },
+    {
+      "id": 438,
+      "c": 1,
+      "n": "Duergar Captain",
+      "cn": "灰矮人队长",
+      "s": "MME1",
+      "u": "duergar-captain"
+    },
+    {
+      "id": 439,
+      "c": 1,
+      "n": "Duergar Champion",
+      "cn": "灰矮人勇士",
+      "s": "MME1",
+      "u": "duergar-champion"
+    },
+    {
+      "id": 440,
+      "c": 1,
+      "n": "Duergar Priest of Laduguer",
+      "cn": "灰矮人拉杜格祭司",
+      "s": "MME1",
+      "u": "duergar-priest-of-laduguer"
+    },
+    {
+      "id": 441,
+      "c": 1,
+      "n": "Duergar High Priest of Laduguer",
+      "cn": "灰矮人拉杜格高阶祭司",
+      "s": "MME1",
+      "u": "duergar-high-priest-of-laduguer"
+    },
+    {
+      "id": 442,
+      "c": 1,
+      "n": "Duergar Warrior",
+      "cn": "灰矮人战士",
+      "s": "MME1",
+      "u": "duergar-warrior"
+    },
+    {
+      "id": 443,
+      "c": 1,
+      "n": "Air Elemental, Medium",
+      "cn": "中型气元素",
+      "s": "MME1",
+      "u": "air-elemental-medium"
+    },
+    {
+      "id": 444,
+      "c": 1,
+      "n": "Air Elemental, Huge",
+      "cn": "巨型气元素",
+      "s": "MME1",
+      "u": "air-elemental-huge"
+    },
+    {
+      "id": 445,
+      "c": 1,
+      "n": "Earth Elemental, Medium",
+      "cn": "中型土元素",
+      "s": "MME1",
+      "u": "earth-elemental-medium"
+    },
+    {
+      "id": 446,
+      "c": 1,
+      "n": "Earth Elemental, Huge",
+      "cn": "巨型土元素",
+      "s": "MME1",
+      "u": "earth-elemental-huge"
+    },
+    {
+      "id": 447,
+      "c": 1,
+      "n": "Fire Elemental, Medium",
+      "cn": "中型火元素",
+      "s": "MME1",
+      "u": "fire-elemental-medium"
+    },
+    {
+      "id": 448,
+      "c": 1,
+      "n": "Fire Elemental, Huge",
+      "cn": "巨型火元素",
+      "s": "MME1",
+      "u": "fire-elemental-huge"
+    },
+    {
+      "id": 449,
+      "c": 1,
+      "n": "Water Elemental, Medium",
+      "cn": "中型水元素",
+      "s": "MME1",
+      "u": "water-elemental-medium"
+    },
+    {
+      "id": 450,
+      "c": 1,
+      "n": "Water Elemental, Huge",
+      "cn": "巨型水元素",
+      "s": "MME1",
+      "u": "water-elemental-huge"
+    },
+    {
+      "id": 451,
+      "c": 1,
+      "n": "Ettercap Cavestalker",
+      "cn": "伊特怪洞穴潜猎者",
+      "s": "MME1",
+      "u": "ettercap-cavestalker"
+    },
+    {
+      "id": 452,
+      "c": 1,
+      "n": "Ettercap Skulker",
+      "cn": "伊特怪潜伏者",
+      "s": "MME1",
+      "u": "ettercap-skulker"
+    },
+    {
+      "id": 453,
+      "c": 1,
+      "n": "Ettercap Spidermaster",
+      "cn": "伊特怪驭蛛师",
+      "s": "MME1",
+      "u": "ettercap-spidermaster"
+    },
+    {
+      "id": 454,
+      "c": 1,
+      "n": "Ettin Bruiser",
+      "cn": "双头巨人暴徒",
+      "s": "MME1",
+      "u": "ettin-bruiser"
+    },
+    {
+      "id": 455,
+      "c": 1,
+      "n": "Ettin Earth Shaman",
+      "cn": "双头巨人大地萨满",
+      "s": "MME1",
+      "u": "ettin-earth-shaman"
+    },
+    {
+      "id": 456,
+      "c": 1,
+      "n": "Eldritch Flameskull",
+      "cn": "邪能燃焰之颅",
+      "s": "MME1",
+      "u": "eldritch-flameskull"
+    },
+    {
+      "id": 457,
+      "c": 1,
+      "n": "Greater Flameskull",
+      "cn": "高等燃焰之颅",
+      "s": "MME1",
+      "u": "greater-flameskull"
+    },
+    {
+      "id": 458,
+      "c": 1,
+      "n": "Fomorian Berserker",
+      "cn": "废陋巨人狂战士",
+      "s": "MME1",
+      "u": "fomorian-berserker"
+    },
+    {
+      "id": 459,
+      "c": 1,
+      "n": "Fomorian Shaman",
+      "cn": "废陋巨人萨满",
+      "s": "MME1",
+      "u": "fomorian-shaman"
+    },
+    {
+      "id": 460,
+      "c": 1,
+      "n": "Phantom Fungus",
+      "cn": "鬼魅真菌",
+      "s": "MME1",
+      "u": "phantom-fungus"
+    },
+    {
+      "id": 461,
+      "c": 1,
+      "n": "Giant Phantom Fungus",
+      "cn": "巨型鬼魅真菌",
+      "s": "MME1",
+      "u": "giant-phantom-fungus"
+    },
+    {
+      "id": 462,
+      "c": 1,
+      "n": "Zuggtmoy-Touched Shrieker",
+      "cn": "祖格莫伊触及尖叫菌",
+      "s": "MME1",
+      "u": "zuggtmoy-touched-shrieker"
+    },
+    {
+      "id": 463,
+      "c": 1,
+      "n": "Giant Violet Fungus",
+      "cn": "巨型紫腐菌",
+      "s": "MME1",
+      "u": "giant-violet-fungus"
+    },
+    {
+      "id": 464,
+      "c": 1,
+      "n": "Monstrous Violet Fungus",
+      "cn": "巨硕紫腐菌",
+      "s": "MME1",
+      "u": "monstrous-violet-fungus"
+    },
+    {
+      "id": 465,
+      "c": 1,
+      "n": "Greater Galeb Duhr",
+      "cn": "高等格莱石人",
+      "s": "MME1",
+      "u": "greater-galeb-duhr"
+    },
+    {
+      "id": 466,
+      "c": 1,
+      "n": "Elder Galeb Duhr",
+      "cn": "长老格莱石人",
+      "s": "MME1",
+      "u": "elder-galeb-duhr"
+    },
+    {
+      "id": 467,
+      "c": 1,
+      "n": "Margoyle",
+      "cn": "玛高石像鬼",
+      "s": "MME1",
+      "u": "margoyle"
+    },
+    {
+      "id": 468,
+      "c": 1,
+      "n": "Greater Margoyle",
+      "cn": "高等玛高石像鬼",
+      "s": "MME1",
+      "u": "greater-margoyle"
+    },
+    {
+      "id": 469,
+      "c": 1,
+      "n": "Dao Great Khan",
+      "cn": "土巨灵大可汗",
+      "s": "MME1",
+      "u": "dao-great-khan"
+    },
+    {
+      "id": 470,
+      "c": 1,
+      "n": "Dao Overlord",
+      "cn": "土巨灵霸主",
+      "s": "MME1",
+      "u": "dao-overlord"
+    },
+    {
+      "id": 471,
+      "c": 1,
+      "n": "Djinni Grand Caliph",
+      "cn": "气巨灵大哈里发",
+      "s": "MME1",
+      "u": "djinni-grand-caliph"
+    },
+    {
+      "id": 472,
+      "c": 1,
+      "n": "Djinni Wind Warden",
+      "cn": "气巨灵御风守卫",
+      "s": "MME1",
+      "u": "djinni-wind-warden"
+    },
+    {
+      "id": 473,
+      "c": 1,
+      "n": "Efreeti Sultan",
+      "cn": "火巨灵苏丹",
+      "s": "MME1",
+      "u": "efreeti-sultan"
+    },
+    {
+      "id": 474,
+      "c": 1,
+      "n": "Efreeti Cinderlord",
+      "cn": "火巨灵余烬领主",
+      "s": "MME1",
+      "u": "efreeti-cinderlord"
+    },
+    {
+      "id": 475,
+      "c": 1,
+      "n": "Marid Tidesinger",
+      "cn": "水巨灵咏潮者",
+      "s": "MME1",
+      "u": "marid-tidesinger"
+    },
+    {
+      "id": 476,
+      "c": 1,
+      "n": "Marid Padisha",
+      "cn": "水巨灵帕迪沙",
+      "s": "MME1",
+      "u": "marid-padisha"
+    },
+    {
+      "id": 477,
+      "c": 1,
+      "n": "Ghost Knight",
+      "cn": "幽魂骑士",
+      "s": "MME1",
+      "u": "ghost-knight"
+    },
+    {
+      "id": 478,
+      "c": 1,
+      "n": "Ghost Necromancer",
+      "cn": "幽魂死灵法师",
+      "s": "MME1",
+      "u": "ghost-necromancer"
+    },
+    {
+      "id": 479,
+      "c": 1,
+      "n": "Ghost Warlock of the Archfey",
+      "cn": "幽魂至高妖精魔契师",
+      "s": "MME1",
+      "u": "ghost-warlock-of-the-archfey"
+    },
+    {
+      "id": 480,
+      "c": 1,
+      "n": "Adept of Orcus",
+      "cn": "奥喀斯信徒",
+      "s": "MME1",
+      "u": "adept-of-orcus"
+    },
+    {
+      "id": 481,
+      "c": 1,
+      "n": "Agarat",
+      "cn": "阿加拉特",
+      "s": "MME1",
+      "u": "agarat"
+    },
+    {
+      "id": 482,
+      "c": 1,
+      "n": "Lacedon Ghast",
+      "cn": "拉塞顿妖鬼",
+      "s": "MME1",
+      "u": "lacedon-ghast"
+    },
+    {
+      "id": 483,
+      "c": 1,
+      "n": "Ghast Abomination",
+      "cn": "妖鬼憎恶",
+      "s": "MME1",
+      "u": "ghast-abomination"
+    },
+    {
+      "id": 484,
+      "c": 1,
+      "n": "Cloud Giant Count",
+      "cn": "云巨人伯爵",
+      "s": "MME1",
+      "u": "cloud-giant-count"
+    },
+    {
+      "id": 485,
+      "c": 1,
+      "n": "Cloud Giant Storm Sorcerer",
+      "cn": "云巨人风暴术士",
+      "s": "MME1",
+      "u": "cloud-giant-storm-sorcerer"
+    },
+    {
+      "id": 486,
+      "c": 1,
+      "n": "Fire Giant Captain",
+      "cn": "火巨人队长",
+      "s": "MME1",
+      "u": "fire-giant-captain"
+    },
+    {
+      "id": 487,
+      "c": 1,
+      "n": "Fire Giant Forgecaller",
+      "cn": "火巨人兴炉匠",
+      "s": "MME1",
+      "u": "fire-giant-forgecaller"
+    },
+    {
+      "id": 488,
+      "c": 1,
+      "n": "Fire Giant Duke",
+      "cn": "火巨人公爵",
+      "s": "MME1",
+      "u": "fire-giant-duke"
+    },
+    {
+      "id": 489,
+      "c": 1,
+      "n": "Frost Giant Jarl",
+      "cn": "霜巨人雅尔",
+      "s": "MME1",
+      "u": "frost-giant-jarl"
+    },
+    {
+      "id": 490,
+      "c": 1,
+      "n": "Frost Giant Priest of Auril",
+      "cn": "霜巨人欧吕尔牧师",
+      "s": "MME1",
+      "u": "frost-giant-priest-of-auril"
+    },
+    {
+      "id": 491,
+      "c": 1,
+      "n": "Frost Giant Skald",
+      "cn": "霜巨人斯考德",
+      "s": "MME1",
+      "u": "frost-giant-skald"
+    },
+    {
+      "id": 492,
+      "c": 1,
+      "n": "Hill Giant Berserker",
+      "cn": "山丘巨人狂战士",
+      "s": "MME1",
+      "u": "hill-giant-berserker"
+    },
+    {
+      "id": 493,
+      "c": 1,
+      "n": "Hill Giant Chieftain",
+      "cn": "山丘巨人酋长",
+      "s": "MME1",
+      "u": "hill-giant-chieftain"
+    },
+    {
+      "id": 494,
+      "c": 1,
+      "n": "Hill Giant Witch Doctor",
+      "cn": "山丘巨人巫医",
+      "s": "MME1",
+      "u": "hill-giant-witch-doctor"
+    },
+    {
+      "id": 495,
+      "c": 1,
+      "n": "Stone Giant Earth Shaman",
+      "cn": "石巨人大地萨满",
+      "s": "MME1",
+      "u": "stone-giant-earth-shaman"
+    },
+    {
+      "id": 496,
+      "c": 1,
+      "n": "Storm Giant Stormguard",
+      "cn": "风暴巨人风暴卫士",
+      "s": "MME1",
+      "u": "storm-giant-stormguard"
+    },
+    {
+      "id": 497,
+      "c": 1,
+      "n": "Gibbering Horror",
+      "cn": "呓语恐怪",
+      "s": "MME1",
+      "u": "gibbering-horror"
+    },
+    {
+      "id": 498,
+      "c": 1,
+      "n": "Gnoll Huntmaster",
+      "cn": "鬣狗人狩猎大师",
+      "s": "MME1",
+      "u": "gnoll-huntmaster"
+    },
+    {
+      "id": 499,
+      "c": 1,
+      "n": "Gnoll Matriarch",
+      "cn": "鬣狗人女族长",
+      "s": "MME1",
+      "u": "gnoll-matriarch"
+    },
+    {
+      "id": 500,
+      "c": 1,
+      "n": "Gnoll Shaman of Yeenoghu",
+      "cn": "鬣狗人耶诺古萨满",
+      "s": "MME1",
+      "u": "gnoll-shaman-of-yeenoghu"
+    },
+    {
+      "id": 501,
+      "c": 1,
+      "n": "Gnoll Witch Doctor",
+      "cn": "鬣狗人巫医",
+      "s": "MME1",
+      "u": "gnoll-witch-doctor"
+    },
+    {
+      "id": 502,
+      "c": 1,
+      "n": "Goblin Alchemist",
+      "cn": "地精炼金术师",
+      "s": "MME1",
+      "u": "goblin-alchemist"
+    },
+    {
+      "id": 503,
+      "c": 1,
+      "n": "Goblin Blackblade",
+      "cn": "地精黑刃",
+      "s": "MME1",
+      "u": "goblin-blackblade"
+    },
+    {
+      "id": 504,
+      "c": 1,
+      "n": "Goblin Bodyguard",
+      "cn": "地精护卫",
+      "s": "MME1",
+      "u": "goblin-bodyguard"
+    },
+    {
+      "id": 505,
+      "c": 1,
+      "n": "Goblin Cutthroat",
+      "cn": "地精割喉者",
+      "s": "MME1",
+      "u": "goblin-cutthroat"
+    },
+    {
+      "id": 506,
+      "c": 1,
+      "n": "Goblin Shaman",
+      "cn": "地精萨满",
+      "s": "MME1",
+      "u": "goblin-shaman"
+    },
+    {
+      "id": 507,
+      "c": 1,
+      "n": "Goblin Chieftain",
+      "cn": "地精酋长",
+      "s": "MME1",
+      "u": "goblin-chieftain"
+    },
+    {
+      "id": 508,
+      "c": 1,
+      "n": "Goblin Skirmisher",
+      "cn": "地精散兵",
+      "s": "MME1",
+      "u": "goblin-skirmisher"
+    },
+    {
+      "id": 509,
+      "c": 1,
+      "n": "Goblin Witch Doctor",
+      "cn": "地精巫医",
+      "s": "MME1",
+      "u": "goblin-witch-doctor"
+    },
+    {
+      "id": 510,
+      "c": 1,
+      "n": "Clay Golem Mauler",
+      "cn": "黏土魔像重锤手",
+      "s": "MME1",
+      "u": "clay-golem-mauler"
+    },
+    {
+      "id": 511,
+      "c": 1,
+      "n": "Flesh Golem Abomination",
+      "cn": "血肉魔像憎恶",
+      "s": "MME1",
+      "u": "flesh-golem-abomination"
+    },
+    {
+      "id": 512,
+      "c": 1,
+      "n": "Stone Golem Sentinel",
+      "cn": "石魔像哨兵",
+      "s": "MME1",
+      "u": "stone-golem-sentinel"
+    },
+    {
+      "id": 513,
+      "c": 1,
+      "n": "Iron Golem Juggernaut",
+      "cn": "铁魔像主宰",
+      "s": "MME1",
+      "u": "iron-golem-juggernaut"
+    },
+    {
+      "id": 514,
+      "c": 1,
+      "n": "Greater Gorgon",
+      "cn": "高等石化铁牛",
+      "s": "MME1",
+      "u": "greater-gorgon"
+    },
+    {
+      "id": 515,
+      "c": 1,
+      "n": "Greenvise",
+      "cn": "绿钳藤",
+      "s": "MME1",
+      "u": "greenvise"
+    },
+    {
+      "id": 516,
+      "c": 1,
+      "n": "Grell Philosopher",
+      "cn": "触须怪哲人",
+      "s": "MME1",
+      "u": "grell-philosopher"
+    },
+    {
+      "id": 517,
+      "c": 1,
+      "n": "Grell Patriarch",
+      "cn": "触须怪族长",
+      "s": "MME1",
+      "u": "grell-patriarch"
+    },
+    {
+      "id": 518,
+      "c": 1,
+      "n": "Grick Alpha",
+      "cn": "穴居攫怪头领",
+      "s": "MME1",
+      "u": "grick-alpha"
+    },
+    {
+      "id": 519,
+      "c": 1,
+      "n": "Grick Hatchling",
+      "cn": "穴居攫怪幼体",
+      "s": "MME1",
+      "u": "grick-hatchling"
+    },
+    {
+      "id": 520,
+      "c": 1,
+      "n": "Griffon Alpha",
+      "cn": "狮鹫头领",
+      "s": "MME1",
+      "u": "griffon-alpha"
+    },
+    {
+      "id": 521,
+      "c": 1,
+      "n": "Griffon of Xvim",
+      "cn": "艾克维姆狮鹫",
+      "s": "MME1",
+      "u": "griffon-of-xvim"
+    },
+    {
+      "id": 522,
+      "c": 1,
+      "n": "Grimlock Brute",
+      "cn": "幽邃盲族暴徒",
+      "s": "MME1",
+      "u": "grimlock-brute"
+    },
+    {
+      "id": 523,
+      "c": 1,
+      "n": "Grimlock Cavestalker",
+      "cn": "幽邃盲族洞穴潜猎者",
+      "s": "MME1",
+      "u": "grimlock-cavestalker"
+    },
+    {
+      "id": 524,
+      "c": 1,
+      "n": "Grimlock Skulker",
+      "cn": "幽邃盲族潜行者",
+      "s": "MME1",
+      "u": "grimlock-skulker"
+    },
+    {
+      "id": 525,
+      "c": 1,
+      "n": "Grimlock Earth Shaman",
+      "cn": "幽邃盲族大地萨满",
+      "s": "MME1",
+      "u": "grimlock-earth-shaman"
+    },
+    {
+      "id": 526,
+      "c": 1,
+      "n": "Grimlock Chieftain",
+      "cn": "幽邃盲族酋长",
+      "s": "MME1",
+      "u": "grimlock-chieftain"
+    },
+    {
+      "id": 527,
+      "c": 1,
+      "n": "Green Hag, Elder",
+      "cn": "长老绿鬼婆",
+      "s": "MME1",
+      "u": "green-hag-elder"
+    },
+    {
+      "id": 528,
+      "c": 1,
+      "n": "Night Hag, Elder",
+      "cn": "长老夜鬼婆",
+      "s": "MME1",
+      "u": "night-hag-elder"
+    },
+    {
+      "id": 529,
+      "c": 1,
+      "n": "Sea Hag, Elder",
+      "cn": "长老海鬼婆",
+      "s": "MME1",
+      "u": "sea-hag-elder"
+    },
+    {
+      "id": 530,
+      "c": 1,
+      "n": "Half-Black Dragon Bagaceratops",
+      "cn": "半黑龙弱角龙",
+      "s": "MME1",
+      "u": "half-black-dragon-bagaceratops"
+    },
+    {
+      "id": 531,
+      "c": 1,
+      "n": "Half-Green Dragon Megaraptor",
+      "cn": "半绿龙大盗龙",
+      "s": "MME1",
+      "u": "half-green-dragon-megaraptor"
+    },
+    {
+      "id": 532,
+      "c": 1,
+      "n": "Half-Red Dragon Allosaurus",
+      "cn": "半红龙异特龙",
+      "s": "MME1",
+      "u": "half-red-dragon-allosaurus"
+    },
+    {
+      "id": 533,
+      "c": 1,
+      "n": "Half-Red Dragon Tyrannosaurus Rex",
+      "cn": "半红龙霸王龙",
+      "s": "MME1",
+      "u": "half-red-dragon-tyrannosaurus-rex-2"
+    },
+    {
+      "id": 534,
+      "c": 1,
+      "n": "Harpy Witch",
+      "cn": "鸟妖女巫",
+      "s": "MME1",
+      "u": "harpy-witch"
+    },
+    {
+      "id": 535,
+      "c": 1,
+      "n": "Harpy Witch Queen",
+      "cn": "鸟妖女巫女王",
+      "s": "MME1",
+      "u": "harpy-witch-queen"
+    },
+    {
+      "id": 536,
+      "c": 1,
+      "n": "Nessian Warhound",
+      "cn": "奈瑟斯战犬",
+      "s": "MME1",
+      "u": "nessian-warhound"
+    },
+    {
+      "id": 537,
+      "c": 1,
+      "n": "Battle Horror",
+      "cn": "战斗恐怖铠甲",
+      "s": "MME1",
+      "u": "battle-horror"
+    },
+    {
+      "id": 538,
+      "c": 1,
+      "n": "Hippogriff Alpha",
+      "cn": "骏鹰头领",
+      "s": "MME1",
+      "u": "hippogriff-alpha"
+    },
+    {
+      "id": 539,
+      "c": 1,
+      "n": "War Hippogriff",
+      "cn": "战骏鹰",
+      "s": "MME1",
+      "u": "war-hippogriff"
+    },
+    {
+      "id": 540,
+      "c": 1,
+      "n": "Hobgoblin Dreadmaster",
+      "cn": "大地精恐主",
+      "s": "MME1",
+      "u": "hobgoblin-dreadmaster"
+    },
+    {
+      "id": 541,
+      "c": 1,
+      "n": "Hobgoblin Scout",
+      "cn": "大地精斥候",
+      "s": "MME1",
+      "u": "hobgoblin-scout"
+    },
+    {
+      "id": 542,
+      "c": 1,
+      "n": "Hobgoblin Talon of Tiamat",
+      "cn": "大地精提亚马特之爪",
+      "s": "MME1",
+      "u": "hobgoblin-talon-of-tiamat"
+    },
+    {
+      "id": 543,
+      "c": 1,
+      "n": "Hobgoblin Veteran",
+      "cn": "大地精老兵",
+      "s": "MME1",
+      "u": "hobgoblin-veteran"
+    },
+    {
+      "id": 544,
+      "c": 1,
+      "n": "Hobgoblin War Priest",
+      "cn": "大地精战争牧师",
+      "s": "MME1",
+      "u": "hobgoblin-war-priest"
+    },
+    {
+      "id": 545,
+      "c": 1,
+      "n": "Hook Horror Alpha",
+      "cn": "恐爪怪头领",
+      "s": "MME1",
+      "u": "hook-horror-alpha"
+    },
+    {
+      "id": 546,
+      "c": 1,
+      "n": "Hook Horror Clan Mother",
+      "cn": "恐爪怪族母",
+      "s": "MME1",
+      "u": "hook-horror-clan-mother"
+    },
+    {
+      "id": 547,
+      "c": 1,
+      "n": "Cryohydra",
+      "cn": "寒冰多头蛇",
+      "s": "MME1",
+      "u": "cryohydra"
+    },
+    {
+      "id": 548,
+      "c": 1,
+      "n": "Fen Hydra",
+      "cn": "沼泽多头蛇",
+      "s": "MME1",
+      "u": "fen-hydra"
+    },
+    {
+      "id": 549,
+      "c": 1,
+      "n": "Gulguthydra",
+      "cn": "食腐多头蛇",
+      "s": "MME1",
+      "u": "gulguthydra"
+    },
+    {
+      "id": 550,
+      "c": 1,
+      "n": "Mordant Hydra",
+      "cn": "蚀酸多头蛇",
+      "s": "MME1",
+      "u": "mordant-hydra"
+    },
+    {
+      "id": 551,
+      "c": 1,
+      "n": "Pyrohydra",
+      "cn": "烈焰多头蛇",
+      "s": "MME1",
+      "u": "pyrohydra"
+    },
+    {
+      "id": 552,
+      "c": 1,
+      "n": "Jackalwere Beguiler",
+      "cn": "化形胡狼蛊惑者",
+      "s": "MME1",
+      "u": "jackalwere-beguiler"
+    },
+    {
+      "id": 553,
+      "c": 1,
+      "n": "Jackalwere Deceiver",
+      "cn": "化形胡狼欺诈者",
+      "s": "MME1",
+      "u": "jackalwere-deceiver"
+    },
+    {
+      "id": 554,
+      "c": 1,
+      "n": "Jackalwere Thug",
+      "cn": "化形胡狼暴徒",
+      "s": "MME1",
+      "u": "jackalwere-thug"
+    },
+    {
+      "id": 555,
+      "c": 1,
+      "n": "Kenku Gang Boss",
+      "cn": "天狗帮派头目",
+      "s": "MME1",
+      "u": "kenku-gang-boss"
+    },
+    {
+      "id": 556,
+      "c": 1,
+      "n": "Kenku Godfather",
+      "cn": "天狗教父",
+      "s": "MME1",
+      "u": "kenku-godfather"
+    },
+    {
+      "id": 557,
+      "c": 1,
+      "n": "Kenku Eagle Claw",
+      "cn": "天狗鹰爪",
+      "s": "MME1",
+      "u": "kenku-eagle-claw"
+    },
+    {
+      "id": 558,
+      "c": 1,
+      "n": "Kenku Sneak",
+      "cn": "天狗潜行者",
+      "s": "MME1",
+      "u": "kenku-sneak"
+    },
+    {
+      "id": 559,
+      "c": 1,
+      "n": "Kobold Dragonwrought Sorcerer",
+      "cn": "狗头人龙造术士",
+      "s": "MME1",
+      "u": "kobold-dragonwrought-sorcerer"
+    },
+    {
+      "id": 560,
+      "c": 1,
+      "n": "Kobold Skirmisher",
+      "cn": "狗头人散兵",
+      "s": "MME1",
+      "u": "kobold-skirmisher"
+    },
+    {
+      "id": 561,
+      "c": 1,
+      "n": "Kobold Sneak",
+      "cn": "狗头人潜行者",
+      "s": "MME1",
+      "u": "kobold-sneak"
+    },
+    {
+      "id": 562,
+      "c": 1,
+      "n": "Kobold Wyrmpriest of Tiamat",
+      "cn": "狗头人提亚马特龙祭司",
+      "s": "MME1",
+      "u": "kobold-wyrmpriest-of-tiamat"
+    },
+    {
+      "id": 563,
+      "c": 1,
+      "n": "Young Kraken",
+      "cn": "青年克拉肯",
+      "s": "MME1",
+      "u": "young-kraken"
+    },
+    {
+      "id": 564,
+      "c": 1,
+      "n": "Kuo-toa Exalted Whip",
+      "cn": "寇涛高阶鞭挞者",
+      "s": "MME1",
+      "u": "kuo-toa-exalted-whip"
+    },
+    {
+      "id": 565,
+      "c": 1,
+      "n": "Kuo-toa Harpooner",
+      "cn": "寇涛鱼叉手",
+      "s": "MME1",
+      "u": "kuo-toa-harpooner"
+    },
+    {
+      "id": 566,
+      "c": 1,
+      "n": "Kuo-toa Grand Monitor",
+      "cn": "寇涛大监督者",
+      "s": "MME1",
+      "u": "kuo-toa-grand-monitor"
+    },
+    {
+      "id": 567,
+      "c": 1,
+      "n": "Kuo-toa Warlock of the Deep",
+      "cn": "寇涛深海邪术师",
+      "s": "MME1",
+      "u": "kuo-toa-warlock-of-the-deep"
+    },
+    {
+      "id": 568,
+      "c": 1,
+      "n": "Lamia Noble",
+      "cn": "拉迷亚贵族",
+      "s": "MME1",
+      "u": "lamia-noble"
+    },
+    {
+      "id": 569,
+      "c": 1,
+      "n": "Lamia Monarch",
+      "cn": "拉迷亚君主",
+      "s": "MME1",
+      "u": "lamia-monarch"
+    },
+    {
+      "id": 570,
+      "c": 1,
+      "n": "Banelich",
+      "cn": "班恩巫妖",
+      "s": "MME1",
+      "u": "banelich"
+    },
+    {
+      "id": 571,
+      "c": 1,
+      "n": "Pactlich",
+      "cn": "契约巫妖",
+      "s": "MME1",
+      "u": "pactlich"
+    },
+    {
+      "id": 572,
+      "c": 1,
+      "n": "Blackscale Bruiser",
+      "cn": "黑鳞打手",
+      "s": "MME1",
+      "u": "blackscale-bruiser"
+    },
+    {
+      "id": 573,
+      "c": 1,
+      "n": "Lizardfolk",
+      "cn": "蜥蜴人",
+      "s": "MME1",
+      "u": "lizardfolk"
+    },
+    {
+      "id": 574,
+      "c": 1,
+      "n": "Lizardfolk Berserker",
+      "cn": "蜥蜴人狂战士",
+      "s": "MME1",
+      "u": "lizardfolk-berserker"
+    },
+    {
+      "id": 575,
+      "c": 1,
+      "n": "Lizardfolk Champion of Sess'innek",
+      "cn": "塞斯伊内克的蜥蜴人勇士",
+      "s": "MME1",
+      "u": "lizardfolk-champion-of-sess-innek"
+    },
+    {
+      "id": 576,
+      "c": 1,
+      "n": "Dragonblood Lizardfolk Sorcerer of Tiamat",
+      "cn": "提亚马特龙血蜥蜴人术士",
+      "s": "MME1",
+      "u": "dragonblood-lizardfolk-sorcerer-of-tiamat"
+    },
+    {
+      "id": 577,
+      "c": 1,
+      "n": "Lizardfolk Witch Doctor",
+      "cn": "蜥蜴人巫医",
+      "s": "MME1",
+      "u": "lizardfolk-witch-doctor"
+    },
+    {
+      "id": 578,
+      "c": 1,
+      "n": "Lizardfolk Swampstalker",
+      "cn": "蜥蜴人沼泽潜行者",
+      "s": "MME1",
+      "u": "lizardfolk-swampstalker"
+    },
+    {
+      "id": 579,
+      "c": 1,
+      "n": "Dire Werebear",
+      "cn": "恐熊人",
+      "s": "MME1",
+      "u": "dire-werebear"
+    },
+    {
+      "id": 580,
+      "c": 1,
+      "n": "Dire Wereboar",
+      "cn": "恐野猪人",
+      "s": "MME1",
+      "u": "dire-wereboar"
+    },
+    {
+      "id": 581,
+      "c": 1,
+      "n": "Wererat Captain",
+      "cn": "鼠人队长",
+      "s": "MME1",
+      "u": "wererat-captain"
+    },
+    {
+      "id": 582,
+      "c": 1,
+      "n": "Wererat Pack Lord",
+      "cn": "鼠人群主",
+      "s": "MME1",
+      "u": "wererat-pack-lord"
+    },
+    {
+      "id": 583,
+      "c": 1,
+      "n": "Dire Weretiger",
+      "cn": "恐虎人",
+      "s": "MME1",
+      "u": "dire-weretiger"
+    },
+    {
+      "id": 584,
+      "c": 1,
+      "n": "Dire Werewolf",
+      "cn": "恐狼人",
+      "s": "MME1",
+      "u": "dire-werewolf"
+    },
+    {
+      "id": 585,
+      "c": 1,
+      "n": "Werewolf Berserker",
+      "cn": "狼人狂战士",
+      "s": "MME1",
+      "u": "werewolf-berserker"
+    },
+    {
+      "id": 586,
+      "c": 1,
+      "n": "Werewolf Pack Lord",
+      "cn": "狼人群主",
+      "s": "MME1",
+      "u": "werewolf-pack-lord"
+    },
+    {
+      "id": 587,
+      "c": 1,
+      "n": "Manticore Alpha",
+      "cn": "刺尾狮首领",
+      "s": "MME1",
+      "u": "manticore-alpha"
+    },
+    {
+      "id": 588,
+      "c": 1,
+      "n": "Manticore Skirmisher",
+      "cn": "刺尾狮散兵",
+      "s": "MME1",
+      "u": "manticore-skirmisher"
+    },
+    {
+      "id": 589,
+      "c": 1,
+      "n": "Manticore Stalker",
+      "cn": "刺尾狮潜行者",
+      "s": "MME1",
+      "u": "manticore-stalker"
+    },
+    {
+      "id": 590,
+      "c": 1,
+      "n": "Greater Medusa",
+      "cn": "高等美杜莎",
+      "s": "MME1",
+      "u": "greater-medusa"
+    },
+    {
+      "id": 591,
+      "c": 1,
+      "n": "Ancient Medusa",
+      "cn": "远古美杜莎",
+      "s": "MME1",
+      "u": "ancient-medusa"
+    },
+    {
+      "id": 592,
+      "c": 1,
+      "n": "Merfolk Scout",
+      "cn": "人鱼斥候",
+      "s": "MME1",
+      "u": "merfolk-scout"
+    },
+    {
+      "id": 593,
+      "c": 1,
+      "n": "Merfolk Priest",
+      "cn": "人鱼祭司",
+      "s": "MME1",
+      "u": "merfolk-priest"
+    },
+    {
+      "id": 594,
+      "c": 1,
+      "n": "Merfolk Shaman",
+      "cn": "人鱼萨满",
+      "s": "MME1",
+      "u": "merfolk-shaman"
+    },
+    {
+      "id": 595,
+      "c": 1,
+      "n": "Merrow Champion",
+      "cn": "梅洛勇士",
+      "s": "MME1",
+      "u": "merrow-champion"
+    },
+    {
+      "id": 596,
+      "c": 1,
+      "n": "Merrow Shaman",
+      "cn": "梅洛萨满",
+      "s": "MME1",
+      "u": "merrow-shaman"
+    },
+    {
+      "id": 597,
+      "c": 1,
+      "n": "Mimic, Greater",
+      "cn": "高等拟身怪",
+      "s": "MME1",
+      "u": "mimic-greater"
+    },
+    {
+      "id": 598,
+      "c": 1,
+      "n": "Mimic, Enormous",
+      "cn": "庞大拟身怪",
+      "s": "MME1",
+      "u": "mimic-enormous"
+    },
+    {
+      "id": 599,
+      "c": 1,
+      "n": "Mind Flayer Assassin",
+      "cn": "夺心魔刺客",
+      "s": "MME1",
+      "u": "mind-flayer-assassin"
+    },
+    {
+      "id": 600,
+      "c": 1,
+      "n": "Mind Flayer Sorcerer",
+      "cn": "夺心魔术士",
+      "s": "MME1",
+      "u": "mind-flayer-sorcerer"
+    },
+    {
+      "id": 601,
+      "c": 1,
+      "n": "Mind Flayer Warlock",
+      "cn": "夺心魔邪术师",
+      "s": "MME1",
+      "u": "mind-flayer-warlock"
+    },
+    {
+      "id": 602,
+      "c": 1,
+      "n": "Minotaur Savage Bull of Baphomet",
+      "cn": "巴弗灭的蛮牛牛头人",
+      "s": "MME1",
+      "u": "minotaur-savage-bull-of-baphomet"
+    },
+    {
+      "id": 603,
+      "c": 1,
+      "n": "Minotaur Berserker of Baphomet",
+      "cn": "巴弗灭的牛头人狂战士",
+      "s": "MME1",
+      "u": "minotaur-berserker-of-baphomet"
+    },
+    {
+      "id": 604,
+      "c": 1,
+      "n": "Minotaur Shaman of Baphomet",
+      "cn": "巴弗灭的牛头人萨满",
+      "s": "MME1",
+      "u": "minotaur-shaman-of-baphomet"
+    },
+    {
+      "id": 605,
+      "c": 1,
+      "n": "Minotaur Warrior of Baphomet",
+      "cn": "巴弗灭的牛头人战士",
+      "s": "MME1",
+      "u": "minotaur-warrior-of-baphomet"
+    },
+    {
+      "id": 606,
+      "c": 1,
+      "n": "Ettin Mummy",
+      "cn": "双头巨人木乃伊",
+      "s": "MME1",
+      "u": "ettin-mummy"
+    },
+    {
+      "id": 607,
+      "c": 1,
+      "n": "Hill Giant Mummy",
+      "cn": "山丘巨人木乃伊",
+      "s": "MME1",
+      "u": "hill-giant-mummy"
+    },
+    {
+      "id": 608,
+      "c": 1,
+      "n": "Ogre Mummy",
+      "cn": "食人魔木乃伊",
+      "s": "MME1",
+      "u": "ogre-mummy"
+    },
+    {
+      "id": 609,
+      "c": 1,
+      "n": "Royal Sorcerer Mummy",
+      "cn": "皇家术士木乃伊",
+      "s": "MME1",
+      "u": "royal-sorcerer-mummy"
+    },
+    {
+      "id": 610,
+      "c": 1,
+      "n": "Myconic Guard",
+      "cn": "蕈人卫士",
+      "s": "MME1",
+      "u": "myconic-guard"
+    },
+    {
+      "id": 611,
+      "c": 1,
+      "n": "Myconic Devoted",
+      "cn": "蕈人奉献者",
+      "s": "MME1",
+      "u": "myconic-devoted"
+    },
+    {
+      "id": 612,
+      "c": 1,
+      "n": "Bone Naga, Ancient",
+      "cn": "远古骸骨纳迦",
+      "s": "MME1",
+      "u": "bone-naga-ancient"
+    },
+    {
+      "id": 613,
+      "c": 1,
+      "n": "Guardian Naga, Ancient",
+      "cn": "远古守秘纳迦",
+      "s": "MME1",
+      "u": "guardian-naga-ancient"
+    },
+    {
+      "id": 614,
+      "c": 1,
+      "n": "Spirit Naga, Ancient",
+      "cn": "远古阴魂纳迦",
+      "s": "MME1",
+      "u": "spirit-naga-ancient"
+    },
+    {
+      "id": 615,
+      "c": 1,
+      "n": "Cauchemar Nightmare",
+      "cn": "科什玛梦魇",
+      "s": "MME1",
+      "u": "cauchemar-nightmare"
+    },
+    {
+      "id": 616,
+      "c": 1,
+      "n": "Nothic Eye of Vecna",
+      "cn": "维克那之眼诺斯怪",
+      "s": "MME1",
+      "u": "nothic-eye-of-vecna"
+    },
+    {
+      "id": 617,
+      "c": 1,
+      "n": "Nothic Mindblight",
+      "cn": "蚀心诺斯怪",
+      "s": "MME1",
+      "u": "nothic-mindblight"
+    },
+    {
+      "id": 618,
+      "c": 1,
+      "n": "Ogre Bruiser",
+      "cn": "食人魔打手",
+      "s": "MME1",
+      "u": "ogre-bruiser"
+    },
+    {
+      "id": 619,
+      "c": 1,
+      "n": "Ogre Champion of Vaprak",
+      "cn": "食人魔瓦普拉克勇士",
+      "s": "MME1",
+      "u": "ogre-champion-of-vaprak"
+    },
+    {
+      "id": 620,
+      "c": 1,
+      "n": "Ogre Chieftain",
+      "cn": "食人魔酋长",
+      "s": "MME1",
+      "u": "ogre-chieftain"
+    },
+    {
+      "id": 621,
+      "c": 1,
+      "n": "Ogre Earth Shaman",
+      "cn": "食人魔大地萨满",
+      "s": "MME1",
+      "u": "ogre-earth-shaman"
+    },
+    {
+      "id": 622,
+      "c": 1,
+      "n": "Ogre Skirmisher",
+      "cn": "食人魔散兵",
+      "s": "MME1",
+      "u": "ogre-skirmisher"
+    },
+    {
+      "id": 623,
+      "c": 1,
+      "n": "Ogre Warhulk",
+      "cn": "食人魔战巨",
+      "s": "MME1",
+      "u": "ogre-warhulk"
+    },
+    {
+      "id": 624,
+      "c": 1,
+      "n": "Ogre Skullcrusher",
+      "cn": "食人魔碎颅者",
+      "s": "MME1",
+      "u": "ogre-skullcrusher"
+    },
+    {
+      "id": 625,
+      "c": 1,
+      "n": "Oni Night Haunter",
+      "cn": "夜魇恶鬼",
+      "s": "MME1",
+      "u": "oni-night-haunter"
+    },
+    {
+      "id": 626,
+      "c": 1,
+      "n": "Oni Magi",
+      "cn": "恶鬼法师",
+      "s": "MME1",
+      "u": "oni-magi"
+    },
+    {
+      "id": 627,
+      "c": 1,
+      "n": "Oni Lord",
+      "cn": "恶鬼领主",
+      "s": "MME1",
+      "u": "oni-lord"
+    },
+    {
+      "id": 628,
+      "c": 1,
+      "n": "Oni Yama-uba",
+      "cn": "山姥恶鬼",
+      "s": "MME1",
+      "u": "oni-yama-uba"
+    },
+    {
+      "id": 629,
+      "c": 1,
+      "n": "Black Pudding, Monstrous",
+      "cn": "巨化黑布丁",
+      "s": "MME1",
+      "u": "black-pudding-monstrous"
+    },
+    {
+      "id": 630,
+      "c": 1,
+      "n": "Gelatinous Cube, Monstrous",
+      "cn": "巨化凝胶方块",
+      "s": "MME1",
+      "u": "gelatinous-cube-monstrous"
+    },
+    {
+      "id": 631,
+      "c": 1,
+      "n": "Gray Ooze, Monstrous",
+      "cn": "巨化灰泥怪",
+      "s": "MME1",
+      "u": "gray-ooze-monstrous"
+    },
+    {
+      "id": 632,
+      "c": 1,
+      "n": "Ochre Jelly, Monstrous",
+      "cn": "巨化赭冻怪",
+      "s": "MME1",
+      "u": "ochre-jelly-monstrous"
+    },
+    {
+      "id": 633,
+      "c": 1,
+      "n": "Orc Archer",
+      "cn": "兽人弓箭手",
+      "s": "MME1",
+      "u": "orc-archer"
+    },
+    {
+      "id": 634,
+      "c": 1,
+      "n": "Orc Brigand",
+      "cn": "兽人强盗",
+      "s": "MME1",
+      "u": "orc-brigand"
+    },
+    {
+      "id": 635,
+      "c": 1,
+      "n": "Orc Champion",
+      "cn": "兽人勇士",
+      "s": "MME1",
+      "u": "orc-champion"
+    },
+    {
+      "id": 636,
+      "c": 1,
+      "n": "Orc Berserker",
+      "cn": "兽人狂战士",
+      "s": "MME1",
+      "u": "orc-berserker"
+    },
+    {
+      "id": 637,
+      "c": 1,
+      "n": "Orc Raider",
+      "cn": "兽人劫掠者",
+      "s": "MME1",
+      "u": "orc-raider"
+    },
+    {
+      "id": 638,
+      "c": 1,
+      "n": "Orc Scout",
+      "cn": "兽人斥候",
+      "s": "MME1",
+      "u": "orc-scout"
+    },
+    {
+      "id": 639,
+      "c": 1,
+      "n": "Orc Sorcerer",
+      "cn": "兽人术士",
+      "s": "MME1",
+      "u": "orc-sorcerer"
+    },
+    {
+      "id": 640,
+      "c": 1,
+      "n": "Orc Wolf Shaman",
+      "cn": "兽人狼萨满",
+      "s": "MME1",
+      "u": "orc-wolf-shaman"
+    },
+    {
+      "id": 641,
+      "c": 1,
+      "n": "Orc Witchblade",
+      "cn": "兽人咒剑士",
+      "s": "MME1",
+      "u": "orc-witchblade"
+    },
+    {
+      "id": 642,
+      "c": 1,
+      "n": "Orc War Drummer",
+      "cn": "兽人战鼓手",
+      "s": "MME1",
+      "u": "orc-war-drummer"
+    },
+    {
+      "id": 643,
+      "c": 1,
+      "n": "Lifeleech Otyugh",
+      "cn": "噬生食腐兽",
+      "s": "MME1",
+      "u": "lifeleech-otyugh"
+    },
+    {
+      "id": 644,
+      "c": 1,
+      "n": "Neo-Otyugh",
+      "cn": "新食腐兽",
+      "s": "MME1",
+      "u": "neo-otyugh"
+    },
+    {
+      "id": 645,
+      "c": 1,
+      "n": "Dire Owlbear",
+      "cn": "恐枭熊",
+      "s": "MME1",
+      "u": "dire-owlbear"
+    },
+    {
+      "id": 646,
+      "c": 1,
+      "n": "Great Horned Owlbear",
+      "cn": "大角枭熊",
+      "s": "MME1",
+      "u": "great-horned-owlbear"
+    },
+    {
+      "id": 647,
+      "c": 1,
+      "n": "Ironfeather Owlbear",
+      "cn": "铁羽枭熊",
+      "s": "MME1",
+      "u": "ironfeather-owlbear"
+    },
+    {
+      "id": 648,
+      "c": 1,
+      "n": "Winterclaw Owlbear",
+      "cn": "冬爪枭熊",
+      "s": "MME1",
+      "u": "winterclaw-owlbear"
+    },
+    {
+      "id": 649,
+      "c": 1,
+      "n": "Peryton Alpha",
+      "cn": "鹿鹰头领",
+      "s": "MME1",
+      "u": "peryton-alpha"
+    },
+    {
+      "id": 650,
+      "c": 1,
+      "n": "Dire Peryton",
+      "cn": "恐鹿鹰",
+      "s": "MME1",
+      "u": "dire-peryton"
+    },
+    {
+      "id": 651,
+      "c": 1,
+      "n": "Pixie Court Trickster",
+      "cn": "皮克精宫廷骗徒",
+      "s": "MME1",
+      "u": "pixie-court-trickster"
+    },
+    {
+      "id": 652,
+      "c": 1,
+      "n": "Pixie Queen",
+      "cn": "皮克精女王",
+      "s": "MME1",
+      "u": "pixie-queen"
+    },
+    {
+      "id": 653,
+      "c": 1,
+      "n": "Purple Worm, Young",
+      "cn": "青年紫虫",
+      "s": "MME1",
+      "u": "purple-worm-young"
+    },
+    {
+      "id": 654,
+      "c": 1,
+      "n": "Purple Worm Hatchling",
+      "cn": "紫虫幼体",
+      "s": "MME1",
+      "u": "purple-worm-hatchling"
+    },
+    {
+      "id": 655,
+      "c": 1,
+      "n": "Quaggoth Alpha",
+      "cn": "幽邃熊怪首领",
+      "s": "MME1",
+      "u": "quaggoth-alpha"
+    },
+    {
+      "id": 656,
+      "c": 1,
+      "n": "Quaggoth High Thonot",
+      "cn": "幽邃熊怪高阶索诺特",
+      "s": "MME1",
+      "u": "quaggoth-high-thonot"
+    },
+    {
+      "id": 657,
+      "c": 1,
+      "n": "Rakshasa Ak'chazar",
+      "cn": "罗刹阿克查扎",
+      "s": "MME1",
+      "u": "rakshasa-ak-chazar"
+    },
+    {
+      "id": 658,
+      "c": 1,
+      "n": "Rakshasa Maharajah",
+      "cn": "罗刹摩诃罗阇",
+      "s": "MME1",
+      "u": "rakshasa-maharajah"
+    },
+    {
+      "id": 659,
+      "c": 1,
+      "n": "Rakshasa Naztharune",
+      "cn": "罗刹纳兹塔鲁恩",
+      "s": "MME1",
+      "u": "rakshasa-naztharune"
+    },
+    {
+      "id": 660,
+      "c": 1,
+      "n": "Rakshasa Zakya",
+      "cn": "罗刹扎克亚",
+      "s": "MME1",
+      "u": "rakshasa-zakya"
+    },
+    {
+      "id": 661,
+      "c": 1,
+      "n": "Remorhaz, Ancient",
+      "cn": "远古百足魔兽",
+      "s": "MME1",
+      "u": "remorhaz-ancient"
+    },
+    {
+      "id": 662,
+      "c": 1,
+      "n": "Revenant Avenger",
+      "cn": "还魂鬼复仇者",
+      "s": "MME1",
+      "u": "revenant-avenger"
+    },
+    {
+      "id": 663,
+      "c": 1,
+      "n": "Roc, Young",
+      "cn": "青年鹏鸟",
+      "s": "MME1",
+      "u": "roc-young"
+    },
+    {
+      "id": 664,
+      "c": 1,
+      "n": "Greater Roper",
+      "cn": "高等石绳怪",
+      "s": "MME1",
+      "u": "greater-roper"
+    },
+    {
+      "id": 665,
+      "c": 1,
+      "n": "Urophion",
+      "cn": "乌罗菲昂",
+      "s": "MME1",
+      "u": "urophion"
+    },
+    {
+      "id": 666,
+      "c": 1,
+      "n": "Dire Rust Monster",
+      "cn": "恐锈蚀怪",
+      "s": "MME1",
+      "u": "dire-rust-monster"
+    },
+    {
+      "id": 667,
+      "c": 1,
+      "n": "Sahuagin Champion of Sekolah",
+      "cn": "鲨华鱼人塞科拉勇士",
+      "s": "MME1",
+      "u": "sahuagin-champion-of-sekolah"
+    },
+    {
+      "id": 668,
+      "c": 1,
+      "n": "Sahuagin Harpooner",
+      "cn": "鲨华鱼人鱼叉手",
+      "s": "MME1",
+      "u": "sahuagin-harpooner"
+    },
+    {
+      "id": 669,
+      "c": 1,
+      "n": "Sahuagin High Priest",
+      "cn": "鲨华鱼人大祭司",
+      "s": "MME1",
+      "u": "sahuagin-high-priest"
+    },
+    {
+      "id": 670,
+      "c": 1,
+      "n": "Sahuagin Hunter",
+      "cn": "鲨华鱼人猎手",
+      "s": "MME1",
+      "u": "sahuagin-hunter"
+    },
+    {
+      "id": 671,
+      "c": 1,
+      "n": "Sahuagin Reaver",
+      "cn": "鲨华鱼人劫掠者",
+      "s": "MME1",
+      "u": "sahuagin-reaver"
+    },
+    {
+      "id": 672,
+      "c": 1,
+      "n": "Sahuagin Sea Witch",
+      "cn": "鲨华鱼人海巫",
+      "s": "MME1",
+      "u": "sahuagin-sea-witch"
+    },
+    {
+      "id": 673,
+      "c": 1,
+      "n": "Sahuagin Storm Sorcerer",
+      "cn": "鲨华鱼人风暴术士",
+      "s": "MME1",
+      "u": "sahuagin-storm-sorcerer"
+    },
+    {
+      "id": 674,
+      "c": 1,
+      "n": "Salamander Captain",
+      "cn": "火蜥蜴队长",
+      "s": "MME1",
+      "u": "salamander-captain"
+    },
+    {
+      "id": 675,
+      "c": 1,
+      "n": "Salamander Flame Brother",
+      "cn": "火蜥蜴炎弟",
+      "s": "MME1",
+      "u": "salamander-flame-brother"
+    },
+    {
+      "id": 676,
+      "c": 1,
+      "n": "Salamander Noble",
+      "cn": "火蜥蜴贵族",
+      "s": "MME1",
+      "u": "salamander-noble"
+    },
+    {
+      "id": 677,
+      "c": 1,
+      "n": "Satyr Trickster",
+      "cn": "半羊人诡术师",
+      "s": "MME1",
+      "u": "satyr-trickster"
+    },
+    {
+      "id": 678,
+      "c": 1,
+      "n": "Satyr Beguiler",
+      "cn": "半羊人蛊惑师",
+      "s": "MME1",
+      "u": "satyr-beguiler"
+    },
+    {
+      "id": 679,
+      "c": 1,
+      "n": "Eldritch Scarecrow",
+      "cn": "魔能稻草人",
+      "s": "MME1",
+      "u": "eldritch-scarecrow"
+    },
+    {
+      "id": 680,
+      "c": 1,
+      "n": "Shadow, Greater",
+      "cn": "高等幽影",
+      "s": "MME1",
+      "u": "shadow-greater"
+    },
+    {
+      "id": 681,
+      "c": 1,
+      "n": "Shambling Mound, Greater",
+      "cn": "高等蔓生怪",
+      "s": "MME1",
+      "u": "shambling-mound-greater"
+    },
+    {
+      "id": 682,
+      "c": 1,
+      "n": "Zuggtmoy-Touched Shambling Mound",
+      "cn": "祖格莫伊触及蔓生怪",
+      "s": "MME1",
+      "u": "zuggtmoy-touched-shambling-mound"
+    },
+    {
+      "id": 683,
+      "c": 1,
+      "n": "Runic Shield Guardian",
+      "cn": "符文构装盾卫",
+      "s": "MME1",
+      "u": "runic-shield-guardian"
+    },
+    {
+      "id": 684,
+      "c": 1,
+      "n": "Baneguard Skeleton",
+      "cn": "班恩卫骷髅",
+      "s": "MME1",
+      "u": "baneguard-skeleton"
+    },
+    {
+      "id": 685,
+      "c": 1,
+      "n": "Burning Skeleton",
+      "cn": "燃烧骷髅",
+      "s": "MME1",
+      "u": "burning-skeleton"
+    },
+    {
+      "id": 686,
+      "c": 1,
+      "n": "Decrepit Skeleton",
+      "cn": "朽烂骷髅",
+      "s": "MME1",
+      "u": "decrepit-skeleton"
+    },
+    {
+      "id": 687,
+      "c": 1,
+      "n": "Direguard Skeleton",
+      "cn": "恐卫骷髅",
+      "s": "MME1",
+      "u": "direguard-skeleton"
+    },
+    {
+      "id": 688,
+      "c": 1,
+      "n": "Skeleton Captain",
+      "cn": "骷髅队长",
+      "s": "MME1",
+      "u": "skeleton-captain"
+    },
+    {
+      "id": 689,
+      "c": 1,
+      "n": "Skeleton Warrior",
+      "cn": "骷髅战士",
+      "s": "MME1",
+      "u": "skeleton-warrior"
+    },
+    {
+      "id": 690,
+      "c": 1,
+      "n": "Skeleton Knight",
+      "cn": "骷髅骑士",
+      "s": "MME1",
+      "u": "skeleton-knight"
+    },
+    {
+      "id": 691,
+      "c": 1,
+      "n": "Skeleton Champion",
+      "cn": "骷髅勇士",
+      "s": "MME1",
+      "u": "skeleton-champion"
+    },
+    {
+      "id": 692,
+      "c": 1,
+      "n": "Megaraptor Skeleton",
+      "cn": "大盗龙骷髅",
+      "s": "MME1",
+      "u": "megaraptor-skeleton"
+    },
+    {
+      "id": 693,
+      "c": 1,
+      "n": "Wolf Skeleton",
+      "cn": "狼骷髅",
+      "s": "MME1",
+      "u": "wolf-skeleton"
+    },
+    {
+      "id": 694,
+      "c": 1,
+      "n": "Tyrannosaurus Rex Skeleton",
+      "cn": "霸王龙骷髅",
+      "s": "MME1",
+      "u": "tyrannosaurus-rex-skeleton"
+    },
+    {
+      "id": 695,
+      "c": 1,
+      "n": "Dragon Skeleton, Young",
+      "cn": "青年龙骷髅",
+      "s": "MME1",
+      "u": "dragon-skeleton-young"
+    },
+    {
+      "id": 696,
+      "c": 1,
+      "n": "Dragon Skeleton, Ancient",
+      "cn": "远古龙骷髅",
+      "s": "MME1",
+      "u": "dragon-skeleton-ancient"
+    },
+    {
+      "id": 697,
+      "c": 1,
+      "n": "Dragon Skeleton, Adult",
+      "cn": "成年龙骷髅",
+      "s": "MME1",
+      "u": "dragon-skeleton-adult"
+    },
+    {
+      "id": 698,
+      "c": 1,
+      "n": "Bugbear Skeleton",
+      "cn": "熊地精骷髅",
+      "s": "MME1",
+      "u": "bugbear-skeleton"
+    },
+    {
+      "id": 699,
+      "c": 1,
+      "n": "Ettin Skeleton",
+      "cn": "双头巨人骷髅",
+      "s": "MME1",
+      "u": "ettin-skeleton"
+    },
+    {
+      "id": 700,
+      "c": 1,
+      "n": "Fire Giant Skeleton",
+      "cn": "火巨人骷髅",
+      "s": "MME1",
+      "u": "fire-giant-skeleton"
+    },
+    {
+      "id": 701,
+      "c": 1,
+      "n": "Goblin Skeleton",
+      "cn": "地精骷髅",
+      "s": "MME1",
+      "u": "goblin-skeleton"
+    },
+    {
+      "id": 702,
+      "c": 1,
+      "n": "Hill Giant Skeleton",
+      "cn": "山丘巨人骷髅",
+      "s": "MME1",
+      "u": "hill-giant-skeleton"
+    },
+    {
+      "id": 703,
+      "c": 1,
+      "n": "Gnoll Skeleton",
+      "cn": "鬣狗人骷髅",
+      "s": "MME1",
+      "u": "gnoll-skeleton"
+    },
+    {
+      "id": 704,
+      "c": 1,
+      "n": "Hobgoblin Skeleton",
+      "cn": "大地精骷髅",
+      "s": "MME1",
+      "u": "hobgoblin-skeleton"
+    },
+    {
+      "id": 705,
+      "c": 1,
+      "n": "Lizardfolk Skeleton",
+      "cn": "蜥蜴人骷髅",
+      "s": "MME1",
+      "u": "lizardfolk-skeleton"
+    },
+    {
+      "id": 706,
+      "c": 1,
+      "n": "Ogre Skeleton",
+      "cn": "食人魔骷髅",
+      "s": "MME1",
+      "u": "ogre-skeleton"
+    },
+    {
+      "id": 707,
+      "c": 1,
+      "n": "Orc Skeleton",
+      "cn": "兽人骷髅",
+      "s": "MME1",
+      "u": "orc-skeleton"
+    },
+    {
+      "id": 708,
+      "c": 1,
+      "n": "Black Slaad",
+      "cn": "黑史拉蟾",
+      "s": "MME1",
+      "u": "black-slaad"
+    },
+    {
+      "id": 709,
+      "c": 1,
+      "n": "White Slaad",
+      "cn": "白史拉蟾",
+      "s": "MME1",
+      "u": "white-slaad"
+    },
+    {
+      "id": 710,
+      "c": 1,
+      "n": "Dread Specter",
+      "cn": "恐惧恶灵",
+      "s": "MME1",
+      "u": "dread-specter"
+    },
+    {
+      "id": 711,
+      "c": 1,
+      "n": "Criosphinx",
+      "cn": "羊首斯芬克斯",
+      "s": "MME1",
+      "u": "criosphinx"
+    },
+    {
+      "id": 712,
+      "c": 1,
+      "n": "Hieracosphinx",
+      "cn": "鹰首斯芬克斯",
+      "s": "MME1",
+      "u": "hieracosphinx"
+    },
+    {
+      "id": 713,
+      "c": 1,
+      "n": "Sprite Warden of the Grove",
+      "cn": "小仙灵林地守卫",
+      "s": "MME1",
+      "u": "sprite-warden-of-the-grove"
+    },
+    {
+      "id": 714,
+      "c": 1,
+      "n": "Sprite Keeper of the Grove",
+      "cn": "小仙灵林地守护者",
+      "s": "MME1",
+      "u": "sprite-keeper-of-the-grove"
+    },
+    {
+      "id": 715,
+      "c": 1,
+      "n": "Shadow Stirge",
+      "cn": "幽影蚊蝠",
+      "s": "MME1",
+      "u": "shadow-stirge"
+    },
+    {
+      "id": 716,
+      "c": 1,
+      "n": "Swarm of Stirges",
+      "cn": "蚊蝠集群",
+      "s": "MME1",
+      "u": "swarm-of-stirges"
+    },
+    {
+      "id": 717,
+      "c": 1,
+      "n": "Succubus Dark Whisperer",
+      "cn": "魅魔暗语者",
+      "s": "MME1",
+      "u": "succubus-dark-whisperer"
+    },
+    {
+      "id": 718,
+      "c": 1,
+      "n": "Tarrasque",
+      "cn": "泰拉斯奎",
+      "s": "MME1",
+      "u": "tarrasque"
+    },
+    {
+      "id": 719,
+      "c": 1,
+      "n": "Thri-kreen Psi-Warrior",
+      "cn": "螳螂人灵能战士",
+      "s": "MME1",
+      "u": "thri-kreen-psi-warrior"
+    },
+    {
+      "id": 720,
+      "c": 1,
+      "n": "Thri-kreen Sandstalker",
+      "cn": "螳螂人沙行潜伏者",
+      "s": "MME1",
+      "u": "thri-kreen-sandstalker"
+    },
+    {
+      "id": 721,
+      "c": 1,
+      "n": "Blackroot Treant",
+      "cn": "黑根树人",
+      "s": "MME1",
+      "u": "blackroot-treant"
+    },
+    {
+      "id": 722,
+      "c": 1,
+      "n": "Treant Keeper of the Grove",
+      "cn": "树人林地守护者",
+      "s": "MME1",
+      "u": "treant-keeper-of-the-grove"
+    },
+    {
+      "id": 723,
+      "c": 1,
+      "n": "Troglodyte Brute",
+      "cn": "穴蜥人蛮兵",
+      "s": "MME1",
+      "u": "troglodyte-brute"
+    },
+    {
+      "id": 724,
+      "c": 1,
+      "n": "Troglodyte Chieftain",
+      "cn": "穴蜥人酋长",
+      "s": "MME1",
+      "u": "troglodyte-chieftain"
+    },
+    {
+      "id": 725,
+      "c": 1,
+      "n": "Troglodyte Shaman",
+      "cn": "穴蜥人萨满",
+      "s": "MME1",
+      "u": "troglodyte-shaman"
+    },
+    {
+      "id": 726,
+      "c": 1,
+      "n": "Troglodyte Stalker",
+      "cn": "穴蜥人潜行者",
+      "s": "MME1",
+      "u": "troglodyte-stalker"
+    },
+    {
+      "id": 727,
+      "c": 1,
+      "n": "Cave Troll",
+      "cn": "穴居巨魔",
+      "s": "MME1",
+      "u": "cave-troll"
+    },
+    {
+      "id": 728,
+      "c": 1,
+      "n": "Fell Troll",
+      "cn": "凶暴巨魔",
+      "s": "MME1",
+      "u": "fell-troll"
+    },
+    {
+      "id": 729,
+      "c": 1,
+      "n": "Jungle Troll",
+      "cn": "丛林巨魔",
+      "s": "MME1",
+      "u": "jungle-troll"
+    },
+    {
+      "id": 730,
+      "c": 1,
+      "n": "Mountain Troll",
+      "cn": "山地巨魔",
+      "s": "MME1",
+      "u": "mountain-troll"
+    },
+    {
+      "id": 731,
+      "c": 1,
+      "n": "War Troll",
+      "cn": "战争巨魔",
+      "s": "MME1",
+      "u": "war-troll"
+    },
+    {
+      "id": 732,
+      "c": 1,
+      "n": "Horrid Umber Hulk",
+      "cn": "骇人掘土巨怪",
+      "s": "MME1",
+      "u": "horrid-umber-hulk"
+    },
+    {
+      "id": 733,
+      "c": 1,
+      "n": "Rhinoceros Umber Hulk",
+      "cn": "犀牛掘土巨怪",
+      "s": "MME1",
+      "u": "rhinoceros-umber-hulk"
+    },
+    {
+      "id": 734,
+      "c": 1,
+      "n": "Tiger Umber Hulk",
+      "cn": "虎纹掘土巨怪",
+      "s": "MME1",
+      "u": "tiger-umber-hulk"
+    },
+    {
+      "id": 735,
+      "c": 1,
+      "n": "Dread Unicorn",
+      "cn": "恐惧独角兽",
+      "s": "MME1",
+      "u": "dread-unicorn"
+    },
+    {
+      "id": 736,
+      "c": 1,
+      "n": "Blackguard Vampire Lord",
+      "cn": "黑暗卫士吸血鬼领主",
+      "s": "MME1",
+      "u": "blackguard-vampire-lord"
+    },
+    {
+      "id": 737,
+      "c": 1,
+      "n": "Vampire Spawn Assassin",
+      "cn": "初生吸血鬼刺客",
+      "s": "MME1",
+      "u": "vampire-spawn-assassin"
+    },
+    {
+      "id": 738,
+      "c": 1,
+      "n": "Vampire Spawn Sorcerer",
+      "cn": "初生吸血鬼术士",
+      "s": "MME1",
+      "u": "vampire-spawn-sorcerer"
+    },
+    {
+      "id": 739,
+      "c": 1,
+      "n": "Vampire Spawn Warrior",
+      "cn": "初生吸血鬼战士",
+      "s": "MME1",
+      "u": "vampire-spawn-warrior"
+    },
+    {
+      "id": 740,
+      "c": 1,
+      "n": "Monstrous Water Weird",
+      "cn": "巨怪水诡",
+      "s": "MME1",
+      "u": "monstrous-water-weird"
+    },
+    {
+      "id": 741,
+      "c": 1,
+      "n": "Wight Captain",
+      "cn": "尸妖队长",
+      "s": "MME1",
+      "u": "wight-captain"
+    },
+    {
+      "id": 742,
+      "c": 1,
+      "n": "Wight Champion",
+      "cn": "尸妖勇士",
+      "s": "MME1",
+      "u": "wight-champion"
+    },
+    {
+      "id": 743,
+      "c": 1,
+      "n": "Wight Warlock",
+      "cn": "尸妖邪术师",
+      "s": "MME1",
+      "u": "wight-warlock"
+    },
+    {
+      "id": 744,
+      "c": 1,
+      "n": "Wight Witchblade",
+      "cn": "尸妖巫刃",
+      "s": "MME1",
+      "u": "wight-witchblade"
+    },
+    {
+      "id": 745,
+      "c": 1,
+      "n": "Feral Wight",
+      "cn": "野性尸妖",
+      "s": "MME1",
+      "u": "feral-wight"
+    },
+    {
+      "id": 746,
+      "c": 1,
+      "n": "Frost Giant Wight",
+      "cn": "霜巨人尸妖",
+      "s": "MME1",
+      "u": "frost-giant-wight"
+    },
+    {
+      "id": 747,
+      "c": 1,
+      "n": "Mind Flayer Wight",
+      "cn": "夺心魔尸妖",
+      "s": "MME1",
+      "u": "mind-flayer-wight"
+    },
+    {
+      "id": 748,
+      "c": 1,
+      "n": "Greater Will-o'-Wisp",
+      "cn": "高等鬼火",
+      "s": "MME1",
+      "u": "greater-will-o-wisp"
+    },
+    {
+      "id": 749,
+      "c": 1,
+      "n": "Winter Wolf Alpha",
+      "cn": "冬狼头狼",
+      "s": "MME1",
+      "u": "winter-wolf-alpha"
+    },
+    {
+      "id": 750,
+      "c": 1,
+      "n": "Dread Wraith",
+      "cn": "恐惧邪灵",
+      "s": "MME1",
+      "u": "dread-wraith"
+    },
+    {
+      "id": 751,
+      "c": 1,
+      "n": "Legendary Dread Wraith",
+      "cn": "传奇恐惧邪灵",
+      "s": "MME1",
+      "u": "legendary-dread-wraith"
+    },
+    {
+      "id": 752,
+      "c": 1,
+      "n": "Ancient Wyvern",
+      "cn": "远古飞龙",
+      "s": "MME1",
+      "u": "ancient-wyvern"
+    },
+    {
+      "id": 753,
+      "c": 1,
+      "n": "Elder Xorn",
+      "cn": "长老石鼎兽",
+      "s": "MME1",
+      "u": "elder-xorn"
+    },
+    {
+      "id": 754,
+      "c": 1,
+      "n": "Abominable Yeti Chieftain",
+      "cn": "憎恶雪怪酋长",
+      "s": "MME1",
+      "u": "abominable-yeti-chieftain"
+    },
+    {
+      "id": 755,
+      "c": 1,
+      "n": "Yeti Shaman",
+      "cn": "雪怪萨满",
+      "s": "MME1",
+      "u": "yeti-shaman"
+    },
+    {
+      "id": 756,
+      "c": 1,
+      "n": "Yeti Snowstalker",
+      "cn": "雪怪雪地潜行者",
+      "s": "MME1",
+      "u": "yeti-snowstalker"
+    },
+    {
+      "id": 757,
+      "c": 1,
+      "n": "Yuan-ti Abomination First Lord",
+      "cn": "蛇人憎恶第一领主",
+      "s": "MME1",
+      "u": "yuan-ti-abomination-first-lord"
+    },
+    {
+      "id": 758,
+      "c": 1,
+      "n": "Yuan-ti Malison Junglestalker",
+      "cn": "蛇人异种丛林潜行者",
+      "s": "MME1",
+      "u": "yuan-ti-malison-junglestalker"
+    },
+    {
+      "id": 759,
+      "c": 1,
+      "n": "Feral Zombie",
+      "cn": "野性丧尸",
+      "s": "MME1",
+      "u": "feral-zombie"
+    },
+    {
+      "id": 760,
+      "c": 1,
+      "n": "Spore Zombie",
+      "cn": "孢子丧尸",
+      "s": "MME1",
+      "u": "spore-zombie"
+    },
+    {
+      "id": 761,
+      "c": 1,
+      "n": "Bear, Cave",
+      "cn": "穴居熊",
+      "s": "MME1",
+      "u": "bear-cave"
+    },
+    {
+      "id": 762,
+      "c": 1,
+      "n": "Bear, Dire",
+      "cn": "恐熊",
+      "s": "MME1",
+      "u": "bear-dire"
+    },
+    {
+      "id": 763,
+      "c": 1,
+      "n": "Dire Rat",
+      "cn": "恐鼠",
+      "s": "MME1",
+      "u": "dire-rat"
+    },
+    {
+      "id": 764,
+      "c": 1,
+      "n": "Giant Assassin Bug",
+      "cn": "巨型猎蝽",
+      "s": "MME1",
+      "u": "giant-assassin-bug"
+    },
+    {
+      "id": 765,
+      "c": 1,
+      "n": "Giant Army Ant",
+      "cn": "巨型行军蚁",
+      "s": "MME1",
+      "u": "giant-army-ant"
+    },
+    {
+      "id": 766,
+      "c": 1,
+      "n": "Giant Bullfrog",
+      "cn": "巨型牛蛙",
+      "s": "MME1",
+      "u": "giant-bullfrog"
+    },
+    {
+      "id": 767,
+      "c": 1,
+      "n": "Giant Caecilia",
+      "cn": "巨型蚓螈",
+      "s": "MME1",
+      "u": "giant-caecilia"
+    },
+    {
+      "id": 768,
+      "c": 1,
+      "n": "Giant Leech",
+      "cn": "巨型水蛭",
+      "s": "MME1",
+      "u": "giant-leech"
+    },
+    {
+      "id": 769,
+      "c": 1,
+      "n": "Giant Praying Mantis",
+      "cn": "巨型螳螂",
+      "s": "MME1",
+      "u": "giant-praying-mantis"
+    },
+    {
+      "id": 770,
+      "c": 1,
+      "n": "Giant Slug",
+      "cn": "巨蛞蝓",
+      "s": "MME1",
+      "u": "giant-slug"
+    },
+    {
+      "id": 771,
+      "c": 1,
+      "n": "Giant Robber Fly",
+      "cn": "巨型食虫虻",
+      "s": "MME1",
+      "u": "giant-robber-fly"
+    },
+    {
+      "id": 772,
+      "c": 1,
+      "n": "Giant Spitting Cobra",
+      "cn": "巨型喷毒眼镜蛇",
+      "s": "MME1",
+      "u": "giant-spitting-cobra"
+    },
+    {
+      "id": 773,
+      "c": 1,
+      "n": "Giant Tarantula",
+      "cn": "巨型捕鸟蛛",
+      "s": "MME1",
+      "u": "giant-tarantula"
+    },
+    {
+      "id": 774,
+      "c": 1,
+      "n": "Giant Tiger Beetle",
+      "cn": "巨型虎甲",
+      "s": "MME1",
+      "u": "giant-tiger-beetle"
+    },
+    {
+      "id": 775,
+      "c": 1,
+      "n": "Giant Velvet Worm",
+      "cn": "巨型天鹅绒虫",
+      "s": "MME1",
+      "u": "giant-velvet-worm"
+    },
+    {
+      "id": 776,
+      "c": 1,
+      "n": "Giant Wolverine",
+      "cn": "巨型狼獾",
+      "s": "MME1",
+      "u": "giant-wolverine"
+    },
+    {
+      "id": 777,
+      "c": 1,
+      "n": "Hatori",
+      "cn": "哈托里",
+      "s": "MME1",
+      "u": "hatori"
+    },
+    {
+      "id": 778,
+      "c": 1,
+      "n": "Monstrous Centipede",
+      "cn": "怪巨蜈蚣",
+      "s": "MME1",
+      "u": "monstrous-centipede"
+    },
+    {
+      "id": 779,
+      "c": 1,
+      "n": "Monstrous Octopus",
+      "cn": "怪巨章鱼",
+      "s": "MME1",
+      "u": "monstrous-octopus"
+    },
+    {
+      "id": 780,
+      "c": 1,
+      "n": "Monstrous Scorpion",
+      "cn": "怪巨蝎",
+      "s": "MME1",
+      "u": "monstrous-scorpion"
+    },
+    {
+      "id": 781,
+      "c": 1,
+      "n": "Monstrous Spider",
+      "cn": "怪巨蜘蛛",
+      "s": "MME1",
+      "u": "monstrous-spider"
+    },
+    {
+      "id": 782,
+      "c": 1,
+      "n": "Monstrous Squid",
+      "cn": "怪巨乌贼",
+      "s": "MME1",
+      "u": "monstrous-squid"
+    },
+    {
+      "id": 783,
+      "c": 1,
+      "n": "Monstrous Tarantula",
+      "cn": "怪巨捕鸟蛛",
+      "s": "MME1",
+      "u": "monstrous-tarantula"
+    },
+    {
+      "id": 784,
+      "c": 1,
+      "n": "Sword Spider",
+      "cn": "剑蜘蛛",
+      "s": "MME1",
+      "u": "sword-spider"
+    },
+    {
+      "id": 785,
+      "c": 1,
+      "n": "Arcane Guard",
+      "cn": "奥术守卫",
+      "s": "MME1",
+      "u": "arcane-guard"
+    },
+    {
+      "id": 786,
+      "c": 1,
+      "n": "Arcane Knight",
+      "cn": "奥术骑士",
+      "s": "MME1",
+      "u": "arcane-knight"
+    },
+    {
+      "id": 787,
+      "c": 1,
+      "n": "Blight Druid",
+      "cn": "枯萎德鲁伊",
+      "s": "MME1",
+      "u": "blight-druid"
+    },
+    {
+      "id": 788,
+      "c": 1,
+      "n": "Bodyguard",
+      "cn": "保镖",
+      "s": "MME1",
+      "u": "bodyguard"
+    },
+    {
+      "id": 789,
+      "c": 1,
+      "n": "Bodyguard, Elite",
+      "cn": "精锐保镖",
+      "s": "MME1",
+      "u": "bodyguard-elite"
+    },
+    {
+      "id": 790,
+      "c": 1,
+      "n": "Bounty Hunter",
+      "cn": "赏金猎人",
+      "s": "MME1",
+      "u": "bounty-hunter"
+    },
+    {
+      "id": 791,
+      "c": 1,
+      "n": "Bounty Hunter, Elite",
+      "cn": "精锐赏金猎人",
+      "s": "MME1",
+      "u": "bounty-hunter-elite"
+    },
+    {
+      "id": 792,
+      "c": 1,
+      "n": "Captain",
+      "cn": "队长",
+      "s": "MME1",
+      "u": "captain"
+    },
+    {
+      "id": 793,
+      "c": 1,
+      "n": "Dark Whisperer",
+      "cn": "暗影低语者",
+      "s": "MME1",
+      "u": "dark-whisperer"
+    },
+    {
+      "id": 794,
+      "c": 1,
+      "n": "Death Priest",
+      "cn": "死亡祭司",
+      "s": "MME1",
+      "u": "death-priest"
+    },
+    {
+      "id": 795,
+      "c": 1,
+      "n": "Dread Lord of Bane",
+      "cn": "班恩恐怖领主",
+      "s": "MME1",
+      "u": "dread-lord-of-bane"
+    },
+    {
+      "id": 796,
+      "c": 1,
+      "n": "Divine Trickster",
+      "cn": "神圣诡术师",
+      "s": "MME1",
+      "u": "divine-trickster"
+    },
+    {
+      "id": 797,
+      "c": 1,
+      "n": "Dreadmaster",
+      "cn": "恐怖大师",
+      "s": "MME1",
+      "u": "dreadmaster"
+    },
+    {
+      "id": 798,
+      "c": 1,
+      "n": "Foe Hunter",
+      "cn": "宿敌猎手",
+      "s": "MME1",
+      "u": "foe-hunter"
+    },
+    {
+      "id": 799,
+      "c": 1,
+      "n": "Frost Priest of Auril",
+      "cn": "欧吕尔寒霜祭司",
+      "s": "MME1",
+      "u": "frost-priest-of-auril"
+    },
+    {
+      "id": 800,
+      "c": 1,
+      "n": "Hexblade",
+      "cn": "咒剑",
+      "s": "MME1",
+      "u": "hexblade"
+    },
+    {
+      "id": 801,
+      "c": 1,
+      "n": "Hex Knight",
+      "cn": "咒剑骑士",
+      "s": "MME1",
+      "u": "hex-knight"
+    },
+    {
+      "id": 802,
+      "c": 1,
+      "n": "High Inquisitor",
+      "cn": "高阶审判官",
+      "s": "MME1",
+      "u": "high-inquisitor"
+    },
+    {
+      "id": 803,
+      "c": 1,
+      "n": "Inquisitor",
+      "cn": "审判官",
+      "s": "MME1",
+      "u": "inquisitor"
+    },
+    {
+      "id": 804,
+      "c": 1,
+      "n": "Marshal",
+      "cn": "统帅",
+      "s": "MME1",
+      "u": "marshal"
+    },
+    {
+      "id": 805,
+      "c": 1,
+      "n": "Sergeant",
+      "cn": "军士",
+      "s": "MME1",
+      "u": "sergeant"
+    },
+    {
+      "id": 806,
+      "c": 1,
+      "n": "Shadow Fist Initiate",
+      "cn": "影拳新徒",
+      "s": "MME1",
+      "u": "shadow-fist-initiate"
+    },
+    {
+      "id": 807,
+      "c": 1,
+      "n": "Shadow Fist Assassin",
+      "cn": "影拳刺客",
+      "s": "MME1",
+      "u": "shadow-fist-assassin"
+    },
+    {
+      "id": 808,
+      "c": 1,
+      "n": "Shadow Fist Master",
+      "cn": "影拳大师",
+      "s": "MME1",
+      "u": "shadow-fist-master"
+    },
+    {
+      "id": 809,
+      "c": 1,
+      "n": "Skald",
+      "cn": "斯考德",
+      "s": "MME1",
+      "u": "skald"
+    },
+    {
+      "id": 810,
+      "c": 1,
+      "n": "Skirmisher",
+      "cn": "散兵",
+      "s": "MME1",
+      "u": "skirmisher"
+    },
+    {
+      "id": 811,
+      "c": 1,
+      "n": "Skirmisher, Elite",
+      "cn": "精锐散兵",
+      "s": "MME1",
+      "u": "skirmisher-elite"
+    },
+    {
+      "id": 812,
+      "c": 1,
+      "n": "Storm Priest",
+      "cn": "风暴祭司",
+      "s": "MME1",
+      "u": "storm-priest"
+    },
+    {
+      "id": 813,
+      "c": 1,
+      "n": "Storm Shaman",
+      "cn": "风暴萨满",
+      "s": "MME1",
+      "u": "storm-shaman"
+    },
+    {
+      "id": 814,
+      "c": 1,
+      "n": "Storm Sorcerer",
+      "cn": "风暴术士",
+      "s": "MME1",
+      "u": "storm-sorcerer"
     }
   ],
   "m": {
     "s": {
-      "DRAGONIX": 9002
+      "DRAGONIX": 9002,
+      "MME1": 9003
     }
   }
 }

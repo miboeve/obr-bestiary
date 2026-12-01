@@ -1,23 +1,25 @@
-# Dragonix 怪物库（OBR Suite 托管库）
+# 怪物库（OBR Suite 托管库）
 
-《德拉戈尼克斯致命住民图鉴》第一卷的 5etools 风格怪物数据，按 OBR Suite 的
-「托管 URL 库」结构组织，可被插件直接当远程库加载。
+两本第三方怪物书的 5etools 风格数据，按 OBR Suite 的「托管 URL 库」结构组织，
+可被插件直接当远程库加载。
 
 ## 目录结构
 
 ```
 search/index.json                              总索引（x 条目 + m.s 来源映射）
-data/bestiary/bestiary-DRAGONIX.json           怪物本体（318 只）
-dragonix_monsters.json                         单文件合集（可走 URL 订阅）
+data/bestiary/bestiary-DRAGONIX.json           《致命住民图鉴》第一卷（318 只）
+data/bestiary/bestiary-MME1.json               《怪物图鉴扩展 I》5.5e（496 只）
+dragonix_monsters.json / mme1_monsters.json    两份单文件合集（可走 URL 订阅）
 tools/build_library.py                         重新生成索引与数据文件
 archive/uldur_bosses.json                      奥迪尔首领 5 只（已移出库，仅留底）
 ```
 
-内含 **318 只**，一个来源：
+内含 **814 只**，两个来源：
 
 | 来源代码 | 内容 | 数量 |
 |---|---|---|
-| `DRAGONIX` | 《德拉戈尼克斯致命住民图鉴》第一卷全量 | 318 |
+| `DRAGONIX` | 《德拉戈尼克斯致命住民图鉴》第一卷（5e） | 318 |
+| `MME1` | 《怪物图鉴扩展 I》5.5e | 496 |
 
 ## 接入方式
 
@@ -41,12 +43,12 @@ https://cdn.jsdelivr.net/gh/miboeve/obr-bestiary@main
 **方式二：URL 订阅（单文件，只进本地内容）**
 
 ```
-https://raw.githubusercontent.com/miboeve/obr-bestiary/main/dragonix_monsters.json
+https://raw.githubusercontent.com/miboeve/obr-bestiary/main/mme1_monsters.json
 ```
 
 ## 更新流程
 
-1. 用 Monster Studio 编辑后导出，覆盖 `dragonix_monsters.json`
+1. 用 Monster Studio 编辑后导出，覆盖对应的单文件（`dragonix_monsters.json` / `mme1_monsters.json`）
 2. 重新生成库结构：
 
    ```bash
@@ -64,11 +66,12 @@ https://raw.githubusercontent.com/miboeve/obr-bestiary/main/dragonix_monsters.js
    ```
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/search/index.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-DRAGONIX.json
+   https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-MME1.json
    ```
 
 ## 格式要点（写错了插件就不认）
 
-- 索引必须是 `{ "x": [...], "m": { "s": { "DRAGONIX": 9002 } } }`
+- 索引必须是 `{ "x": [...], "m": { "s": { "DRAGONIX": 9002, "MME1": 9003 } } }`
 - `x[].c` **必须是数字**（1=怪物 / 2=法术 / 3=背景 / 4=物品 / 7=专长 / 10=种族），
   写成 `"c":"monster"` 会让详情面板显示 `?monster`
 - `x[].s` 是来源代码，决定去拉哪个 `bestiary-<SOURCE>.json`；
