@@ -19,8 +19,8 @@ import re
 import unicodedata
 
 # (来源代码, 单文件路径, 索引起始编号)
+# 2026-12-01：奥迪尔 5 只（HOMEBREW）已按用户要求移出库，源文件挪到 archive/
 SOURCES = [
-    ("HOMEBREW", "uldur_bosses.json", 9001),
     ("DRAGONIX", "dragonix_monsters.json", 9002),
 ]
 

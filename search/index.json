@@ -3,53 +3,13 @@
     {
       "id": 1,
       "c": 1,
-      "n": "G'huun, the Artificial Blood God",
-      "cn": "戈霍恩，人造血神",
-      "s": "HOMEBREW",
-      "u": "g-huun-the-artificial-blood-god"
-    },
-    {
-      "id": 2,
-      "c": 1,
-      "n": "Mythrax the Unraveler",
-      "cn": "拆解者米斯拉克斯",
-      "s": "HOMEBREW",
-      "u": "mythrax-the-unraveler"
-    },
-    {
-      "id": 3,
-      "c": 1,
-      "n": "Dark Young",
-      "cn": "黑暗幼体",
-      "s": "HOMEBREW",
-      "u": "dark-young"
-    },
-    {
-      "id": 4,
-      "c": 1,
-      "n": "Gibbering Horror",
-      "cn": "喋喋不休的恐魔",
-      "s": "HOMEBREW",
-      "u": "gibbering-horror"
-    },
-    {
-      "id": 5,
-      "c": 1,
-      "n": "Spawn of G'huun",
-      "cn": "戈霍恩幼体",
-      "s": "HOMEBREW",
-      "u": "spawn-of-g-huun"
-    },
-    {
-      "id": 6,
-      "c": 1,
       "n": "Abyssal Chimera",
       "cn": "深渊奇美拉",
       "s": "DRAGONIX",
       "u": "abyssal-chimera"
     },
     {
-      "id": 7,
+      "id": 2,
       "c": 1,
       "n": "Abyssal Chimera of Baphomet",
       "cn": "巴弗灭深渊奇美拉",
@@ -57,7 +17,7 @@
       "u": "abyssal-chimera-of-baphomet"
     },
     {
-      "id": 8,
+      "id": 3,
       "c": 1,
       "n": "Abyssal Lamia",
       "cn": "深渊拉迷亚",
@@ -65,7 +25,7 @@
       "u": "abyssal-lamia"
     },
     {
-      "id": 9,
+      "id": 4,
       "c": 1,
       "n": "Abyssal Lamia, Greater",
       "cn": "高等深渊拉迷亚",
@@ -73,7 +33,7 @@
       "u": "abyssal-lamia-greater"
     },
     {
-      "id": 10,
+      "id": 5,
       "c": 1,
       "n": "Abyssal Lamia Monarch",
       "cn": "深渊拉迷亚君主",
@@ -81,7 +41,7 @@
       "u": "abyssal-lamia-monarch"
     },
     {
-      "id": 11,
+      "id": 6,
       "c": 1,
       "n": "Abyssal Medusa",
       "cn": "深渊美杜莎",
@@ -89,7 +49,7 @@
       "u": "abyssal-medusa"
     },
     {
-      "id": 12,
+      "id": 7,
       "c": 1,
       "n": "Abyssal Medusa, Greater",
       "cn": "高等深渊美杜莎",
@@ -97,7 +57,7 @@
       "u": "abyssal-medusa-greater"
     },
     {
-      "id": 13,
+      "id": 8,
       "c": 1,
       "n": "Abyssal Medusa, Ancient",
       "cn": "远古深渊美杜莎",
@@ -105,7 +65,7 @@
       "u": "abyssal-medusa-ancient"
     },
     {
-      "id": 14,
+      "id": 9,
       "c": 1,
       "n": "Abyssal Ogre",
       "cn": "深渊食人魔",
@@ -113,7 +73,7 @@
       "u": "abyssal-ogre"
     },
     {
-      "id": 15,
+      "id": 10,
       "c": 1,
       "n": "Abyssal Ogre Reaver",
       "cn": "深渊食人魔掠夺者",
@@ -121,7 +81,7 @@
       "u": "abyssal-ogre-reaver"
     },
     {
-      "id": 16,
+      "id": 11,
       "c": 1,
       "n": "Abyssal Ogre Boss",
       "cn": "深渊食人魔首领",
@@ -129,7 +89,7 @@
       "u": "abyssal-ogre-boss"
     },
     {
-      "id": 17,
+      "id": 12,
       "c": 1,
       "n": "Afanc",
       "cn": "阿凡克水怪",
@@ -137,7 +97,7 @@
       "u": "afanc"
     },
     {
-      "id": 18,
+      "id": 13,
       "c": 1,
       "n": "Afanc Alpha",
       "cn": "阿凡克头领",
@@ -145,7 +105,7 @@
       "u": "afanc-alpha"
     },
     {
-      "id": 19,
+      "id": 14,
       "c": 1,
       "n": "Afanc, Dire",
       "cn": "恐怖阿凡克水怪",
@@ -153,7 +113,7 @@
       "u": "afanc-dire"
     },
     {
-      "id": 20,
+      "id": 15,
       "c": 1,
       "n": "Cacus",
       "cn": "卡库斯火巨人",
@@ -161,7 +121,7 @@
       "u": "cacus"
     },
     {
-      "id": 21,
+      "id": 16,
       "c": 1,
       "n": "Cacus Forge Shaman",
       "cn": "卡库斯锻炉萨满",
@@ -169,7 +129,7 @@
       "u": "cacus-forge-shaman"
     },
     {
-      "id": 22,
+      "id": 17,
       "c": 1,
       "n": "Cacus Chieftain",
       "cn": "卡库斯酋长",
@@ -177,7 +137,7 @@
       "u": "cacus-chieftain"
     },
     {
-      "id": 23,
+      "id": 18,
       "c": 1,
       "n": "Ammit",
       "cn": "阿米特",
@@ -185,7 +145,7 @@
       "u": "ammit"
     },
     {
-      "id": 24,
+      "id": 19,
       "c": 1,
       "n": "Ammit, Greater",
       "cn": "高等阿米特",
@@ -193,7 +153,7 @@
       "u": "ammit-greater"
     },
     {
-      "id": 25,
+      "id": 20,
       "c": 1,
       "n": "Ammit the Devourer",
       "cn": "吞噬者阿米特",
@@ -201,7 +161,7 @@
       "u": "ammit-the-devourer"
     },
     {
-      "id": 26,
+      "id": 21,
       "c": 1,
       "n": "Assaku",
       "cn": "阿萨库疫魔",
@@ -209,7 +169,7 @@
       "u": "assaku"
     },
     {
-      "id": 27,
+      "id": 22,
       "c": 1,
       "n": "Assaku Plaguebringer",
       "cn": "阿萨库散疫者",
@@ -217,7 +177,7 @@
       "u": "assaku-plaguebringer"
     },
     {
-      "id": 28,
+      "id": 23,
       "c": 1,
       "n": "Assaku Plague Lord",
       "cn": "阿萨库瘟疫领主",
@@ -225,7 +185,7 @@
       "u": "assaku-plague-lord"
     },
     {
-      "id": 29,
+      "id": 24,
       "c": 1,
       "n": "Camazotz",
       "cn": "卡玛佐兹",
@@ -233,7 +193,7 @@
       "u": "camazotz"
     },
     {
-      "id": 30,
+      "id": 25,
       "c": 1,
       "n": "Camazotz, Elder",
       "cn": "长老卡玛佐兹",
@@ -241,7 +201,7 @@
       "u": "camazotz-elder"
     },
     {
-      "id": 31,
+      "id": 26,
       "c": 1,
       "n": "Camazotz, True",
       "cn": "真祖卡玛佐兹",
@@ -249,7 +209,7 @@
       "u": "camazotz-true"
     },
     {
-      "id": 32,
+      "id": 27,
       "c": 1,
       "n": "Bone Devil Magus",
       "cn": "骨魔魔导师",
@@ -257,7 +217,7 @@
       "u": "bone-devil-magus"
     },
     {
-      "id": 33,
+      "id": 28,
       "c": 1,
       "n": "Bone Devil High Magus",
       "cn": "骨魔高阶魔导师",
@@ -265,7 +225,7 @@
       "u": "bone-devil-high-magus"
     },
     {
-      "id": 34,
+      "id": 29,
       "c": 1,
       "n": "Bone Devil Arch-Magus",
       "cn": "骨魔大魔导师",
@@ -273,7 +233,7 @@
       "u": "bone-devil-arch-magus"
     },
     {
-      "id": 35,
+      "id": 30,
       "c": 1,
       "n": "Krampus",
       "cn": "坎卜斯",
@@ -281,7 +241,7 @@
       "u": "krampus"
     },
     {
-      "id": 36,
+      "id": 31,
       "c": 1,
       "n": "Krampus, Elder",
       "cn": "长老坎卜斯",
@@ -289,7 +249,7 @@
       "u": "krampus-elder"
     },
     {
-      "id": 37,
+      "id": 32,
       "c": 1,
       "n": "Krampus Lord",
       "cn": "坎卜斯领主",
@@ -297,7 +257,7 @@
       "u": "krampus-lord"
     },
     {
-      "id": 38,
+      "id": 33,
       "c": 1,
       "n": "Kurson",
       "cn": "库尔松",
@@ -305,7 +265,7 @@
       "u": "kurson"
     },
     {
-      "id": 39,
+      "id": 34,
       "c": 1,
       "n": "Kurson General",
       "cn": "库尔松将军",
@@ -313,7 +273,7 @@
       "u": "kurson-general"
     },
     {
-      "id": 40,
+      "id": 35,
       "c": 1,
       "n": "Kurson, The Great King",
       "cn": "大君王库尔松",
@@ -321,7 +281,7 @@
       "u": "kurson-the-great-king"
     },
     {
-      "id": 41,
+      "id": 36,
       "c": 1,
       "n": "Ronove",
       "cn": "罗诺威",
@@ -329,7 +289,7 @@
       "u": "ronove"
     },
     {
-      "id": 42,
+      "id": 37,
       "c": 1,
       "n": "Ronove, Greater",
       "cn": "高等罗诺威",
@@ -337,7 +297,7 @@
       "u": "ronove-greater"
     },
     {
-      "id": 43,
+      "id": 38,
       "c": 1,
       "n": "Ronove, Marquis of Hell",
       "cn": "地狱侯爵罗诺威",
@@ -345,7 +305,7 @@
       "u": "ronove-marquis-of-hell"
     },
     {
-      "id": 44,
+      "id": 39,
       "c": 1,
       "n": "Abyssal Young Brass Dragon",
       "cn": "深渊青年黄铜龙",
@@ -353,7 +313,7 @@
       "u": "abyssal-young-brass-dragon"
     },
     {
-      "id": 45,
+      "id": 40,
       "c": 1,
       "n": "Abyssal Adult Brass Dragon",
       "cn": "深渊成年黄铜龙",
@@ -361,7 +321,7 @@
       "u": "abyssal-adult-brass-dragon"
     },
     {
-      "id": 46,
+      "id": 41,
       "c": 1,
       "n": "Abyssal Ancient Brass Dragon",
       "cn": "深渊远古黄铜龙",
@@ -369,7 +329,7 @@
       "u": "abyssal-ancient-brass-dragon"
     },
     {
-      "id": 47,
+      "id": 42,
       "c": 1,
       "n": "Abyssal Young Copper Dragon",
       "cn": "深渊青年赤铜龙",
@@ -377,7 +337,7 @@
       "u": "abyssal-young-copper-dragon"
     },
     {
-      "id": 48,
+      "id": 43,
       "c": 1,
       "n": "Abyssal Adult Copper Dragon",
       "cn": "深渊成年赤铜龙",
@@ -385,7 +345,7 @@
       "u": "abyssal-adult-copper-dragon"
     },
     {
-      "id": 49,
+      "id": 44,
       "c": 1,
       "n": "Abyssal Ancient Copper Dragon",
       "cn": "深渊远古赤铜龙",
@@ -393,7 +353,7 @@
       "u": "abyssal-ancient-copper-dragon"
     },
     {
-      "id": 50,
+      "id": 45,
       "c": 1,
       "n": "Abyssal Young Silver Dragon",
       "cn": "深渊青年银龙",
@@ -401,7 +361,7 @@
       "u": "abyssal-young-silver-dragon"
     },
     {
-      "id": 51,
+      "id": 46,
       "c": 1,
       "n": "Abyssal Adult Silver Dragon",
       "cn": "深渊成年银龙",
@@ -409,7 +369,7 @@
       "u": "abyssal-adult-silver-dragon"
     },
     {
-      "id": 52,
+      "id": 47,
       "c": 1,
       "n": "Abyssal Ancient Silver Dragon",
       "cn": "深渊远古银龙",
@@ -417,7 +377,7 @@
       "u": "abyssal-ancient-silver-dragon"
     },
     {
-      "id": 53,
+      "id": 48,
       "c": 1,
       "n": "Infernal Young Bronze Dragon",
       "cn": "炼狱青年青铜龙",
@@ -425,7 +385,7 @@
       "u": "infernal-young-bronze-dragon"
     },
     {
-      "id": 54,
+      "id": 49,
       "c": 1,
       "n": "Infernal Adult Bronze Dragon",
       "cn": "炼狱成年青铜龙",
@@ -433,7 +393,7 @@
       "u": "infernal-adult-bronze-dragon"
     },
     {
-      "id": 55,
+      "id": 50,
       "c": 1,
       "n": "Infernal Ancient Bronze Dragon",
       "cn": "炼狱远古青铜龙",
@@ -441,7 +401,7 @@
       "u": "infernal-ancient-bronze-dragon"
     },
     {
-      "id": 56,
+      "id": 51,
       "c": 1,
       "n": "Infernal Young Gold Dragon",
       "cn": "炼狱青年金龙",
@@ -449,7 +409,7 @@
       "u": "infernal-young-gold-dragon"
     },
     {
-      "id": 57,
+      "id": 52,
       "c": 1,
       "n": "Infernal Adult Gold Dragon",
       "cn": "炼狱成年金龙",
@@ -457,7 +417,7 @@
       "u": "infernal-adult-gold-dragon"
     },
     {
-      "id": 58,
+      "id": 53,
       "c": 1,
       "n": "Infernal Ancient Gold Dragon",
       "cn": "炼狱远古金龙",
@@ -465,7 +425,7 @@
       "u": "infernal-ancient-gold-dragon"
     },
     {
-      "id": 59,
+      "id": 54,
       "c": 1,
       "n": "Brine Drake, Young",
       "cn": "青年盐水龙兽",
@@ -473,7 +433,7 @@
       "u": "brine-drake-young"
     },
     {
-      "id": 60,
+      "id": 55,
       "c": 1,
       "n": "Brine Drake, Adult",
       "cn": "成年盐水龙兽",
@@ -481,7 +441,7 @@
       "u": "brine-drake-adult"
     },
     {
-      "id": 61,
+      "id": 56,
       "c": 1,
       "n": "Brine Drake, Ancient",
       "cn": "远古盐水龙兽",
@@ -489,7 +449,7 @@
       "u": "brine-drake-ancient"
     },
     {
-      "id": 62,
+      "id": 57,
       "c": 1,
       "n": "Deep Drake, Young",
       "cn": "青年深龙兽",
@@ -497,7 +457,7 @@
       "u": "deep-drake-young"
     },
     {
-      "id": 63,
+      "id": 58,
       "c": 1,
       "n": "Deep Drake, Adult",
       "cn": "成年深龙兽",
@@ -505,7 +465,7 @@
       "u": "deep-drake-adult"
     },
     {
-      "id": 64,
+      "id": 59,
       "c": 1,
       "n": "Deep Drake, Ancient",
       "cn": "远古深龙兽",
@@ -513,7 +473,7 @@
       "u": "deep-drake-ancient"
     },
     {
-      "id": 65,
+      "id": 60,
       "c": 1,
       "n": "Desert Drake, Young",
       "cn": "青年荒漠龙兽",
@@ -521,7 +481,7 @@
       "u": "desert-drake-young"
     },
     {
-      "id": 66,
+      "id": 61,
       "c": 1,
       "n": "Desert Drake, Adult",
       "cn": "成年荒漠龙兽",
@@ -529,7 +489,7 @@
       "u": "desert-drake-adult"
     },
     {
-      "id": 67,
+      "id": 62,
       "c": 1,
       "n": "Desert Drake, Ancient",
       "cn": "远古荒漠龙兽",
@@ -537,7 +497,7 @@
       "u": "desert-drake-ancient"
     },
     {
-      "id": 68,
+      "id": 63,
       "c": 1,
       "n": "Forest Drake, Young",
       "cn": "青年森林龙兽",
@@ -545,7 +505,7 @@
       "u": "forest-drake-young"
     },
     {
-      "id": 69,
+      "id": 64,
       "c": 1,
       "n": "Forest Drake, Adult",
       "cn": "成年森林龙兽",
@@ -553,7 +513,7 @@
       "u": "forest-drake-adult"
     },
     {
-      "id": 70,
+      "id": 65,
       "c": 1,
       "n": "Forest Drake, Ancient",
       "cn": "远古森林龙兽",
@@ -561,7 +521,7 @@
       "u": "forest-drake-ancient"
     },
     {
-      "id": 71,
+      "id": 66,
       "c": 1,
       "n": "Ice Drake, Young",
       "cn": "青年冰龙兽",
@@ -569,7 +529,7 @@
       "u": "ice-drake-young"
     },
     {
-      "id": 72,
+      "id": 67,
       "c": 1,
       "n": "Ice Drake, Adult",
       "cn": "成年冰龙兽",
@@ -577,7 +537,7 @@
       "u": "ice-drake-adult"
     },
     {
-      "id": 73,
+      "id": 68,
       "c": 1,
       "n": "Ice Drake, Ancient",
       "cn": "远古冰龙兽",
@@ -585,7 +545,7 @@
       "u": "ice-drake-ancient"
     },
     {
-      "id": 74,
+      "id": 69,
       "c": 1,
       "n": "Magma Drake, Young",
       "cn": "青年熔岩龙兽",
@@ -593,7 +553,7 @@
       "u": "magma-drake-young"
     },
     {
-      "id": 75,
+      "id": 70,
       "c": 1,
       "n": "Magma Drake, Adult",
       "cn": "成年熔岩龙兽",
@@ -601,7 +561,7 @@
       "u": "magma-drake-adult"
     },
     {
-      "id": 76,
+      "id": 71,
       "c": 1,
       "n": "Magma Drake, Ancient",
       "cn": "远古熔岩龙兽",
@@ -609,7 +569,7 @@
       "u": "magma-drake-ancient"
     },
     {
-      "id": 77,
+      "id": 72,
       "c": 1,
       "n": "Mountain Drake, Young",
       "cn": "青年山地龙兽",
@@ -617,7 +577,7 @@
       "u": "mountain-drake-young"
     },
     {
-      "id": 78,
+      "id": 73,
       "c": 1,
       "n": "Mountain Drake, Adult",
       "cn": "成年山地龙兽",
@@ -625,7 +585,7 @@
       "u": "mountain-drake-adult"
     },
     {
-      "id": 79,
+      "id": 74,
       "c": 1,
       "n": "Mountain Drake, Ancient",
       "cn": "远古山地龙兽",
@@ -633,7 +593,7 @@
       "u": "mountain-drake-ancient"
     },
     {
-      "id": 80,
+      "id": 75,
       "c": 1,
       "n": "Swamp Drake, Young",
       "cn": "青年沼泽龙兽",
@@ -641,7 +601,7 @@
       "u": "swamp-drake-young"
     },
     {
-      "id": 81,
+      "id": 76,
       "c": 1,
       "n": "Swamp Drake, Adult",
       "cn": "成年沼泽龙兽",
@@ -649,7 +609,7 @@
       "u": "swamp-drake-adult"
     },
     {
-      "id": 82,
+      "id": 77,
       "c": 1,
       "n": "Swamp Drake, Ancient",
       "cn": "远古沼泽龙兽",
@@ -657,7 +617,7 @@
       "u": "swamp-drake-ancient"
     },
     {
-      "id": 83,
+      "id": 78,
       "c": 1,
       "n": "Tundra Drake, Young",
       "cn": "青年冻原龙兽",
@@ -665,7 +625,7 @@
       "u": "tundra-drake-young"
     },
     {
-      "id": 84,
+      "id": 79,
       "c": 1,
       "n": "Tundra Drake, Adult",
       "cn": "成年冻原龙兽",
@@ -673,7 +633,7 @@
       "u": "tundra-drake-adult"
     },
     {
-      "id": 85,
+      "id": 80,
       "c": 1,
       "n": "Tundra Drake, Ancient",
       "cn": "远古冻原龙兽",
@@ -681,7 +641,7 @@
       "u": "tundra-drake-ancient"
     },
     {
-      "id": 86,
+      "id": 81,
       "c": 1,
       "n": "Ghourling",
       "cn": "古尔兽人",
@@ -689,7 +649,7 @@
       "u": "ghourling"
     },
     {
-      "id": 87,
+      "id": 82,
       "c": 1,
       "n": "Ghourling Berserker",
       "cn": "古尔兽人狂战士",
@@ -697,7 +657,7 @@
       "u": "ghourling-berserker"
     },
     {
-      "id": 88,
+      "id": 83,
       "c": 1,
       "n": "Ghourling Captain",
       "cn": "古尔兽人队长",
@@ -705,7 +665,7 @@
       "u": "ghourling-captain"
     },
     {
-      "id": 89,
+      "id": 84,
       "c": 1,
       "n": "Ghourling Priest",
       "cn": "古尔兽人祭司",
@@ -713,7 +673,7 @@
       "u": "ghourling-priest"
     },
     {
-      "id": 90,
+      "id": 85,
       "c": 1,
       "n": "Ghourling Scout",
       "cn": "古尔兽人斥候",
@@ -721,7 +681,7 @@
       "u": "ghourling-scout"
     },
     {
-      "id": 91,
+      "id": 86,
       "c": 1,
       "n": "Ghourling Shaman",
       "cn": "古尔兽人萨满",
@@ -729,7 +689,7 @@
       "u": "ghourling-shaman"
     },
     {
-      "id": 92,
+      "id": 87,
       "c": 1,
       "n": "Ghourling War Chief",
       "cn": "古尔兽人战酋",
@@ -737,7 +697,7 @@
       "u": "ghourling-war-chief"
     },
     {
-      "id": 93,
+      "id": 88,
       "c": 1,
       "n": "Ghourling Warlock",
       "cn": "古尔兽人邪术师",
@@ -745,7 +705,7 @@
       "u": "ghourling-warlock"
     },
     {
-      "id": 94,
+      "id": 89,
       "c": 1,
       "n": "Desert Giant",
       "cn": "荒漠巨人",
@@ -753,7 +713,7 @@
       "u": "desert-giant"
     },
     {
-      "id": 95,
+      "id": 90,
       "c": 1,
       "n": "Desert Giant Shaman",
       "cn": "荒漠巨人萨满",
@@ -761,7 +721,7 @@
       "u": "desert-giant-shaman"
     },
     {
-      "id": 96,
+      "id": 91,
       "c": 1,
       "n": "Desert Giant Chieftain",
       "cn": "荒漠巨人酋长",
@@ -769,7 +729,7 @@
       "u": "desert-giant-chieftain"
     },
     {
-      "id": 97,
+      "id": 92,
       "c": 1,
       "n": "Forest Giant",
       "cn": "森林巨人",
@@ -777,7 +737,7 @@
       "u": "forest-giant"
     },
     {
-      "id": 98,
+      "id": 93,
       "c": 1,
       "n": "Forest Giant Shaman",
       "cn": "森林巨人萨满",
@@ -785,7 +745,7 @@
       "u": "forest-giant-shaman"
     },
     {
-      "id": 99,
+      "id": 94,
       "c": 1,
       "n": "Forest Giant Chieftain",
       "cn": "森林巨人酋长",
@@ -793,7 +753,7 @@
       "u": "forest-giant-chieftain"
     },
     {
-      "id": 100,
+      "id": 95,
       "c": 1,
       "n": "Sea Giant",
       "cn": "海洋巨人",
@@ -801,7 +761,7 @@
       "u": "sea-giant"
     },
     {
-      "id": 101,
+      "id": 96,
       "c": 1,
       "n": "Sea Giant Shaman",
       "cn": "海洋巨人萨满",
@@ -809,7 +769,7 @@
       "u": "sea-giant-shaman"
     },
     {
-      "id": 102,
+      "id": 97,
       "c": 1,
       "n": "Sea Giant Chieftain",
       "cn": "海洋巨人酋长",
@@ -817,7 +777,7 @@
       "u": "sea-giant-chieftain"
     },
     {
-      "id": 103,
+      "id": 98,
       "c": 1,
       "n": "Swamp Giant",
       "cn": "沼泽巨人",
@@ -825,7 +785,7 @@
       "u": "swamp-giant"
     },
     {
-      "id": 104,
+      "id": 99,
       "c": 1,
       "n": "Swamp Giant Witch Doctor",
       "cn": "沼泽巨人巫医",
@@ -833,7 +793,7 @@
       "u": "swamp-giant-witch-doctor"
     },
     {
-      "id": 105,
+      "id": 100,
       "c": 1,
       "n": "Swamp Giant Chieftain",
       "cn": "沼泽巨人酋长",
@@ -841,7 +801,7 @@
       "u": "swamp-giant-chieftain"
     },
     {
-      "id": 106,
+      "id": 101,
       "c": 1,
       "n": "Tundra Giant",
       "cn": "冻原巨人",
@@ -849,7 +809,7 @@
       "u": "tundra-giant"
     },
     {
-      "id": 107,
+      "id": 102,
       "c": 1,
       "n": "Tundra Giant Shaman",
       "cn": "冻原巨人萨满",
@@ -857,7 +817,7 @@
       "u": "tundra-giant-shaman"
     },
     {
-      "id": 108,
+      "id": 103,
       "c": 1,
       "n": "Tundra Giant Khan",
       "cn": "冻原巨人可汗",
@@ -865,7 +825,7 @@
       "u": "tundra-giant-khan"
     },
     {
-      "id": 109,
+      "id": 104,
       "c": 1,
       "n": "Glatisant",
       "cn": "格拉提桑",
@@ -873,7 +833,7 @@
       "u": "glatisant"
     },
     {
-      "id": 110,
+      "id": 105,
       "c": 1,
       "n": "Glatisant Alpha",
       "cn": "格拉提桑头领",
@@ -881,7 +841,7 @@
       "u": "glatisant-alpha"
     },
     {
-      "id": 111,
+      "id": 106,
       "c": 1,
       "n": "Glatisant, Ancient",
       "cn": "远古格拉提桑",
@@ -889,7 +849,7 @@
       "u": "glatisant-ancient"
     },
     {
-      "id": 112,
+      "id": 107,
       "c": 1,
       "n": "Dunghill Golem, Lesser",
       "cn": "次级粪秽魔像",
@@ -897,7 +857,7 @@
       "u": "dunghill-golem-lesser"
     },
     {
-      "id": 113,
+      "id": 108,
       "c": 1,
       "n": "Dunghill Golem",
       "cn": "粪秽魔像",
@@ -905,7 +865,7 @@
       "u": "dunghill-golem"
     },
     {
-      "id": 114,
+      "id": 109,
       "c": 1,
       "n": "Dunghill Golem, Greater",
       "cn": "高等粪秽魔像",
@@ -913,7 +873,7 @@
       "u": "dunghill-golem-greater"
     },
     {
-      "id": 115,
+      "id": 110,
       "c": 1,
       "n": "Magma Golem",
       "cn": "熔岩魔像",
@@ -921,7 +881,7 @@
       "u": "magma-golem"
     },
     {
-      "id": 116,
+      "id": 111,
       "c": 1,
       "n": "Magma Colossus",
       "cn": "熔岩巨像",
@@ -929,7 +889,7 @@
       "u": "magma-colossus"
     },
     {
-      "id": 117,
+      "id": 112,
       "c": 1,
       "n": "Infernal Colossus",
       "cn": "炼狱巨像",
@@ -937,7 +897,7 @@
       "u": "infernal-colossus"
     },
     {
-      "id": 118,
+      "id": 113,
       "c": 1,
       "n": "Snow Golem",
       "cn": "雪魔像",
@@ -945,7 +905,7 @@
       "u": "snow-golem"
     },
     {
-      "id": 119,
+      "id": 114,
       "c": 1,
       "n": "Snow Golem, Greater",
       "cn": "高等雪魔像",
@@ -953,7 +913,7 @@
       "u": "snow-golem-greater"
     },
     {
-      "id": 120,
+      "id": 115,
       "c": 1,
       "n": "Snow Golem, Ancient",
       "cn": "远古雪魔像",
@@ -961,7 +921,7 @@
       "u": "snow-golem-ancient"
     },
     {
-      "id": 121,
+      "id": 116,
       "c": 1,
       "n": "Grendol",
       "cn": "格伦多尔",
@@ -969,7 +929,7 @@
       "u": "grendol"
     },
     {
-      "id": 122,
+      "id": 117,
       "c": 1,
       "n": "Grendol Berserker",
       "cn": "格伦多尔狂战士",
@@ -977,7 +937,7 @@
       "u": "grendol-berserker"
     },
     {
-      "id": 123,
+      "id": 118,
       "c": 1,
       "n": "Grendol Chieftain",
       "cn": "格伦多尔酋长",
@@ -985,7 +945,7 @@
       "u": "grendol-chieftain"
     },
     {
-      "id": 124,
+      "id": 119,
       "c": 1,
       "n": "Haghead Creeper",
       "cn": "鬼婆颅藤",
@@ -993,7 +953,7 @@
       "u": "haghead-creeper"
     },
     {
-      "id": 125,
+      "id": 120,
       "c": 1,
       "n": "Haghead Creeper, Elder",
       "cn": "长老鬼婆颅藤",
@@ -1001,7 +961,7 @@
       "u": "haghead-creeper-elder"
     },
     {
-      "id": 126,
+      "id": 121,
       "c": 1,
       "n": "Haghead Creeper, Ancient",
       "cn": "远古鬼婆颅藤",
@@ -1009,7 +969,7 @@
       "u": "haghead-creeper-ancient"
     },
     {
-      "id": 127,
+      "id": 122,
       "c": 1,
       "n": "Green Hagling",
       "cn": "绿鬼婆幼体",
@@ -1017,7 +977,7 @@
       "u": "green-hagling"
     },
     {
-      "id": 128,
+      "id": 123,
       "c": 1,
       "n": "Night Hagling",
       "cn": "夜鬼婆幼体",
@@ -1025,7 +985,7 @@
       "u": "night-hagling"
     },
     {
-      "id": 129,
+      "id": 124,
       "c": 1,
       "n": "Sea Hagling",
       "cn": "海鬼婆幼体",
@@ -1033,7 +993,7 @@
       "u": "sea-hagling"
     },
     {
-      "id": 130,
+      "id": 125,
       "c": 1,
       "n": "Half-Black Dragon Minotaur",
       "cn": "半黑龙牛头人",
@@ -1041,7 +1001,7 @@
       "u": "half-black-dragon-minotaur"
     },
     {
-      "id": 131,
+      "id": 126,
       "c": 1,
       "n": "Half-Black Dragon Minotaur Gladiator",
       "cn": "半黑龙牛头人角斗士",
@@ -1049,7 +1009,7 @@
       "u": "half-black-dragon-minotaur-gladiator"
     },
     {
-      "id": 132,
+      "id": 127,
       "c": 1,
       "n": "Half-Black Dragon Minotaur Gladiator Champion",
       "cn": "半黑龙牛头人角斗冠军",
@@ -1057,7 +1017,7 @@
       "u": "half-black-dragon-minotaur-gladiator-champion"
     },
     {
-      "id": 133,
+      "id": 128,
       "c": 1,
       "n": "Half-Black Dragon Ogre",
       "cn": "半黑龙食人魔",
@@ -1065,7 +1025,7 @@
       "u": "half-black-dragon-ogre"
     },
     {
-      "id": 134,
+      "id": 129,
       "c": 1,
       "n": "Half-Black Dragon Ogre Mauler",
       "cn": "半黑龙食人魔重锤手",
@@ -1073,7 +1033,7 @@
       "u": "half-black-dragon-ogre-mauler"
     },
     {
-      "id": 135,
+      "id": 130,
       "c": 1,
       "n": "Half-Black Dragon Ogre Boss",
       "cn": "半黑龙食人魔首领",
@@ -1081,7 +1041,7 @@
       "u": "half-black-dragon-ogre-boss"
     },
     {
-      "id": 136,
+      "id": 131,
       "c": 1,
       "n": "Young Half-Blue Dragon Bulette",
       "cn": "青年半蓝龙鲨蜥",
@@ -1089,7 +1049,7 @@
       "u": "young-half-blue-dragon-bulette"
     },
     {
-      "id": 137,
+      "id": 132,
       "c": 1,
       "n": "Adult Half-Blue Dragon Bulette",
       "cn": "成年半蓝龙鲨蜥",
@@ -1097,7 +1057,7 @@
       "u": "adult-half-blue-dragon-bulette"
     },
     {
-      "id": 138,
+      "id": 133,
       "c": 1,
       "n": "Ancient Half-Blue Dragon Bulette",
       "cn": "远古半蓝龙鲨蜥",
@@ -1105,7 +1065,7 @@
       "u": "ancient-half-blue-dragon-bulette"
     },
     {
-      "id": 139,
+      "id": 134,
       "c": 1,
       "n": "Half-Blue Dragon Ettin",
       "cn": "半蓝龙双头巨人",
@@ -1113,7 +1073,7 @@
       "u": "half-blue-dragon-ettin"
     },
     {
-      "id": 140,
+      "id": 135,
       "c": 1,
       "n": "Half-Blue Dragon Ettin Sentinel",
       "cn": "半蓝龙双头巨人哨卫",
@@ -1121,7 +1081,7 @@
       "u": "half-blue-dragon-ettin-sentinel"
     },
     {
-      "id": 141,
+      "id": 136,
       "c": 1,
       "n": "Half-Blue Dragon Ettin Boss",
       "cn": "半蓝龙双头巨人首领",
@@ -1129,7 +1089,7 @@
       "u": "half-blue-dragon-ettin-boss"
     },
     {
-      "id": 142,
+      "id": 137,
       "c": 1,
       "n": "Half-Green Dragon Spirit Naga",
       "cn": "半绿龙阴魂纳迦",
@@ -1137,7 +1097,7 @@
       "u": "half-green-dragon-spirit-naga"
     },
     {
-      "id": 143,
+      "id": 138,
       "c": 1,
       "n": "Elder Half-Green Dragon Spirit Naga",
       "cn": "长老半绿龙阴魂纳迦",
@@ -1145,7 +1105,7 @@
       "u": "elder-half-green-dragon-spirit-naga"
     },
     {
-      "id": 144,
+      "id": 139,
       "c": 1,
       "n": "Ancient Half-Green Dragon Spirit Naga",
       "cn": "远古半绿龙阴魂纳迦",
@@ -1153,7 +1113,7 @@
       "u": "ancient-half-green-dragon-spirit-naga"
     },
     {
-      "id": 145,
+      "id": 140,
       "c": 1,
       "n": "Half-Green Dragon Troll",
       "cn": "半绿龙巨魔",
@@ -1161,7 +1121,7 @@
       "u": "half-green-dragon-troll"
     },
     {
-      "id": 146,
+      "id": 141,
       "c": 1,
       "n": "Half-Green Dragon Troll Ravager",
       "cn": "半绿龙巨魔蹂躏者",
@@ -1169,7 +1129,7 @@
       "u": "half-green-dragon-troll-ravager"
     },
     {
-      "id": 147,
+      "id": 142,
       "c": 1,
       "n": "Half-Green Dragon Troll Boss",
       "cn": "半绿龙巨魔首领",
@@ -1177,7 +1137,7 @@
       "u": "half-green-dragon-troll-boss"
     },
     {
-      "id": 148,
+      "id": 143,
       "c": 1,
       "n": "Half-Red Dragon Fire Giant",
       "cn": "半红龙火巨人",
@@ -1185,7 +1145,7 @@
       "u": "half-red-dragon-fire-giant"
     },
     {
-      "id": 149,
+      "id": 144,
       "c": 1,
       "n": "Half-Red Dragon Fire Giant Champion",
       "cn": "半红龙火巨人勇士",
@@ -1193,7 +1153,7 @@
       "u": "half-red-dragon-fire-giant-champion"
     },
     {
-      "id": 150,
+      "id": 145,
       "c": 1,
       "n": "Half-Red Dragon Fire Giant Boss",
       "cn": "半红龙火巨人首领",
@@ -1201,7 +1161,7 @@
       "u": "half-red-dragon-fire-giant-boss"
     },
     {
-      "id": 151,
+      "id": 146,
       "c": 1,
       "n": "Half-Red Dragon Tyrannosaurus Rex",
       "cn": "半红龙雷克斯暴龙",
@@ -1209,7 +1169,7 @@
       "u": "half-red-dragon-tyrannosaurus-rex"
     },
     {
-      "id": 152,
+      "id": 147,
       "c": 1,
       "n": "Elder Half-Red Dragon Tyrannosaurus Rex",
       "cn": "长老半红龙雷克斯暴龙",
@@ -1217,7 +1177,7 @@
       "u": "elder-half-red-dragon-tyrannosaurus-rex"
     },
     {
-      "id": 153,
+      "id": 148,
       "c": 1,
       "n": "Ancient Half-Red Dragon Tyrannosaurus Rex",
       "cn": "远古半红龙雷克斯暴龙",
@@ -1225,7 +1185,7 @@
       "u": "ancient-half-red-dragon-tyrannosaurus-rex"
     },
     {
-      "id": 154,
+      "id": 149,
       "c": 1,
       "n": "Half-White Dragon Frost Giant",
       "cn": "半白龙霜巨人",
@@ -1233,7 +1193,7 @@
       "u": "half-white-dragon-frost-giant"
     },
     {
-      "id": 155,
+      "id": 150,
       "c": 1,
       "n": "Half-White Dragon Frost Giant Berserker",
       "cn": "半白龙霜巨人狂战士",
@@ -1241,7 +1201,7 @@
       "u": "half-white-dragon-frost-giant-berserker"
     },
     {
-      "id": 156,
+      "id": 151,
       "c": 1,
       "n": "Half-White Dragon Frost Giant Boss",
       "cn": "半白龙霜巨人首领",
@@ -1249,7 +1209,7 @@
       "u": "half-white-dragon-frost-giant-boss"
     },
     {
-      "id": 157,
+      "id": 152,
       "c": 1,
       "n": "Half-White Dragon Triceratops",
       "cn": "半白龙三角龙",
@@ -1257,7 +1217,7 @@
       "u": "half-white-dragon-triceratops"
     },
     {
-      "id": 158,
+      "id": 153,
       "c": 1,
       "n": "Elder Half-White Dragon Triceratops",
       "cn": "长老半白龙三角龙",
@@ -1265,7 +1225,7 @@
       "u": "elder-half-white-dragon-triceratops"
     },
     {
-      "id": 159,
+      "id": 154,
       "c": 1,
       "n": "Ancient Half-White Dragon Triceratops",
       "cn": "远古半白龙三角龙",
@@ -1273,7 +1233,7 @@
       "u": "ancient-half-white-dragon-triceratops"
     },
     {
-      "id": 160,
+      "id": 155,
       "c": 1,
       "n": "Hydralisk",
       "cn": "刺蛇怪",
@@ -1281,7 +1241,7 @@
       "u": "hydralisk"
     },
     {
-      "id": 161,
+      "id": 156,
       "c": 1,
       "n": "Hydralisk, Greater",
       "cn": "高等刺蛇怪",
@@ -1289,7 +1249,7 @@
       "u": "hydralisk-greater"
     },
     {
-      "id": 162,
+      "id": 157,
       "c": 1,
       "n": "Hydralisk, Ancient",
       "cn": "远古刺蛇怪",
@@ -1297,7 +1257,7 @@
       "u": "hydralisk-ancient"
     },
     {
-      "id": 163,
+      "id": 158,
       "c": 1,
       "n": "Infernal Couatl",
       "cn": "炼狱羽蛇",
@@ -1305,7 +1265,7 @@
       "u": "infernal-couatl"
     },
     {
-      "id": 164,
+      "id": 159,
       "c": 1,
       "n": "Infernal Couatl, Greater",
       "cn": "高等炼狱羽蛇",
@@ -1313,7 +1273,7 @@
       "u": "infernal-couatl-greater"
     },
     {
-      "id": 165,
+      "id": 160,
       "c": 1,
       "n": "Infernal Couatl, Ancient",
       "cn": "远古炼狱羽蛇",
@@ -1321,7 +1281,7 @@
       "u": "infernal-couatl-ancient"
     },
     {
-      "id": 166,
+      "id": 161,
       "c": 1,
       "n": "Infernal Manticore",
       "cn": "炼狱刺尾狮",
@@ -1329,7 +1289,7 @@
       "u": "infernal-manticore"
     },
     {
-      "id": 167,
+      "id": 162,
       "c": 1,
       "n": "Infernal Manticore Deceiver",
       "cn": "炼狱刺尾狮欺瞒者",
@@ -1337,7 +1297,7 @@
       "u": "infernal-manticore-deceiver"
     },
     {
-      "id": 168,
+      "id": 163,
       "c": 1,
       "n": "Infernal Manticore, Ancient",
       "cn": "远古炼狱刺尾狮",
@@ -1345,7 +1305,7 @@
       "u": "infernal-manticore-ancient"
     },
     {
-      "id": 169,
+      "id": 164,
       "c": 1,
       "n": "Infernal Gynosphinx",
       "cn": "炼狱女面斯芬克斯",
@@ -1353,7 +1313,7 @@
       "u": "infernal-gynosphinx"
     },
     {
-      "id": 170,
+      "id": 165,
       "c": 1,
       "n": "Infernal Androsphinx",
       "cn": "炼狱男面斯芬克斯",
@@ -1361,7 +1321,7 @@
       "u": "infernal-androsphinx"
     },
     {
-      "id": 171,
+      "id": 166,
       "c": 1,
       "n": "Infernal Androsphinx, Ancient",
       "cn": "远古炼狱男面斯芬克斯",
@@ -1369,7 +1329,7 @@
       "u": "infernal-androsphinx-ancient"
     },
     {
-      "id": 172,
+      "id": 167,
       "c": 1,
       "n": "Infernal Wyvern",
       "cn": "炼狱飞龙",
@@ -1377,7 +1337,7 @@
       "u": "infernal-wyvern"
     },
     {
-      "id": 173,
+      "id": 168,
       "c": 1,
       "n": "Infernal Wyvern, Greater",
       "cn": "高等炼狱飞龙",
@@ -1385,7 +1345,7 @@
       "u": "infernal-wyvern-greater"
     },
     {
-      "id": 174,
+      "id": 169,
       "c": 1,
       "n": "Infernal Wyvern, Ancient",
       "cn": "远古炼狱飞龙",
@@ -1393,7 +1353,7 @@
       "u": "infernal-wyvern-ancient"
     },
     {
-      "id": 175,
+      "id": 170,
       "c": 1,
       "n": "Jack-o'-Lantern",
       "cn": "杰克南瓜怪",
@@ -1401,7 +1361,7 @@
       "u": "jack-o-lantern"
     },
     {
-      "id": 176,
+      "id": 171,
       "c": 1,
       "n": "Jack-o'-Lantern, Greater",
       "cn": "高等杰克南瓜怪",
@@ -1409,7 +1369,7 @@
       "u": "jack-o-lantern-greater"
     },
     {
-      "id": 177,
+      "id": 172,
       "c": 1,
       "n": "Jack-o'-Lantern, Legendary",
       "cn": "传奇杰克南瓜怪",
@@ -1417,7 +1377,7 @@
       "u": "jack-o-lantern-legendary"
     },
     {
-      "id": 178,
+      "id": 173,
       "c": 1,
       "n": "Karakoncolos",
       "cn": "卡拉孔科洛斯",
@@ -1425,7 +1385,7 @@
       "u": "karakoncolos"
     },
     {
-      "id": 179,
+      "id": 174,
       "c": 1,
       "n": "Karakoncolos, Elder",
       "cn": "长老卡拉孔科洛斯",
@@ -1433,7 +1393,7 @@
       "u": "karakoncolos-elder"
     },
     {
-      "id": 180,
+      "id": 175,
       "c": 1,
       "n": "Karakoncolos Lord",
       "cn": "卡拉孔科洛斯领主",
@@ -1441,7 +1401,7 @@
       "u": "karakoncolos-lord"
     },
     {
-      "id": 181,
+      "id": 176,
       "c": 1,
       "n": "Kumiho",
       "cn": "九尾狐妖",
@@ -1449,7 +1409,7 @@
       "u": "kumiho"
     },
     {
-      "id": 182,
+      "id": 177,
       "c": 1,
       "n": "Kumiho, Elder",
       "cn": "长老九尾狐妖",
@@ -1457,7 +1417,7 @@
       "u": "kumiho-elder"
     },
     {
-      "id": 183,
+      "id": 178,
       "c": 1,
       "n": "Kumiho, Ancient",
       "cn": "远古九尾狐妖",
@@ -1465,7 +1425,7 @@
       "u": "kumiho-ancient"
     },
     {
-      "id": 184,
+      "id": 179,
       "c": 1,
       "n": "Latawiec",
       "cn": "拉塔维茨风魔",
@@ -1473,7 +1433,7 @@
       "u": "latawiec"
     },
     {
-      "id": 185,
+      "id": 180,
       "c": 1,
       "n": "Latawiec, Greater",
       "cn": "高等拉塔维茨风魔",
@@ -1481,7 +1441,7 @@
       "u": "latawiec-greater"
     },
     {
-      "id": 186,
+      "id": 181,
       "c": 1,
       "n": "Latawiec, Ancient",
       "cn": "远古拉塔维茨风魔",
@@ -1489,7 +1449,7 @@
       "u": "latawiec-ancient"
     },
     {
-      "id": 187,
+      "id": 182,
       "c": 1,
       "n": "Mahaha",
       "cn": "玛哈哈寒魔",
@@ -1497,7 +1457,7 @@
       "u": "mahaha"
     },
     {
-      "id": 188,
+      "id": 183,
       "c": 1,
       "n": "Mahaha, Elder",
       "cn": "长老玛哈哈寒魔",
@@ -1505,7 +1465,7 @@
       "u": "mahaha-elder"
     },
     {
-      "id": 189,
+      "id": 184,
       "c": 1,
       "n": "Mahaha, Ancient",
       "cn": "远古玛哈哈寒魔",
@@ -1513,7 +1473,7 @@
       "u": "mahaha-ancient"
     },
     {
-      "id": 190,
+      "id": 185,
       "c": 1,
       "n": "Mothfiend",
       "cn": "蛾魔",
@@ -1521,7 +1481,7 @@
       "u": "mothfiend"
     },
     {
-      "id": 191,
+      "id": 186,
       "c": 1,
       "n": "Mothfiend, Elder",
       "cn": "长老蛾魔",
@@ -1529,7 +1489,7 @@
       "u": "mothfiend-elder"
     },
     {
-      "id": 192,
+      "id": 187,
       "c": 1,
       "n": "Mothfiend Lord",
       "cn": "蛾魔领主",
@@ -1537,7 +1497,7 @@
       "u": "mothfiend-lord"
     },
     {
-      "id": 193,
+      "id": 188,
       "c": 1,
       "n": "Najahydra",
       "cn": "纳迦多头蛇",
@@ -1545,7 +1505,7 @@
       "u": "najahydra"
     },
     {
-      "id": 194,
+      "id": 189,
       "c": 1,
       "n": "Najahydra, Greater",
       "cn": "高等纳迦多头蛇",
@@ -1553,7 +1513,7 @@
       "u": "najahydra-greater"
     },
     {
-      "id": 195,
+      "id": 190,
       "c": 1,
       "n": "Najahydra, Ancient",
       "cn": "远古纳迦多头蛇",
@@ -1561,7 +1521,7 @@
       "u": "najahydra-ancient"
     },
     {
-      "id": 196,
+      "id": 191,
       "c": 1,
       "n": "Magma Ooze",
       "cn": "熔岩泥怪",
@@ -1569,7 +1529,7 @@
       "u": "magma-ooze"
     },
     {
-      "id": 197,
+      "id": 192,
       "c": 1,
       "n": "Magma Ooze, Enormous",
       "cn": "巨硕熔岩泥怪",
@@ -1577,7 +1537,7 @@
       "u": "magma-ooze-enormous"
     },
     {
-      "id": 198,
+      "id": 193,
       "c": 1,
       "n": "Magma Ooze, Monstrous",
       "cn": "巨怪级熔岩泥怪",
@@ -1585,7 +1545,7 @@
       "u": "magma-ooze-monstrous"
     },
     {
-      "id": 199,
+      "id": 194,
       "c": 1,
       "n": "Necrotic Ooze",
       "cn": "死灵泥怪",
@@ -1593,7 +1553,7 @@
       "u": "necrotic-ooze"
     },
     {
-      "id": 200,
+      "id": 195,
       "c": 1,
       "n": "Necrotic Ooze, Enormous",
       "cn": "巨硕死灵泥怪",
@@ -1601,7 +1561,7 @@
       "u": "necrotic-ooze-enormous"
     },
     {
-      "id": 201,
+      "id": 196,
       "c": 1,
       "n": "Necrotic Ooze, Monstrous",
       "cn": "巨怪级死灵泥怪",
@@ -1609,7 +1569,7 @@
       "u": "necrotic-ooze-monstrous"
     },
     {
-      "id": 202,
+      "id": 197,
       "c": 1,
       "n": "Snow Ooze",
       "cn": "雪泥怪",
@@ -1617,7 +1577,7 @@
       "u": "snow-ooze"
     },
     {
-      "id": 203,
+      "id": 198,
       "c": 1,
       "n": "Snow Ooze, Enormous",
       "cn": "巨硕雪泥怪",
@@ -1625,7 +1585,7 @@
       "u": "snow-ooze-enormous"
     },
     {
-      "id": 204,
+      "id": 199,
       "c": 1,
       "n": "Snow Ooze, Monstrous",
       "cn": "巨怪级雪泥怪",
@@ -1633,7 +1593,7 @@
       "u": "snow-ooze-monstrous"
     },
     {
-      "id": 205,
+      "id": 200,
       "c": 1,
       "n": "Phantom",
       "cn": "鬼魅",
@@ -1641,7 +1601,7 @@
       "u": "phantom"
     },
     {
-      "id": 206,
+      "id": 201,
       "c": 1,
       "n": "Phantom, Greater",
       "cn": "高等鬼魅",
@@ -1649,7 +1609,7 @@
       "u": "phantom-greater"
     },
     {
-      "id": 207,
+      "id": 202,
       "c": 1,
       "n": "Phantom Lord",
       "cn": "鬼魅领主",
@@ -1657,7 +1617,7 @@
       "u": "phantom-lord"
     },
     {
-      "id": 208,
+      "id": 203,
       "c": 1,
       "n": "Scorpicore",
       "cn": "蝎尾狮",
@@ -1665,7 +1625,7 @@
       "u": "scorpicore"
     },
     {
-      "id": 209,
+      "id": 204,
       "c": 1,
       "n": "Scorpicore Alpha",
       "cn": "蝎尾狮头领",
@@ -1673,7 +1633,7 @@
       "u": "scorpicore-alpha"
     },
     {
-      "id": 210,
+      "id": 205,
       "c": 1,
       "n": "Scorpicore, Legendary",
       "cn": "传奇蝎尾狮",
@@ -1681,7 +1641,7 @@
       "u": "scorpicore-legendary"
     },
     {
-      "id": 211,
+      "id": 206,
       "c": 1,
       "n": "Siren",
       "cn": "赛壬",
@@ -1689,7 +1649,7 @@
       "u": "siren"
     },
     {
-      "id": 212,
+      "id": 207,
       "c": 1,
       "n": "Siren Witch",
       "cn": "赛壬女巫",
@@ -1697,7 +1657,7 @@
       "u": "siren-witch"
     },
     {
-      "id": 213,
+      "id": 208,
       "c": 1,
       "n": "Siren Queen",
       "cn": "赛壬女王",
@@ -1705,7 +1665,7 @@
       "u": "siren-queen"
     },
     {
-      "id": 214,
+      "id": 209,
       "c": 1,
       "n": "Tarasca",
       "cn": "塔拉斯卡巨兽",
@@ -1713,7 +1673,7 @@
       "u": "tarasca"
     },
     {
-      "id": 215,
+      "id": 210,
       "c": 1,
       "n": "Tarasca, Elder",
       "cn": "长老塔拉斯卡巨兽",
@@ -1721,7 +1681,7 @@
       "u": "tarasca-elder"
     },
     {
-      "id": 216,
+      "id": 211,
       "c": 1,
       "n": "Tarasca, Ancient",
       "cn": "远古塔拉斯卡巨兽",
@@ -1729,7 +1689,7 @@
       "u": "tarasca-ancient"
     },
     {
-      "id": 217,
+      "id": 212,
       "c": 1,
       "n": "Teju Jagua, Young",
       "cn": "青年特胡亚瓜蜥龙",
@@ -1737,7 +1697,7 @@
       "u": "teju-jagua-young"
     },
     {
-      "id": 218,
+      "id": 213,
       "c": 1,
       "n": "Teju Jagua, Adult",
       "cn": "成年特胡亚瓜蜥龙",
@@ -1745,7 +1705,7 @@
       "u": "teju-jagua-adult"
     },
     {
-      "id": 219,
+      "id": 214,
       "c": 1,
       "n": "Teju Jagua, Ancient",
       "cn": "远古特胡亚瓜蜥龙",
@@ -1753,7 +1713,7 @@
       "u": "teju-jagua-ancient"
     },
     {
-      "id": 220,
+      "id": 215,
       "c": 1,
       "n": "Adult Red Dragon Vrykolakas",
       "cn": "成年红龙弗莱卡拉卡斯",
@@ -1761,7 +1721,7 @@
       "u": "adult-red-dragon-vrykolakas"
     },
     {
-      "id": 221,
+      "id": 216,
       "c": 1,
       "n": "Manticore Vrykolakas",
       "cn": "刺尾狮弗莱卡拉卡斯",
@@ -1769,7 +1729,7 @@
       "u": "manticore-vrykolakas"
     },
     {
-      "id": 222,
+      "id": 217,
       "c": 1,
       "n": "Oni Vrykolakas",
       "cn": "恶鬼弗莱卡拉卡斯",
@@ -1777,7 +1737,7 @@
       "u": "oni-vrykolakas"
     },
     {
-      "id": 223,
+      "id": 218,
       "c": 1,
       "n": "Owlbear Vrykolakas",
       "cn": "枭熊弗莱卡拉卡斯",
@@ -1785,7 +1745,7 @@
       "u": "owlbear-vrykolakas"
     },
     {
-      "id": 224,
+      "id": 219,
       "c": 1,
       "n": "Roper Vrykolakas",
       "cn": "石绳怪弗莱卡拉卡斯",
@@ -1793,7 +1753,7 @@
       "u": "roper-vrykolakas"
     },
     {
-      "id": 225,
+      "id": 220,
       "c": 1,
       "n": "Troll Vrykolakas",
       "cn": "巨魔弗莱卡拉卡斯",
@@ -1801,7 +1761,7 @@
       "u": "troll-vrykolakas"
     },
     {
-      "id": 226,
+      "id": 221,
       "c": 1,
       "n": "Frost Wight",
       "cn": "寒霜尸妖",
@@ -1809,7 +1769,7 @@
       "u": "frost-wight"
     },
     {
-      "id": 227,
+      "id": 222,
       "c": 1,
       "n": "Wyvern Frost Wight",
       "cn": "飞龙寒霜尸妖",
@@ -1817,7 +1777,7 @@
       "u": "wyvern-frost-wight"
     },
     {
-      "id": 228,
+      "id": 223,
       "c": 1,
       "n": "Frost Wight Lord",
       "cn": "寒霜尸妖领主",
@@ -1825,7 +1785,7 @@
       "u": "frost-wight-lord"
     },
     {
-      "id": 229,
+      "id": 224,
       "c": 1,
       "n": "Zburător",
       "cn": "兹布拉托夜魔",
@@ -1833,7 +1793,7 @@
       "u": "zburator"
     },
     {
-      "id": 230,
+      "id": 225,
       "c": 1,
       "n": "Zburător Alpha",
       "cn": "兹布拉托头领",
@@ -1841,7 +1801,7 @@
       "u": "zburator-alpha"
     },
     {
-      "id": 231,
+      "id": 226,
       "c": 1,
       "n": "Zburător Monarch",
       "cn": "兹布拉托君主",
@@ -1849,7 +1809,7 @@
       "u": "zburator-monarch"
     },
     {
-      "id": 232,
+      "id": 227,
       "c": 1,
       "n": "Alligator",
       "cn": "短吻鳄",
@@ -1857,7 +1817,7 @@
       "u": "alligator"
     },
     {
-      "id": 233,
+      "id": 228,
       "c": 1,
       "n": "Alligator, Giant",
       "cn": "巨短吻鳄",
@@ -1865,7 +1825,7 @@
       "u": "alligator-giant"
     },
     {
-      "id": 234,
+      "id": 229,
       "c": 1,
       "n": "Angler Fish, Giant",
       "cn": "巨鮟鱇鱼",
@@ -1873,7 +1833,7 @@
       "u": "angler-fish-giant"
     },
     {
-      "id": 235,
+      "id": 230,
       "c": 1,
       "n": "Antlion, Giant",
       "cn": "巨蚁狮",
@@ -1881,7 +1841,7 @@
       "u": "antlion-giant"
     },
     {
-      "id": 236,
+      "id": 231,
       "c": 1,
       "n": "Antlion, Monstrous",
       "cn": "巨怪级蚁狮",
@@ -1889,7 +1849,7 @@
       "u": "antlion-monstrous"
     },
     {
-      "id": 237,
+      "id": 232,
       "c": 1,
       "n": "Badger, Dire",
       "cn": "恐獾",
@@ -1897,7 +1857,7 @@
       "u": "badger-dire"
     },
     {
-      "id": 238,
+      "id": 233,
       "c": 1,
       "n": "Box Jellyfish, Giant",
       "cn": "巨箱水母",
@@ -1905,7 +1865,7 @@
       "u": "box-jellyfish-giant"
     },
     {
-      "id": 239,
+      "id": 234,
       "c": 1,
       "n": "Bull",
       "cn": "公牛",
@@ -1913,7 +1873,7 @@
       "u": "bull"
     },
     {
-      "id": 240,
+      "id": 235,
       "c": 1,
       "n": "Condor, Giant",
       "cn": "巨兀鹫",
@@ -1921,7 +1881,7 @@
       "u": "condor-giant"
     },
     {
-      "id": 241,
+      "id": 236,
       "c": 1,
       "n": "Crab, Monstrous",
       "cn": "巨怪级螃蟹",
@@ -1929,7 +1889,7 @@
       "u": "crab-monstrous"
     },
     {
-      "id": 242,
+      "id": 237,
       "c": 1,
       "n": "Death Dog, Giant",
       "cn": "巨型亡命恶犬",
@@ -1937,7 +1897,7 @@
       "u": "death-dog-giant"
     },
     {
-      "id": 243,
+      "id": 238,
       "c": 1,
       "n": "Dunkleosteus",
       "cn": "邓氏鱼",
@@ -1945,7 +1905,7 @@
       "u": "dunkleosteus"
     },
     {
-      "id": 244,
+      "id": 239,
       "c": 1,
       "n": "Earwig, Giant",
       "cn": "巨蠼螋",
@@ -1953,7 +1913,7 @@
       "u": "earwig-giant"
     },
     {
-      "id": 245,
+      "id": 240,
       "c": 1,
       "n": "Flying Snake, Giant",
       "cn": "巨飞蛇",
@@ -1961,7 +1921,7 @@
       "u": "flying-snake-giant"
     },
     {
-      "id": 246,
+      "id": 241,
       "c": 1,
       "n": "Gigantopithecus",
       "cn": "远古巨猿",
@@ -1969,7 +1929,7 @@
       "u": "gigantopithecus"
     },
     {
-      "id": 247,
+      "id": 242,
       "c": 1,
       "n": "Hell Pig (Entelodont)",
       "cn": "地狱猪（完齿猪）",
@@ -1977,7 +1937,7 @@
       "u": "hell-pig-entelodont"
     },
     {
-      "id": 248,
+      "id": 243,
       "c": 1,
       "n": "Hippopotamus",
       "cn": "河马",
@@ -1985,7 +1945,7 @@
       "u": "hippopotamus"
     },
     {
-      "id": 249,
+      "id": 244,
       "c": 1,
       "n": "Hippopotamus, Giant",
       "cn": "巨河马",
@@ -1993,7 +1953,7 @@
       "u": "hippopotamus-giant"
     },
     {
-      "id": 250,
+      "id": 245,
       "c": 1,
       "n": "Hyaenodon",
       "cn": "鬣齿兽",
@@ -2001,7 +1961,7 @@
       "u": "hyaenodon"
     },
     {
-      "id": 251,
+      "id": 246,
       "c": 1,
       "n": "Ironclad Beetle, Giant",
       "cn": "巨铁甲虫",
@@ -2009,7 +1969,7 @@
       "u": "ironclad-beetle-giant"
     },
     {
-      "id": 252,
+      "id": 247,
       "c": 1,
       "n": "Ironclad Beetle, Monstrous",
       "cn": "巨怪级铁甲虫",
@@ -2017,7 +1977,7 @@
       "u": "ironclad-beetle-monstrous"
     },
     {
-      "id": 253,
+      "id": 248,
       "c": 1,
       "n": "Jumping Spider, Giant",
       "cn": "巨跳蛛",
@@ -2025,7 +1985,7 @@
       "u": "jumping-spider-giant"
     },
     {
-      "id": 254,
+      "id": 249,
       "c": 1,
       "n": "Jumping Spider, Monstrous",
       "cn": "巨怪级跳蛛",
@@ -2033,7 +1993,7 @@
       "u": "jumping-spider-monstrous"
     },
     {
-      "id": 255,
+      "id": 250,
       "c": 1,
       "n": "Leopard Seal",
       "cn": "豹海豹",
@@ -2041,7 +2001,7 @@
       "u": "leopard-seal"
     },
     {
-      "id": 256,
+      "id": 251,
       "c": 1,
       "n": "Leopard Seal, Giant",
       "cn": "巨豹海豹",
@@ -2049,7 +2009,7 @@
       "u": "leopard-seal-giant"
     },
     {
-      "id": 257,
+      "id": 252,
       "c": 1,
       "n": "Mantis Shrimp, Giant",
       "cn": "巨雀尾螳螂虾",
@@ -2057,7 +2017,7 @@
       "u": "mantis-shrimp-giant"
     },
     {
-      "id": 258,
+      "id": 253,
       "c": 1,
       "n": "Mantis Shrimp, Monstrous",
       "cn": "巨怪级雀尾螳螂虾",
@@ -2065,7 +2025,7 @@
       "u": "mantis-shrimp-monstrous"
     },
     {
-      "id": 259,
+      "id": 254,
       "c": 1,
       "n": "Phase Spider, Elder",
       "cn": "长老相位蜘蛛",
@@ -2073,7 +2033,7 @@
       "u": "phase-spider-elder"
     },
     {
-      "id": 260,
+      "id": 255,
       "c": 1,
       "n": "Rhinoceros, Giant (Elasmotherium)",
       "cn": "巨犀（板齿犀）",
@@ -2081,7 +2041,7 @@
       "u": "rhinoceros-giant-elasmotherium"
     },
     {
-      "id": 261,
+      "id": 256,
       "c": 1,
       "n": "Rhinoceros, Woolly",
       "cn": "披毛犀",
@@ -2089,7 +2049,7 @@
       "u": "rhinoceros-woolly"
     },
     {
-      "id": 262,
+      "id": 257,
       "c": 1,
       "n": "Sand Striker, Giant",
       "cn": "巨沙袭虫",
@@ -2097,7 +2057,7 @@
       "u": "sand-striker-giant"
     },
     {
-      "id": 263,
+      "id": 258,
       "c": 1,
       "n": "Titanoboa",
       "cn": "泰坦巨蟒",
@@ -2105,7 +2065,7 @@
       "u": "titanoboa"
     },
     {
-      "id": 264,
+      "id": 259,
       "c": 1,
       "n": "Vinegaroon, Giant",
       "cn": "巨鞭蝎",
@@ -2113,7 +2073,7 @@
       "u": "vinegaroon-giant"
     },
     {
-      "id": 265,
+      "id": 260,
       "c": 1,
       "n": "Vinegaroon, Monstrous",
       "cn": "巨怪级鞭蝎",
@@ -2121,7 +2081,7 @@
       "u": "vinegaroon-monstrous"
     },
     {
-      "id": 266,
+      "id": 261,
       "c": 1,
       "n": "Vinegaroon, Legendary",
       "cn": "传奇鞭蝎",
@@ -2129,7 +2089,7 @@
       "u": "vinegaroon-legendary"
     },
     {
-      "id": 267,
+      "id": 262,
       "c": 1,
       "n": "Balladeer",
       "cn": "叙事吟游诗人",
@@ -2137,7 +2097,7 @@
       "u": "balladeer"
     },
     {
-      "id": 268,
+      "id": 263,
       "c": 1,
       "n": "Virtuoso Balladeer",
       "cn": "精湛叙事诗人",
@@ -2145,7 +2105,7 @@
       "u": "virtuoso-balladeer"
     },
     {
-      "id": 269,
+      "id": 264,
       "c": 1,
       "n": "Grand Maestro of Ballads",
       "cn": "叙事歌谣大宗师",
@@ -2153,7 +2113,7 @@
       "u": "grand-maestro-of-ballads"
     },
     {
-      "id": 270,
+      "id": 265,
       "c": 1,
       "n": "Beast Master",
       "cn": "驯兽师",
@@ -2161,7 +2121,7 @@
       "u": "beast-master"
     },
     {
-      "id": 271,
+      "id": 266,
       "c": 1,
       "n": "Beast Master, Elite",
       "cn": "精英驯兽师",
@@ -2169,7 +2129,7 @@
       "u": "beast-master-elite"
     },
     {
-      "id": 272,
+      "id": 267,
       "c": 1,
       "n": "Beast Master, Legendary",
       "cn": "传奇驯兽师",
@@ -2177,7 +2137,7 @@
       "u": "beast-master-legendary"
     },
     {
-      "id": 273,
+      "id": 268,
       "c": 1,
       "n": "Brigand",
       "cn": "强盗暴徒",
@@ -2185,7 +2145,7 @@
       "u": "brigand"
     },
     {
-      "id": 274,
+      "id": 269,
       "c": 1,
       "n": "Brigand Captain",
       "cn": "强盗队长",
@@ -2193,7 +2153,7 @@
       "u": "brigand-captain"
     },
     {
-      "id": 275,
+      "id": 270,
       "c": 1,
       "n": "Brigand Lord",
       "cn": "强盗领主",
@@ -2201,7 +2161,7 @@
       "u": "brigand-lord"
     },
     {
-      "id": 276,
+      "id": 271,
       "c": 1,
       "n": "Tyrant Cleric",
       "cn": "暴君牧师",
@@ -2209,7 +2169,7 @@
       "u": "tyrant-cleric"
     },
     {
-      "id": 277,
+      "id": 272,
       "c": 1,
       "n": "Tyrant Cleric, Elite",
       "cn": "精英暴君牧师",
@@ -2217,7 +2177,7 @@
       "u": "tyrant-cleric-elite"
     },
     {
-      "id": 278,
+      "id": 273,
       "c": 1,
       "n": "Tyrant Cleric, Legendary",
       "cn": "传奇暴君牧师",
@@ -2225,7 +2185,7 @@
       "u": "tyrant-cleric-legendary"
     },
     {
-      "id": 279,
+      "id": 274,
       "c": 1,
       "n": "Pestilence Druid",
       "cn": "瘟疫德鲁伊",
@@ -2233,7 +2193,7 @@
       "u": "pestilence-druid"
     },
     {
-      "id": 280,
+      "id": 275,
       "c": 1,
       "n": "Pestilence Druid, Elder",
       "cn": "长老瘟疫德鲁伊",
@@ -2241,7 +2201,7 @@
       "u": "pestilence-druid-elder"
     },
     {
-      "id": 281,
+      "id": 276,
       "c": 1,
       "n": "Pestilence Druid, Legendary",
       "cn": "传奇瘟疫德鲁伊",
@@ -2249,7 +2209,7 @@
       "u": "pestilence-druid-legendary"
     },
     {
-      "id": 282,
+      "id": 277,
       "c": 1,
       "n": "Verdure Druid",
       "cn": "繁茂德鲁伊",
@@ -2257,7 +2217,7 @@
       "u": "verdure-druid"
     },
     {
-      "id": 283,
+      "id": 278,
       "c": 1,
       "n": "Verdure Druid, Elder",
       "cn": "长老繁茂德鲁伊",
@@ -2265,7 +2225,7 @@
       "u": "verdure-druid-elder"
     },
     {
-      "id": 284,
+      "id": 279,
       "c": 1,
       "n": "Verdure Druid, Legendary",
       "cn": "传奇繁茂德鲁伊",
@@ -2273,7 +2233,7 @@
       "u": "verdure-druid-legendary"
     },
     {
-      "id": 285,
+      "id": 280,
       "c": 1,
       "n": "Geomancer",
       "cn": "地脉术士",
@@ -2281,7 +2241,7 @@
       "u": "geomancer"
     },
     {
-      "id": 286,
+      "id": 281,
       "c": 1,
       "n": "Geomancer, Elder",
       "cn": "长老地脉术士",
@@ -2289,7 +2249,7 @@
       "u": "geomancer-elder"
     },
     {
-      "id": 287,
+      "id": 282,
       "c": 1,
       "n": "Geomancer, Master",
       "cn": "地脉宗师",
@@ -2297,7 +2257,7 @@
       "u": "geomancer-master"
     },
     {
-      "id": 288,
+      "id": 283,
       "c": 1,
       "n": "Jongleur",
       "cn": "杂耍艺人",
@@ -2305,7 +2265,7 @@
       "u": "jongleur"
     },
     {
-      "id": 289,
+      "id": 284,
       "c": 1,
       "n": "Jongleur Virtuoso",
       "cn": "精湛杂耍艺人",
@@ -2313,7 +2273,7 @@
       "u": "jongleur-virtuoso"
     },
     {
-      "id": 290,
+      "id": 285,
       "c": 1,
       "n": "Jongleur Grand Maestro",
       "cn": "杂耍大宗师",
@@ -2321,7 +2281,7 @@
       "u": "jongleur-grand-maestro"
     },
     {
-      "id": 291,
+      "id": 286,
       "c": 1,
       "n": "Abyssal Knight",
       "cn": "深渊骑士",
@@ -2329,7 +2289,7 @@
       "u": "abyssal-knight"
     },
     {
-      "id": 292,
+      "id": 287,
       "c": 1,
       "n": "Abyssal Knight, Elite",
       "cn": "精英深渊骑士",
@@ -2337,7 +2297,7 @@
       "u": "abyssal-knight-elite"
     },
     {
-      "id": 293,
+      "id": 288,
       "c": 1,
       "n": "Abyssal Knight, Legendary",
       "cn": "传奇深渊骑士",
@@ -2345,7 +2305,7 @@
       "u": "abyssal-knight-legendary"
     },
     {
-      "id": 294,
+      "id": 289,
       "c": 1,
       "n": "Gloom Knight",
       "cn": "幽黯骑士",
@@ -2353,7 +2313,7 @@
       "u": "gloom-knight"
     },
     {
-      "id": 295,
+      "id": 290,
       "c": 1,
       "n": "Gloom Knight, Elite",
       "cn": "精英幽黯骑士",
@@ -2361,7 +2321,7 @@
       "u": "gloom-knight-elite"
     },
     {
-      "id": 296,
+      "id": 291,
       "c": 1,
       "n": "Gloom Knight, Legendary",
       "cn": "传奇幽黯骑士",
@@ -2369,7 +2329,7 @@
       "u": "gloom-knight-legendary"
     },
     {
-      "id": 297,
+      "id": 292,
       "c": 1,
       "n": "Hell Knight",
       "cn": "地狱骑士",
@@ -2377,7 +2337,7 @@
       "u": "hell-knight"
     },
     {
-      "id": 298,
+      "id": 293,
       "c": 1,
       "n": "Hell Knight, Elite",
       "cn": "精英地狱骑士",
@@ -2385,7 +2345,7 @@
       "u": "hell-knight-elite"
     },
     {
-      "id": 299,
+      "id": 294,
       "c": 1,
       "n": "Hell Knight, Legendary",
       "cn": "传奇地狱骑士",
@@ -2393,7 +2353,7 @@
       "u": "hell-knight-legendary"
     },
     {
-      "id": 300,
+      "id": 295,
       "c": 1,
       "n": "Pale Knight",
       "cn": "苍白骑士",
@@ -2401,7 +2361,7 @@
       "u": "pale-knight"
     },
     {
-      "id": 301,
+      "id": 296,
       "c": 1,
       "n": "Pale Knight, Elite",
       "cn": "精英苍白骑士",
@@ -2409,7 +2369,7 @@
       "u": "pale-knight-elite"
     },
     {
-      "id": 302,
+      "id": 297,
       "c": 1,
       "n": "Pale Knight, Legendary",
       "cn": "传奇苍白骑士",
@@ -2417,7 +2377,7 @@
       "u": "pale-knight-legendary"
     },
     {
-      "id": 303,
+      "id": 298,
       "c": 1,
       "n": "Frost Mage",
       "cn": "寒霜法师",
@@ -2425,7 +2385,7 @@
       "u": "frost-mage"
     },
     {
-      "id": 304,
+      "id": 299,
       "c": 1,
       "n": "Frost Mage, Elder",
       "cn": "长老寒霜法师",
@@ -2433,7 +2393,7 @@
       "u": "frost-mage-elder"
     },
     {
-      "id": 305,
+      "id": 300,
       "c": 1,
       "n": "Frost Mage, Legendary",
       "cn": "传奇寒霜法师",
@@ -2441,7 +2401,7 @@
       "u": "frost-mage-legendary"
     },
     {
-      "id": 306,
+      "id": 301,
       "c": 1,
       "n": "Maul Brute",
       "cn": "巨锤暴徒",
@@ -2449,7 +2409,7 @@
       "u": "maul-brute"
     },
     {
-      "id": 307,
+      "id": 302,
       "c": 1,
       "n": "Maul Crusher",
       "cn": "巨锤粉碎者",
@@ -2457,7 +2417,7 @@
       "u": "maul-crusher"
     },
     {
-      "id": 308,
+      "id": 303,
       "c": 1,
       "n": "Maul Juggernaut",
       "cn": "巨锤主宰",
@@ -2465,7 +2425,7 @@
       "u": "maul-juggernaut"
     },
     {
-      "id": 309,
+      "id": 304,
       "c": 1,
       "n": "Pyromancer",
       "cn": "烈焰士",
@@ -2473,7 +2433,7 @@
       "u": "pyromancer"
     },
     {
-      "id": 310,
+      "id": 305,
       "c": 1,
       "n": "Pyromancer, Elder",
       "cn": "长老烈焰士",
@@ -2481,7 +2441,7 @@
       "u": "pyromancer-elder"
     },
     {
-      "id": 311,
+      "id": 306,
       "c": 1,
       "n": "Pyromancer, Legendary",
       "cn": "传奇烈焰士",
@@ -2489,7 +2449,7 @@
       "u": "pyromancer-legendary"
     },
     {
-      "id": 312,
+      "id": 307,
       "c": 1,
       "n": "Sniper Ranger",
       "cn": "狙击游侠",
@@ -2497,7 +2457,7 @@
       "u": "sniper-ranger"
     },
     {
-      "id": 313,
+      "id": 308,
       "c": 1,
       "n": "Sniper Ranger, Elite",
       "cn": "精英狙击游侠",
@@ -2505,7 +2465,7 @@
       "u": "sniper-ranger-elite"
     },
     {
-      "id": 314,
+      "id": 309,
       "c": 1,
       "n": "Sniper Ranger, Legendary",
       "cn": "传奇狙击游侠",
@@ -2513,7 +2473,7 @@
       "u": "sniper-ranger-legendary"
     },
     {
-      "id": 315,
+      "id": 310,
       "c": 1,
       "n": "Seer",
       "cn": "预言者",
@@ -2521,7 +2481,7 @@
       "u": "seer"
     },
     {
-      "id": 316,
+      "id": 311,
       "c": 1,
       "n": "Seer, Elder",
       "cn": "长老预言者",
@@ -2529,7 +2489,7 @@
       "u": "seer-elder"
     },
     {
-      "id": 317,
+      "id": 312,
       "c": 1,
       "n": "Seer, Master",
       "cn": "预言宗师",
@@ -2537,7 +2497,7 @@
       "u": "seer-master"
     },
     {
-      "id": 318,
+      "id": 313,
       "c": 1,
       "n": "Tinker",
       "cn": "修补匠",
@@ -2545,7 +2505,7 @@
       "u": "tinker"
     },
     {
-      "id": 319,
+      "id": 314,
       "c": 1,
       "n": "Tinker, Master",
       "cn": "修补匠大师",
@@ -2553,7 +2513,7 @@
       "u": "tinker-master"
     },
     {
-      "id": 320,
+      "id": 315,
       "c": 1,
       "n": "Tinker, Grand Engineer",
       "cn": "大总工程师",
@@ -2561,7 +2521,7 @@
       "u": "tinker-grand-engineer"
     },
     {
-      "id": 321,
+      "id": 316,
       "c": 1,
       "n": "Toximancer",
       "cn": "毒术师",
@@ -2569,7 +2529,7 @@
       "u": "toximancer"
     },
     {
-      "id": 322,
+      "id": 317,
       "c": 1,
       "n": "Toximancer, Elder",
       "cn": "长老毒术师",
@@ -2577,7 +2537,7 @@
       "u": "toximancer-elder"
     },
     {
-      "id": 323,
+      "id": 318,
       "c": 1,
       "n": "Toximancer, Legendary",
       "cn": "传奇毒术师",
@@ -2587,7 +2547,6 @@
   ],
   "m": {
     "s": {
-      "HOMEBREW": 9001,
       "DRAGONIX": 9002
     }
   }
