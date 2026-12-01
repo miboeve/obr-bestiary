@@ -6,21 +6,20 @@
 ## 目录结构
 
 ```
-search/index.json                      总索引（x 条目 + m.s 来源映射）
-data/bestiary/bestiary-HOMEBREW.json   怪物本体（按来源切分）
-uldur_bosses.json                      同一份数据的单文件合集（供 URL 订阅用）
-tools/build_library.py                 从 uldur_bosses.json 重新生成上面两份
+search/index.json                              总索引（x 条目 + m.s 来源映射）
+data/bestiary/bestiary-HOMEBREW.json           奥迪尔首领（5 只）
+data/bestiary/bestiary-DRAGONIX.json           Dragonix 致命住民图鉴（318 只）
+uldur_bosses.json                              奥迪尔首领的单文件合集
+dragonix_monsters.json                         Dragonix 图鉴的单文件合集
+tools/build_library.py                         从两份单文件重新生成索引与数据文件
 ```
 
-内含五只：
+内含 **323 只**，两个来源：
 
-| 怪物 | CR | 英文名 |
+| 来源代码 | 内容 | 数量 |
 |---|---|---|
-| 戈霍恩，人造血神 | 15 | G'huun, the Artificial Blood God |
-| 拆解者米斯拉克斯 | 14 | Mythrax the Unraveler |
-| 黑暗幼体 | 7 | Dark Young |
-| 喋喋不休的恐魔 | 5 | Gibbering Horror |
-| 戈霍恩幼体 | 1/2 | Spawn of G'huun |
+| `HOMEBREW` | 戈霍恩 / 米斯拉克斯 / 黑暗幼体 / 恐魔 / 幼体 | 5 |
+| `DRAGONIX` | 《德拉戈尼克斯致命住民图鉴》第一卷全量 | 318 |
 
 ## 接入方式
 
@@ -67,6 +66,7 @@ https://raw.githubusercontent.com/miboeve/obr-bestiary/main/uldur_bosses.json
    ```
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/search/index.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-HOMEBREW.json
+   https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-DRAGONIX.json
    ```
 
 ## 格式要点（写错了插件就不认）
