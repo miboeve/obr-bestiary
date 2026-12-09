@@ -9751,6 +9751,2214 @@
       "cn": "扎乌巴阿",
       "s": "COTC",
       "u": "zawbaw-ah"
+    },
+    {
+      "id": 1220,
+      "c": 1,
+      "n": "Afanc",
+      "cn": "阿凡克",
+      "s": "TOH",
+      "u": "afanc-2"
+    },
+    {
+      "id": 1221,
+      "c": 1,
+      "n": "Algoid",
+      "cn": "藻怪",
+      "s": "TOH",
+      "u": "algoid"
+    },
+    {
+      "id": 1222,
+      "c": 1,
+      "n": "Ant Lion",
+      "cn": "蚁狮",
+      "s": "TOH",
+      "u": "ant-lion"
+    },
+    {
+      "id": 1223,
+      "c": 1,
+      "n": "Dire Ape",
+      "cn": "恐猿",
+      "s": "TOH",
+      "u": "dire-ape"
+    },
+    {
+      "id": 1224,
+      "c": 1,
+      "n": "Ara",
+      "cn": "阿拉鸟人",
+      "s": "TOH",
+      "u": "ara"
+    },
+    {
+      "id": 1225,
+      "c": 1,
+      "n": "Ara Cleric",
+      "cn": "阿拉牧师",
+      "s": "TOH",
+      "u": "ara-cleric"
+    },
+    {
+      "id": 1226,
+      "c": 1,
+      "n": "Arcanoplasm",
+      "cn": "奥能质体",
+      "s": "TOH",
+      "u": "arcanoplasm"
+    },
+    {
+      "id": 1227,
+      "c": 1,
+      "n": "Baboonwere",
+      "cn": "狒狒人",
+      "s": "TOH",
+      "u": "baboonwere"
+    },
+    {
+      "id": 1228,
+      "c": 1,
+      "n": "Bake Kujira",
+      "cn": "化鲸",
+      "s": "TOH",
+      "u": "bake-kujira"
+    },
+    {
+      "id": 1229,
+      "c": 1,
+      "n": "Basalt Warhound",
+      "cn": "玄武岩战犬",
+      "s": "TOH",
+      "u": "basalt-warhound"
+    },
+    {
+      "id": 1230,
+      "c": 1,
+      "n": "Greater Abyssal Basilisk",
+      "cn": "高等深渊石化蜥蜴",
+      "s": "TOH",
+      "u": "greater-abyssal-basilisk"
+    },
+    {
+      "id": 1231,
+      "c": 1,
+      "n": "Fungus Bat",
+      "cn": "真菌蝙蝠",
+      "s": "TOH",
+      "u": "fungus-bat"
+    },
+    {
+      "id": 1232,
+      "c": 1,
+      "n": "Cave Bear",
+      "cn": "穴熊",
+      "s": "TOH",
+      "u": "cave-bear"
+    },
+    {
+      "id": 1233,
+      "c": 1,
+      "n": "Berberoka",
+      "cn": "贝尔贝罗卡",
+      "s": "TOH",
+      "u": "berberoka"
+    },
+    {
+      "id": 1234,
+      "c": 1,
+      "n": "Binguai",
+      "cn": "冰怪",
+      "s": "TOH",
+      "u": "binguai"
+    },
+    {
+      "id": 1235,
+      "c": 1,
+      "n": "Blood Kaktos",
+      "cn": "血仙人掌",
+      "s": "TOH",
+      "u": "blood-kaktos"
+    },
+    {
+      "id": 1236,
+      "c": 1,
+      "n": "Blood Orchid",
+      "cn": "血兰",
+      "s": "TOH",
+      "u": "blood-orchid"
+    },
+    {
+      "id": 1237,
+      "c": 1,
+      "n": "Blood Orchid Savant",
+      "cn": "血兰学者",
+      "s": "TOH",
+      "u": "blood-orchid-savant"
+    },
+    {
+      "id": 1238,
+      "c": 1,
+      "n": "Bloody Bones",
+      "cn": "血骨怪",
+      "s": "TOH",
+      "u": "bloody-bones"
+    },
+    {
+      "id": 1239,
+      "c": 1,
+      "n": "Bog Corpse",
+      "cn": "沼泽腐尸",
+      "s": "TOH",
+      "u": "bog-corpse"
+    },
+    {
+      "id": 1240,
+      "c": 1,
+      "n": "Bone Cobbler",
+      "cn": "骨匠",
+      "s": "TOH",
+      "u": "bone-cobbler"
+    },
+    {
+      "id": 1241,
+      "c": 1,
+      "n": "Greater Bone Needle",
+      "cn": "高等骨针怪",
+      "s": "TOH",
+      "u": "greater-bone-needle"
+    },
+    {
+      "id": 1242,
+      "c": 1,
+      "n": "Lesser Bone Needle",
+      "cn": "次等骨针怪",
+      "s": "TOH",
+      "u": "lesser-bone-needle"
+    },
+    {
+      "id": 1243,
+      "c": 1,
+      "n": "Bone Reaper",
+      "cn": "骨镰收割者",
+      "s": "TOH",
+      "u": "bone-reaper"
+    },
+    {
+      "id": 1244,
+      "c": 1,
+      "n": "Bonesucker",
+      "cn": "吸骨怪",
+      "s": "TOH",
+      "u": "bonesucker"
+    },
+    {
+      "id": 1245,
+      "c": 1,
+      "n": "Bramble",
+      "cn": "荆棘怪",
+      "s": "TOH",
+      "u": "bramble"
+    },
+    {
+      "id": 1246,
+      "c": 1,
+      "n": "Burning Dervish",
+      "cn": "炽焰苦行僧",
+      "s": "TOH",
+      "u": "burning-dervish"
+    },
+    {
+      "id": 1247,
+      "c": 1,
+      "n": "Buxiu Immortal Guard",
+      "cn": "不朽仙卫",
+      "s": "TOH",
+      "u": "buxiu-immortal-guard"
+    },
+    {
+      "id": 1248,
+      "c": 1,
+      "n": "Carapace Symbiont",
+      "cn": "甲壳共生体",
+      "s": "TOH",
+      "u": "carapace-symbiont"
+    },
+    {
+      "id": 1249,
+      "c": 1,
+      "n": "Undead Feral Cat",
+      "cn": "亡灵野猫",
+      "s": "TOH",
+      "u": "undead-feral-cat"
+    },
+    {
+      "id": 1250,
+      "c": 1,
+      "n": "Caterwaul",
+      "cn": "嗥猫怪",
+      "s": "TOH",
+      "u": "caterwaul"
+    },
+    {
+      "id": 1251,
+      "c": 1,
+      "n": "Cave Fisher",
+      "cn": "洞穴渔夫",
+      "s": "TOH",
+      "u": "cave-fisher"
+    },
+    {
+      "id": 1252,
+      "c": 1,
+      "n": "Celestial Paragon",
+      "cn": "天界典范",
+      "s": "TOH",
+      "u": "celestial-paragon"
+    },
+    {
+      "id": 1253,
+      "c": 1,
+      "n": "Cerebral Stalker",
+      "cn": "噬脑潜行者",
+      "s": "TOH",
+      "u": "cerebral-stalker"
+    },
+    {
+      "id": 1254,
+      "c": 1,
+      "n": "Chaos Knight",
+      "cn": "混沌骑士",
+      "s": "TOH",
+      "u": "chaos-knight"
+    },
+    {
+      "id": 1255,
+      "c": 1,
+      "n": "Churr",
+      "cn": "丘尔兽",
+      "s": "TOH",
+      "u": "churr"
+    },
+    {
+      "id": 1256,
+      "c": 1,
+      "n": "Cobra Flower",
+      "cn": "眼镜蛇花",
+      "s": "TOH",
+      "u": "cobra-flower"
+    },
+    {
+      "id": 1257,
+      "c": 1,
+      "n": "Corpsespinner",
+      "cn": "织尸蛛",
+      "s": "TOH",
+      "u": "corpsespinner"
+    },
+    {
+      "id": 1258,
+      "c": 1,
+      "n": "Corpsespun",
+      "cn": "尸茧亡灵",
+      "s": "TOH",
+      "u": "corpsespun"
+    },
+    {
+      "id": 1259,
+      "c": 1,
+      "n": "Craniform",
+      "cn": "颅形族",
+      "s": "TOH",
+      "u": "craniform"
+    },
+    {
+      "id": 1260,
+      "c": 1,
+      "n": "Craniform Priestess",
+      "cn": "颅形族女祭司",
+      "s": "TOH",
+      "u": "craniform-priestess"
+    },
+    {
+      "id": 1261,
+      "c": 1,
+      "n": "Crawling Hand",
+      "cn": "爬行之手",
+      "s": "TOH",
+      "u": "crawling-hand"
+    },
+    {
+      "id": 1262,
+      "c": 1,
+      "n": "Crawling Offspring",
+      "cn": "爬行子嗣",
+      "s": "TOH",
+      "u": "crawling-offspring"
+    },
+    {
+      "id": 1263,
+      "c": 1,
+      "n": "Monstrous Crayfish",
+      "cn": "巨型螯虾",
+      "s": "TOH",
+      "u": "monstrous-crayfish"
+    },
+    {
+      "id": 1264,
+      "c": 1,
+      "n": "Dark Creeper",
+      "cn": "暗影爬行者",
+      "s": "TOH",
+      "u": "dark-creeper"
+    },
+    {
+      "id": 1265,
+      "c": 1,
+      "n": "Dark Stalker",
+      "cn": "暗影潜行者",
+      "s": "TOH",
+      "u": "dark-stalker"
+    },
+    {
+      "id": 1266,
+      "c": 1,
+      "n": "Death Weaver",
+      "cn": "死亡织者",
+      "s": "TOH",
+      "u": "death-weaver"
+    },
+    {
+      "id": 1267,
+      "c": 1,
+      "n": "Death Worm",
+      "cn": "死亡蠕虫",
+      "s": "TOH",
+      "u": "death-worm"
+    },
+    {
+      "id": 1268,
+      "c": 1,
+      "n": "Deepmind",
+      "cn": "深渊之脑",
+      "s": "TOH",
+      "u": "deepmind"
+    },
+    {
+      "id": 1269,
+      "c": 1,
+      "n": "Demi-Lich",
+      "cn": "半巫妖",
+      "s": "TOH",
+      "u": "demi-lich"
+    },
+    {
+      "id": 1270,
+      "c": 1,
+      "n": "Greater Demi-Lich",
+      "cn": "高等半巫妖",
+      "s": "TOH",
+      "u": "greater-demi-lich"
+    },
+    {
+      "id": 1271,
+      "c": 1,
+      "n": "Abrikandilu",
+      "cn": "残貌魔",
+      "s": "TOH",
+      "u": "abrikandilu"
+    },
+    {
+      "id": 1272,
+      "c": 1,
+      "n": "Alu Demon",
+      "cn": "阿鲁魔",
+      "s": "TOH",
+      "u": "alu-demon"
+    },
+    {
+      "id": 1273,
+      "c": 1,
+      "n": "Cacodemon",
+      "cn": "恶煞魔",
+      "s": "TOH",
+      "u": "cacodemon"
+    },
+    {
+      "id": 1274,
+      "c": 1,
+      "n": "Charonademon",
+      "cn": "冥渡魔",
+      "s": "TOH",
+      "u": "charonademon"
+    },
+    {
+      "id": 1275,
+      "c": 1,
+      "n": "Daraka",
+      "cn": "达拉卡魔",
+      "s": "TOH",
+      "u": "daraka"
+    },
+    {
+      "id": 1276,
+      "c": 1,
+      "n": "Fox Demon",
+      "cn": "狐魔",
+      "s": "TOH",
+      "u": "fox-demon"
+    },
+    {
+      "id": 1277,
+      "c": 1,
+      "n": "Gallu",
+      "cn": "加卢魔",
+      "s": "TOH",
+      "u": "gallu"
+    },
+    {
+      "id": 1278,
+      "c": 1,
+      "n": "Huangshe'yao",
+      "cn": "黄蛇妖",
+      "s": "TOH",
+      "u": "huangshe-yao"
+    },
+    {
+      "id": 1279,
+      "c": 1,
+      "n": "Hundred-Eyed Demon",
+      "cn": "百眼恶魔",
+      "s": "TOH",
+      "u": "hundred-eyed-demon"
+    },
+    {
+      "id": 1280,
+      "c": 1,
+      "n": "Mezzalorn Demon",
+      "cn": "梅扎洛恩魔",
+      "s": "TOH",
+      "u": "mezzalorn-demon"
+    },
+    {
+      "id": 1281,
+      "c": 1,
+      "n": "Hydrodemon",
+      "cn": "水魔",
+      "s": "TOH",
+      "u": "hydrodemon"
+    },
+    {
+      "id": 1282,
+      "c": 1,
+      "n": "Nabasu",
+      "cn": "纳巴苏魔",
+      "s": "TOH",
+      "u": "nabasu"
+    },
+    {
+      "id": 1283,
+      "c": 1,
+      "n": "Nerizo Demon",
+      "cn": "奈里佐魔",
+      "s": "TOH",
+      "u": "nerizo-demon"
+    },
+    {
+      "id": 1284,
+      "c": 1,
+      "n": "Nysrock",
+      "cn": "尼斯洛克魔",
+      "s": "TOH",
+      "u": "nysrock"
+    },
+    {
+      "id": 1285,
+      "c": 1,
+      "n": "Piscodemon",
+      "cn": "鱼魔",
+      "s": "TOH",
+      "u": "piscodemon"
+    },
+    {
+      "id": 1286,
+      "c": 1,
+      "n": "Shrroth",
+      "cn": "施罗斯魔",
+      "s": "TOH",
+      "u": "shrroth"
+    },
+    {
+      "id": 1287,
+      "c": 1,
+      "n": "Skitterdark",
+      "cn": "窜暗魔",
+      "s": "TOH",
+      "u": "skitterdark"
+    },
+    {
+      "id": 1288,
+      "c": 1,
+      "n": "Stirge Demon",
+      "cn": "蚊蝠魔",
+      "s": "TOH",
+      "u": "stirge-demon"
+    },
+    {
+      "id": 1289,
+      "c": 1,
+      "n": "Beluiri",
+      "cn": "贝露伊莉",
+      "s": "TOH",
+      "u": "beluiri"
+    },
+    {
+      "id": 1290,
+      "c": 1,
+      "n": "Teratashia, Demon Princess of Dimensions",
+      "cn": "维度恶魔公主泰拉塔希亚",
+      "s": "TOH",
+      "u": "teratashia-demon-princess-of-dimensions"
+    },
+    {
+      "id": 1291,
+      "c": 1,
+      "n": "Vepar",
+      "cn": "维帕尔",
+      "s": "TOH",
+      "u": "vepar"
+    },
+    {
+      "id": 1292,
+      "c": 1,
+      "n": "Denizen of Ong",
+      "cn": "翁之住民",
+      "s": "TOH",
+      "u": "denizen-of-ong"
+    },
+    {
+      "id": 1293,
+      "c": 1,
+      "n": "Amaimon",
+      "cn": "阿迈蒙",
+      "s": "TOH",
+      "u": "amaimon"
+    },
+    {
+      "id": 1294,
+      "c": 1,
+      "n": "Flayer",
+      "cn": "剥皮魔",
+      "s": "TOH",
+      "u": "flayer"
+    },
+    {
+      "id": 1295,
+      "c": 1,
+      "n": "Ghaddar",
+      "cn": "加达尔魔",
+      "s": "TOH",
+      "u": "ghaddar"
+    },
+    {
+      "id": 1296,
+      "c": 1,
+      "n": "Hellstoker Devil",
+      "cn": "狱炉魔",
+      "s": "TOH",
+      "u": "hellstoker-devil"
+    },
+    {
+      "id": 1297,
+      "c": 1,
+      "n": "Nupperibo Devil",
+      "cn": "努佩里博魔",
+      "s": "TOH",
+      "u": "nupperibo-devil"
+    },
+    {
+      "id": 1298,
+      "c": 1,
+      "n": "Tormentor Devil",
+      "cn": "折磨魔",
+      "s": "TOH",
+      "u": "tormentor-devil"
+    },
+    {
+      "id": 1299,
+      "c": 1,
+      "n": "Blood Mane",
+      "cn": "血劣魔",
+      "s": "TOH",
+      "u": "blood-mane"
+    },
+    {
+      "id": 1300,
+      "c": 1,
+      "n": "Ice Mane",
+      "cn": "冰劣魔",
+      "s": "TOH",
+      "u": "ice-mane"
+    },
+    {
+      "id": 1301,
+      "c": 1,
+      "n": "Stygian Mane",
+      "cn": "冥河劣魔",
+      "s": "TOH",
+      "u": "stygian-mane"
+    },
+    {
+      "id": 1302,
+      "c": 1,
+      "n": "Styx Mane",
+      "cn": "斯提克斯劣魔",
+      "s": "TOH",
+      "u": "styx-mane"
+    },
+    {
+      "id": 1303,
+      "c": 1,
+      "n": "Alastor the Executioner, Arch Devil",
+      "cn": "刽子手阿拉斯托，大魔鬼",
+      "s": "TOH",
+      "u": "alastor-the-executioner-arch-devil"
+    },
+    {
+      "id": 1304,
+      "c": 1,
+      "n": "Ammon, Arch Devil",
+      "cn": "马尔博吉公爵、犬舍看守、壕沟领主阿蒙，大魔鬼",
+      "s": "TOH",
+      "u": "ammon-arch-devil"
+    },
+    {
+      "id": 1305,
+      "c": 1,
+      "n": "Baalzebal, Arch Devil",
+      "cn": "斯提吉亚亲王巴尔泽巴尔，大魔鬼",
+      "s": "TOH",
+      "u": "baalzebal-arch-devil"
+    },
+    {
+      "id": 1306,
+      "c": 1,
+      "n": "Baaphel, Arch Devil",
+      "cn": "贪婪大公、贝利尔摄政巴菲尔，大魔鬼",
+      "s": "TOH",
+      "u": "baaphel-arch-devil"
+    },
+    {
+      "id": 1307,
+      "c": 1,
+      "n": "Belial, Arch Devil",
+      "cn": "贪婪亲王、欲望领主贝利尔，大魔鬼",
+      "s": "TOH",
+      "u": "belial-arch-devil"
+    },
+    {
+      "id": 1308,
+      "c": 1,
+      "n": "Caasimolar, Arch Devil",
+      "cn": "地狱前任执政官卡西莫拉尔，大魔鬼",
+      "s": "TOH",
+      "u": "caasimolar-arch-devil"
+    },
+    {
+      "id": 1309,
+      "c": 1,
+      "n": "Gorson, Arch Devil",
+      "cn": "阿普利斯蒂亚血公爵戈尔森，大魔鬼",
+      "s": "TOH",
+      "u": "gorson-arch-devil"
+    },
+    {
+      "id": 1310,
+      "c": 1,
+      "n": "The Lightbringer, Arch Devil",
+      "cn": "晨星使者、黑暗亲王、炼狱亲王，大魔鬼",
+      "s": "TOH",
+      "u": "the-lightbringer-arch-devil"
+    },
+    {
+      "id": 1311,
+      "c": 1,
+      "n": "Lilith, Arch Devil",
+      "cn": "地狱前任女王莉莉丝，大魔鬼",
+      "s": "TOH",
+      "u": "lilith-arch-devil"
+    },
+    {
+      "id": 1312,
+      "c": 1,
+      "n": "Mammon, Arch Devil",
+      "cn": "吝啬者、阿普利斯蒂亚亲王玛门，大魔鬼",
+      "s": "TOH",
+      "u": "mammon-arch-devil"
+    },
+    {
+      "id": 1313,
+      "c": 1,
+      "n": "Moloch, Arch Devil",
+      "cn": "摩洛克，大魔鬼",
+      "s": "TOH",
+      "u": "moloch-arch-devil"
+    },
+    {
+      "id": 1314,
+      "c": 1,
+      "n": "Titivilus, Arch Devil",
+      "cn": "迪斯公爵提提维鲁斯，大魔鬼",
+      "s": "TOH",
+      "u": "titivilus-arch-devil"
+    },
+    {
+      "id": 1315,
+      "c": 1,
+      "n": "Xaphan, Arch Devil",
+      "cn": "炽焰公爵、炼狱公爵扎潘，大魔鬼",
+      "s": "TOH",
+      "u": "xaphan-arch-devil"
+    },
+    {
+      "id": 1316,
+      "c": 1,
+      "n": "Allosaurus",
+      "cn": "异特龙",
+      "s": "TOH",
+      "u": "allosaurus"
+    },
+    {
+      "id": 1317,
+      "c": 1,
+      "n": "Ankylosaurus",
+      "cn": "甲龙",
+      "s": "TOH",
+      "u": "ankylosaurus"
+    },
+    {
+      "id": 1318,
+      "c": 1,
+      "n": "Hadrosaur",
+      "cn": "鸭嘴龙",
+      "s": "TOH",
+      "u": "hadrosaur"
+    },
+    {
+      "id": 1319,
+      "c": 1,
+      "n": "Diplodocus",
+      "cn": "梁龙",
+      "s": "TOH",
+      "u": "diplodocus"
+    },
+    {
+      "id": 1320,
+      "c": 1,
+      "n": "Iguanodon",
+      "cn": "禽龙",
+      "s": "TOH",
+      "u": "iguanodon"
+    },
+    {
+      "id": 1321,
+      "c": 1,
+      "n": "Pteranodon",
+      "cn": "无齿翼龙",
+      "s": "TOH",
+      "u": "pteranodon"
+    },
+    {
+      "id": 1322,
+      "c": 1,
+      "n": "Pterodactyl",
+      "cn": "翼手龙",
+      "s": "TOH",
+      "u": "pterodactyl"
+    },
+    {
+      "id": 1323,
+      "c": 1,
+      "n": "Raptor",
+      "cn": "迅猛龙",
+      "s": "TOH",
+      "u": "raptor"
+    },
+    {
+      "id": 1324,
+      "c": 1,
+      "n": "Mutant Raptors",
+      "cn": "变异迅猛龙",
+      "s": "TOH",
+      "u": "mutant-raptors"
+    },
+    {
+      "id": 1325,
+      "c": 1,
+      "n": "Triceratops King",
+      "cn": "三角龙王",
+      "s": "TOH",
+      "u": "triceratops-king"
+    },
+    {
+      "id": 1326,
+      "c": 1,
+      "n": "Tyrannosaurus King",
+      "cn": "暴龙王",
+      "s": "TOH",
+      "u": "tyrannosaurus-king"
+    },
+    {
+      "id": 1327,
+      "c": 1,
+      "n": "Dire Corby",
+      "cn": "恐鸦怪",
+      "s": "TOH",
+      "u": "dire-corby"
+    },
+    {
+      "id": 1328,
+      "c": 1,
+      "n": "Dokkaebi",
+      "cn": "韩国鬼怪",
+      "s": "TOH",
+      "u": "dokkaebi"
+    },
+    {
+      "id": 1329,
+      "c": 1,
+      "n": "Azure Dragon",
+      "cn": "青龙",
+      "s": "TOH",
+      "u": "azure-dragon"
+    },
+    {
+      "id": 1330,
+      "c": 1,
+      "n": "Fire Drake",
+      "cn": "火焰亚龙",
+      "s": "TOH",
+      "u": "fire-drake"
+    },
+    {
+      "id": 1331,
+      "c": 1,
+      "n": "Ice Drake",
+      "cn": "寒冰亚龙",
+      "s": "TOH",
+      "u": "ice-drake"
+    },
+    {
+      "id": 1332,
+      "c": 1,
+      "n": "Draug",
+      "cn": "尸鬼水手",
+      "s": "TOH",
+      "u": "draug"
+    },
+    {
+      "id": 1333,
+      "c": 1,
+      "n": "Draug Captain",
+      "cn": "尸鬼船长",
+      "s": "TOH",
+      "u": "draug-captain"
+    },
+    {
+      "id": 1334,
+      "c": 1,
+      "n": "Drider-Goblin",
+      "cn": "蛛化地精",
+      "s": "TOH",
+      "u": "drider-goblin"
+    },
+    {
+      "id": 1335,
+      "c": 1,
+      "n": "Drider-Goblin Spellcaster",
+      "cn": "蛛化地精施法者",
+      "s": "TOH",
+      "u": "drider-goblin-spellcaster"
+    },
+    {
+      "id": 1336,
+      "c": 1,
+      "n": "Duppy",
+      "cn": "杜皮幽灵",
+      "s": "TOH",
+      "u": "duppy"
+    },
+    {
+      "id": 1337,
+      "c": 1,
+      "n": "Egui",
+      "cn": "饿鬼",
+      "s": "TOH",
+      "u": "egui"
+    },
+    {
+      "id": 1338,
+      "c": 1,
+      "n": "Ekimmu",
+      "cn": "埃基姆幽灵",
+      "s": "TOH",
+      "u": "ekimmu"
+    },
+    {
+      "id": 1339,
+      "c": 1,
+      "n": "Smoke Elemental",
+      "cn": "烟元素",
+      "s": "TOH",
+      "u": "smoke-elemental"
+    },
+    {
+      "id": 1340,
+      "c": 1,
+      "n": "Steel Elf",
+      "cn": "钢铁精灵",
+      "s": "TOH",
+      "u": "steel-elf"
+    },
+    {
+      "id": 1341,
+      "c": 1,
+      "n": "Faceless",
+      "cn": "无面者",
+      "s": "TOH",
+      "u": "faceless"
+    },
+    {
+      "id": 1342,
+      "c": 1,
+      "n": "Fear Guard",
+      "cn": "恐惧守卫",
+      "s": "TOH",
+      "u": "fear-guard"
+    },
+    {
+      "id": 1343,
+      "c": 1,
+      "n": "Fei Shei",
+      "cn": "飞蛇",
+      "s": "TOH",
+      "u": "fei-shei"
+    },
+    {
+      "id": 1344,
+      "c": 1,
+      "n": "Fen Witch",
+      "cn": "沼泽女巫",
+      "s": "TOH",
+      "u": "fen-witch"
+    },
+    {
+      "id": 1345,
+      "c": 1,
+      "n": "Wind Fey",
+      "cn": "风精",
+      "s": "TOH",
+      "u": "wind-fey"
+    },
+    {
+      "id": 1346,
+      "c": 1,
+      "n": "Flowershroud",
+      "cn": "花葬怪",
+      "s": "TOH",
+      "u": "flowershroud"
+    },
+    {
+      "id": 1347,
+      "c": 1,
+      "n": "Filth Fairy",
+      "cn": "污秽妖精",
+      "s": "TOH",
+      "u": "filth-fairy"
+    },
+    {
+      "id": 1348,
+      "c": 1,
+      "n": "Fluttercat",
+      "cn": "翼猫",
+      "s": "TOH",
+      "u": "fluttercat"
+    },
+    {
+      "id": 1349,
+      "c": 1,
+      "n": "Forest Child",
+      "cn": "森林之子",
+      "s": "TOH",
+      "u": "forest-child"
+    },
+    {
+      "id": 1350,
+      "c": 1,
+      "n": "Forest Stalker",
+      "cn": "森林潜行者",
+      "s": "TOH",
+      "u": "forest-stalker"
+    },
+    {
+      "id": 1351,
+      "c": 1,
+      "n": "Fungal Creeper",
+      "cn": "真菌爬行者",
+      "s": "TOH",
+      "u": "fungal-creeper"
+    },
+    {
+      "id": 1352,
+      "c": 1,
+      "n": "Fyr",
+      "cn": "菲尔精",
+      "s": "TOH",
+      "u": "fyr"
+    },
+    {
+      "id": 1353,
+      "c": 1,
+      "n": "Sequana Genie",
+      "cn": "塞夸纳水巨灵",
+      "s": "TOH",
+      "u": "sequana-genie"
+    },
+    {
+      "id": 1354,
+      "c": 1,
+      "n": "Gholle",
+      "cn": "戈勒食尸鬼",
+      "s": "TOH",
+      "u": "gholle"
+    },
+    {
+      "id": 1355,
+      "c": 1,
+      "n": "Ghoul of Khemit",
+      "cn": "凯米特食尸鬼",
+      "s": "TOH",
+      "u": "ghoul-of-khemit"
+    },
+    {
+      "id": 1356,
+      "c": 1,
+      "n": "Ghul",
+      "cn": "古尔食尸鬼巨灵",
+      "s": "TOH",
+      "u": "ghul"
+    },
+    {
+      "id": 1357,
+      "c": 1,
+      "n": "Aberrant Giant",
+      "cn": "畸变巨人",
+      "s": "TOH",
+      "u": "aberrant-giant"
+    },
+    {
+      "id": 1358,
+      "c": 1,
+      "n": "Sea Giant",
+      "cn": "海洋巨人",
+      "s": "TOH",
+      "u": "sea-giant-2"
+    },
+    {
+      "id": 1359,
+      "c": 1,
+      "n": "Volcano Giant",
+      "cn": "火山巨人",
+      "s": "TOH",
+      "u": "volcano-giant"
+    },
+    {
+      "id": 1360,
+      "c": 1,
+      "n": "Gillmonkey",
+      "cn": "鳃猴",
+      "s": "TOH",
+      "u": "gillmonkey"
+    },
+    {
+      "id": 1361,
+      "c": 1,
+      "n": "Gnarlwood",
+      "cn": "瘤木怪",
+      "s": "TOH",
+      "u": "gnarlwood"
+    },
+    {
+      "id": 1362,
+      "c": 1,
+      "n": "Lesser Flesh Golem",
+      "cn": "次等血肉魔像",
+      "s": "TOH",
+      "u": "lesser-flesh-golem"
+    },
+    {
+      "id": 1363,
+      "c": 1,
+      "n": "Mithral Golem",
+      "cn": "秘银魔像",
+      "s": "TOH",
+      "u": "mithral-golem"
+    },
+    {
+      "id": 1364,
+      "c": 1,
+      "n": "Shedu Golem",
+      "cn": "舍杜魔像",
+      "s": "TOH",
+      "u": "shedu-golem"
+    },
+    {
+      "id": 1365,
+      "c": 1,
+      "n": "Gray Nisp",
+      "cn": "灰尼斯普",
+      "s": "TOH",
+      "u": "gray-nisp"
+    },
+    {
+      "id": 1366,
+      "c": 1,
+      "n": "Gribbon",
+      "cn": "格里本兽",
+      "s": "TOH",
+      "u": "gribbon"
+    },
+    {
+      "id": 1367,
+      "c": 1,
+      "n": "Green Brain",
+      "cn": "绿脑菌",
+      "s": "TOH",
+      "u": "green-brain"
+    },
+    {
+      "id": 1368,
+      "c": 1,
+      "n": "Grimstalker",
+      "cn": "阴森潜行者",
+      "s": "TOH",
+      "u": "grimstalker"
+    },
+    {
+      "id": 1369,
+      "c": 1,
+      "n": "Groaning Spirit",
+      "cn": "哀嚎女妖",
+      "s": "TOH",
+      "u": "groaning-spirit"
+    },
+    {
+      "id": 1370,
+      "c": 1,
+      "n": "Gronk",
+      "cn": "格朗克兽",
+      "s": "TOH",
+      "u": "gronk"
+    },
+    {
+      "id": 1371,
+      "c": 1,
+      "n": "Guardian Shade",
+      "cn": "守护幽影",
+      "s": "TOH",
+      "u": "guardian-shade"
+    },
+    {
+      "id": 1372,
+      "c": 1,
+      "n": "Ha-Naga",
+      "cn": "哈那迦",
+      "s": "TOH",
+      "u": "ha-naga"
+    },
+    {
+      "id": 1373,
+      "c": 1,
+      "n": "Half-Ogre Enforcer",
+      "cn": "半食人魔暴徒",
+      "s": "TOH",
+      "u": "half-ogre-enforcer"
+    },
+    {
+      "id": 1374,
+      "c": 1,
+      "n": "Hoar Spirit",
+      "cn": "严霜灵体",
+      "s": "TOH",
+      "u": "hoar-spirit"
+    },
+    {
+      "id": 1375,
+      "c": 1,
+      "n": "Horror from Below",
+      "cn": "地底恐怖",
+      "s": "TOH",
+      "u": "horror-from-below"
+    },
+    {
+      "id": 1376,
+      "c": 1,
+      "n": "Undead Hyaenodon",
+      "cn": "亡灵鬣齿兽",
+      "s": "TOH",
+      "u": "undead-hyaenodon"
+    },
+    {
+      "id": 1377,
+      "c": 1,
+      "n": "Immortal Master",
+      "cn": "不朽宗师",
+      "s": "TOH",
+      "u": "immortal-master"
+    },
+    {
+      "id": 1378,
+      "c": 1,
+      "n": "Inphidian",
+      "cn": "蛇面人",
+      "s": "TOH",
+      "u": "inphidian"
+    },
+    {
+      "id": 1379,
+      "c": 1,
+      "n": "Stunjelly",
+      "cn": "震慑凝胶怪",
+      "s": "TOH",
+      "u": "stunjelly"
+    },
+    {
+      "id": 1380,
+      "c": 1,
+      "n": "Whip Jelly",
+      "cn": "鞭状凝胶怪",
+      "s": "TOH",
+      "u": "whip-jelly"
+    },
+    {
+      "id": 1381,
+      "c": 1,
+      "n": "Jokao",
+      "cn": "乔考怪",
+      "s": "TOH",
+      "u": "jokao"
+    },
+    {
+      "id": 1382,
+      "c": 1,
+      "n": "Jupiter Bloodsucker",
+      "cn": "丘比特吸血藤",
+      "s": "TOH",
+      "u": "jupiter-bloodsucker"
+    },
+    {
+      "id": 1383,
+      "c": 1,
+      "n": "Kaiju, Daguros",
+      "cn": "怪兽巨神达古罗斯",
+      "s": "TOH",
+      "u": "kaiju-daguros"
+    },
+    {
+      "id": 1384,
+      "c": 1,
+      "n": "Kaiju, Galazon",
+      "cn": "怪兽巨神加拉宗",
+      "s": "TOH",
+      "u": "kaiju-galazon"
+    },
+    {
+      "id": 1385,
+      "c": 1,
+      "n": "Kaiju, Xarakhan",
+      "cn": "怪兽巨神萨拉汗",
+      "s": "TOH",
+      "u": "kaiju-xarakhan"
+    },
+    {
+      "id": 1386,
+      "c": 1,
+      "n": "Lacedon",
+      "cn": "水生食尸鬼",
+      "s": "TOH",
+      "u": "lacedon"
+    },
+    {
+      "id": 1387,
+      "c": 1,
+      "n": "Giant Sea Leech",
+      "cn": "巨型海蛭",
+      "s": "TOH",
+      "u": "giant-sea-leech"
+    },
+    {
+      "id": 1388,
+      "c": 1,
+      "n": "Leechfolk",
+      "cn": "水蛭人",
+      "s": "TOH",
+      "u": "leechfolk"
+    },
+    {
+      "id": 1389,
+      "c": 1,
+      "n": "Livestone",
+      "cn": "活岩怪",
+      "s": "TOH",
+      "u": "livestone"
+    },
+    {
+      "id": 1390,
+      "c": 1,
+      "n": "Living Lake",
+      "cn": "活湖",
+      "s": "TOH",
+      "u": "living-lake"
+    },
+    {
+      "id": 1391,
+      "c": 1,
+      "n": "Mandragora",
+      "cn": "曼德拉草怪",
+      "s": "TOH",
+      "u": "mandragora-2"
+    },
+    {
+      "id": 1392,
+      "c": 1,
+      "n": "Masked Spirit",
+      "cn": "面具灵体",
+      "s": "TOH",
+      "u": "masked-spirit"
+    },
+    {
+      "id": 1393,
+      "c": 1,
+      "n": "Mi-Go",
+      "cn": "米·戈",
+      "s": "TOH",
+      "u": "mi-go"
+    },
+    {
+      "id": 1394,
+      "c": 1,
+      "n": "Ice Wraith",
+      "cn": "寒冰缚灵",
+      "s": "TOH",
+      "u": "ice-wraith"
+    },
+    {
+      "id": 1395,
+      "c": 1,
+      "n": "Silent Assassin",
+      "cn": "无声刺客",
+      "s": "TOH",
+      "u": "silent-assassin"
+    },
+    {
+      "id": 1396,
+      "c": 1,
+      "n": "Monster of Set",
+      "cn": "赛特之兽",
+      "s": "TOH",
+      "u": "monster-of-set"
+    },
+    {
+      "id": 1397,
+      "c": 1,
+      "n": "Lightning-Quick Mummy",
+      "cn": "迅雷木乃伊",
+      "s": "TOH",
+      "u": "lightning-quick-mummy"
+    },
+    {
+      "id": 1398,
+      "c": 1,
+      "n": "Murder Born",
+      "cn": "谋杀之子",
+      "s": "TOH",
+      "u": "murder-born"
+    },
+    {
+      "id": 1399,
+      "c": 1,
+      "n": "Murder Crow",
+      "cn": "谋杀乌鸦",
+      "s": "TOH",
+      "u": "murder-crow"
+    },
+    {
+      "id": 1400,
+      "c": 1,
+      "n": "Mus",
+      "cn": "鼠人",
+      "s": "TOH",
+      "u": "mus"
+    },
+    {
+      "id": 1401,
+      "c": 1,
+      "n": "Mus Swashbuckler",
+      "cn": "鼠人剑客",
+      "s": "TOH",
+      "u": "mus-swashbuckler"
+    },
+    {
+      "id": 1402,
+      "c": 1,
+      "n": "Mus Sorcerer",
+      "cn": "鼠人术士",
+      "s": "TOH",
+      "u": "mus-sorcerer"
+    },
+    {
+      "id": 1403,
+      "c": 1,
+      "n": "Musk Ox",
+      "cn": "麝牛",
+      "s": "TOH",
+      "u": "musk-ox"
+    },
+    {
+      "id": 1404,
+      "c": 1,
+      "n": "Aagash the Broken",
+      "cn": "残破者阿加什",
+      "s": "TOH",
+      "u": "aagash-the-broken"
+    },
+    {
+      "id": 1405,
+      "c": 1,
+      "n": "Asagin the Assassin",
+      "cn": "刺客阿萨金",
+      "s": "TOH",
+      "u": "asagin-the-assassin"
+    },
+    {
+      "id": 1406,
+      "c": 1,
+      "n": "Grexias the Destroyer",
+      "cn": "毁灭者格雷克西亚斯",
+      "s": "TOH",
+      "u": "grexias-the-destroyer"
+    },
+    {
+      "id": 1407,
+      "c": 1,
+      "n": "Modar the Huntress",
+      "cn": "女猎手莫达尔",
+      "s": "TOH",
+      "u": "modar-the-huntress"
+    },
+    {
+      "id": 1408,
+      "c": 1,
+      "n": "Rauuka the Ravager",
+      "cn": "蹂躏者劳卡",
+      "s": "TOH",
+      "u": "rauuka-the-ravager"
+    },
+    {
+      "id": 1409,
+      "c": 1,
+      "n": "Veenes the Blademistress",
+      "cn": "剑姬维妮丝",
+      "s": "TOH",
+      "u": "veenes-the-blademistress"
+    },
+    {
+      "id": 1410,
+      "c": 1,
+      "n": "Veruard the Creator, the Razor of Abaddon",
+      "cn": "创造者、亚巴顿之剃刀维鲁阿德",
+      "s": "TOH",
+      "u": "veruard-the-creator-the-razor-of-abaddon"
+    },
+    {
+      "id": 1411,
+      "c": 1,
+      "n": "N'gathau Warrior",
+      "cn": "恩加绍战士",
+      "s": "TOH",
+      "u": "n-gathau-warrior"
+    },
+    {
+      "id": 1412,
+      "c": 1,
+      "n": "Soul Hammer",
+      "cn": "灵魂之锤",
+      "s": "TOH",
+      "u": "soul-hammer"
+    },
+    {
+      "id": 1413,
+      "c": 1,
+      "n": "Nazalor",
+      "cn": "纳扎洛尔",
+      "s": "TOH",
+      "u": "nazalor"
+    },
+    {
+      "id": 1414,
+      "c": 1,
+      "n": "Niutomi",
+      "cn": "纽托米",
+      "s": "TOH",
+      "u": "niutomi"
+    },
+    {
+      "id": 1415,
+      "c": 1,
+      "n": "Nixie",
+      "cn": "水精",
+      "s": "TOH",
+      "u": "nixie"
+    },
+    {
+      "id": 1416,
+      "c": 1,
+      "n": "Bog Nixie",
+      "cn": "沼泽水精",
+      "s": "TOH",
+      "u": "bog-nixie"
+    },
+    {
+      "id": 1417,
+      "c": 1,
+      "n": "Olithagorian",
+      "cn": "奥利萨戈里安",
+      "s": "TOH",
+      "u": "olithagorian"
+    },
+    {
+      "id": 1418,
+      "c": 1,
+      "n": "Olithagorian Thrall",
+      "cn": "奥利萨戈里安奴仆",
+      "s": "TOH",
+      "u": "olithagorian-thrall"
+    },
+    {
+      "id": 1419,
+      "c": 1,
+      "n": "Crystal Ooze",
+      "cn": "水晶泥怪",
+      "s": "TOH",
+      "u": "crystal-ooze"
+    },
+    {
+      "id": 1420,
+      "c": 1,
+      "n": "Pewter Knight",
+      "cn": "锡镴骑士",
+      "s": "TOH",
+      "u": "pewter-knight"
+    },
+    {
+      "id": 1421,
+      "c": 1,
+      "n": "Platybelodon",
+      "cn": "铲齿象",
+      "s": "TOH",
+      "u": "platybelodon"
+    },
+    {
+      "id": 1422,
+      "c": 1,
+      "n": "Pyrolisk",
+      "cn": "焰鸡蛇",
+      "s": "TOH",
+      "u": "pyrolisk"
+    },
+    {
+      "id": 1423,
+      "c": 1,
+      "n": "Quickling",
+      "cn": "迅捷精",
+      "s": "TOH",
+      "u": "quickling"
+    },
+    {
+      "id": 1424,
+      "c": 1,
+      "n": "Shadow Rat",
+      "cn": "暗影鼠",
+      "s": "TOH",
+      "u": "shadow-rat"
+    },
+    {
+      "id": 1425,
+      "c": 1,
+      "n": "Spore Rat",
+      "cn": "孢子鼠",
+      "s": "TOH",
+      "u": "spore-rat"
+    },
+    {
+      "id": 1426,
+      "c": 1,
+      "n": "Tyrannosaurus Rattus",
+      "cn": "暴龙鼠",
+      "s": "TOH",
+      "u": "tyrannosaurus-rattus"
+    },
+    {
+      "id": 1427,
+      "c": 1,
+      "n": "Red Jester",
+      "cn": "红衣弄臣",
+      "s": "TOH",
+      "u": "red-jester"
+    },
+    {
+      "id": 1428,
+      "c": 1,
+      "n": "Rhacos",
+      "cn": "拉科斯兽",
+      "s": "TOH",
+      "u": "rhacos"
+    },
+    {
+      "id": 1429,
+      "c": 1,
+      "n": "Cave Scorpion",
+      "cn": "洞穴巨蝎",
+      "s": "TOH",
+      "u": "cave-scorpion"
+    },
+    {
+      "id": 1430,
+      "c": 1,
+      "n": "Sea Cow",
+      "cn": "海牛",
+      "s": "TOH",
+      "u": "sea-cow"
+    },
+    {
+      "id": 1431,
+      "c": 1,
+      "n": "Sepulchral Guardian",
+      "cn": "陵墓守卫",
+      "s": "TOH",
+      "u": "sepulchral-guardian"
+    },
+    {
+      "id": 1432,
+      "c": 1,
+      "n": "Greater Shadow",
+      "cn": "高等幽影",
+      "s": "TOH",
+      "u": "greater-shadow"
+    },
+    {
+      "id": 1433,
+      "c": 1,
+      "n": "Shell Folk",
+      "cn": "贝壳人",
+      "s": "TOH",
+      "u": "shell-folk"
+    },
+    {
+      "id": 1434,
+      "c": 1,
+      "n": "Shining Child",
+      "cn": "辉光之子",
+      "s": "TOH",
+      "u": "shining-child"
+    },
+    {
+      "id": 1435,
+      "c": 1,
+      "n": "Shroom",
+      "cn": "蘑菇怪",
+      "s": "TOH",
+      "u": "shroom"
+    },
+    {
+      "id": 1436,
+      "c": 1,
+      "n": "Silaaal",
+      "cn": "西拉尔",
+      "s": "TOH",
+      "u": "silaaal"
+    },
+    {
+      "id": 1437,
+      "c": 1,
+      "n": "Singa",
+      "cn": "狮身兽",
+      "s": "TOH",
+      "u": "singa"
+    },
+    {
+      "id": 1438,
+      "c": 1,
+      "n": "Skelzi",
+      "cn": "斯凯尔齐",
+      "s": "TOH",
+      "u": "skelzi"
+    },
+    {
+      "id": 1439,
+      "c": 1,
+      "n": "Vampiric Skelzi",
+      "cn": "吸血鬼斯凯尔齐",
+      "s": "TOH",
+      "u": "vampiric-skelzi"
+    },
+    {
+      "id": 1440,
+      "c": 1,
+      "n": "Soul Vampire",
+      "cn": "噬魂吸血鬼",
+      "s": "TOH",
+      "u": "soul-vampire"
+    },
+    {
+      "id": 1441,
+      "c": 1,
+      "n": "Spiny Horror",
+      "cn": "棘刺恐怖",
+      "s": "TOH",
+      "u": "spiny-horror"
+    },
+    {
+      "id": 1442,
+      "c": 1,
+      "n": "Sporc",
+      "cn": "孢子兽人",
+      "s": "TOH",
+      "u": "sporc"
+    },
+    {
+      "id": 1443,
+      "c": 1,
+      "n": "Spriggan",
+      "cn": "斯普里根",
+      "s": "TOH",
+      "u": "spriggan"
+    },
+    {
+      "id": 1444,
+      "c": 1,
+      "n": "Stank Hog",
+      "cn": "恶臭野猪",
+      "s": "TOH",
+      "u": "stank-hog"
+    },
+    {
+      "id": 1445,
+      "c": 1,
+      "n": "Stank Piglet",
+      "cn": "恶臭小猪",
+      "s": "TOH",
+      "u": "stank-piglet"
+    },
+    {
+      "id": 1446,
+      "c": 1,
+      "n": "Stegocentipede",
+      "cn": "剑背蜈蚣",
+      "s": "TOH",
+      "u": "stegocentipede"
+    },
+    {
+      "id": 1447,
+      "c": 1,
+      "n": "Stone Maiden",
+      "cn": "石少女",
+      "s": "TOH",
+      "u": "stone-maiden"
+    },
+    {
+      "id": 1448,
+      "c": 1,
+      "n": "Stroke Lad",
+      "cn": "迷途之童",
+      "s": "TOH",
+      "u": "stroke-lad"
+    },
+    {
+      "id": 1449,
+      "c": 1,
+      "n": "Surf Lurker",
+      "cn": "浪涛潜伏者",
+      "s": "TOH",
+      "u": "surf-lurker"
+    },
+    {
+      "id": 1450,
+      "c": 1,
+      "n": "Swarm of Adamantine Wasps",
+      "cn": "精金黄蜂群",
+      "s": "TOH",
+      "u": "swarm-of-adamantine-wasps"
+    },
+    {
+      "id": 1451,
+      "c": 1,
+      "n": "Swarm of Bladecoins",
+      "cn": "刃币群",
+      "s": "TOH",
+      "u": "swarm-of-bladecoins"
+    },
+    {
+      "id": 1452,
+      "c": 1,
+      "n": "Swarm of Carnivorous Fish",
+      "cn": "食肉鱼群",
+      "s": "TOH",
+      "u": "swarm-of-carnivorous-fish"
+    },
+    {
+      "id": 1453,
+      "c": 1,
+      "n": "Swarm of Eye Spiders",
+      "cn": "眼蛛群",
+      "s": "TOH",
+      "u": "swarm-of-eye-spiders"
+    },
+    {
+      "id": 1454,
+      "c": 1,
+      "n": "Swarm of Flying Scorpions",
+      "cn": "飞蝎群",
+      "s": "TOH",
+      "u": "swarm-of-flying-scorpions"
+    },
+    {
+      "id": 1455,
+      "c": 1,
+      "n": "Swarm of Hostile Birds",
+      "cn": "敌意鸟群",
+      "s": "TOH",
+      "u": "swarm-of-hostile-birds"
+    },
+    {
+      "id": 1456,
+      "c": 1,
+      "n": "Swarm of Miniature Mermaids",
+      "cn": "微型人鱼群",
+      "s": "TOH",
+      "u": "swarm-of-miniature-mermaids"
+    },
+    {
+      "id": 1457,
+      "c": 1,
+      "n": "Swarm of Stirges",
+      "cn": "蚊蝠群",
+      "s": "TOH",
+      "u": "swarm-of-stirges-2"
+    },
+    {
+      "id": 1458,
+      "c": 1,
+      "n": "Swarm of Undead Bats",
+      "cn": "亡灵蝙蝠群",
+      "s": "TOH",
+      "u": "swarm-of-undead-bats"
+    },
+    {
+      "id": 1459,
+      "c": 1,
+      "n": "Swarm of Undead Hummingbirds",
+      "cn": "亡灵蜂鸟群",
+      "s": "TOH",
+      "u": "swarm-of-undead-hummingbirds"
+    },
+    {
+      "id": 1460,
+      "c": 1,
+      "n": "Swarm of Undead Rats",
+      "cn": "亡灵鼠群",
+      "s": "TOH",
+      "u": "swarm-of-undead-rats"
+    },
+    {
+      "id": 1461,
+      "c": 1,
+      "n": "Tangagumak",
+      "cn": "坦加古马克",
+      "s": "TOH",
+      "u": "tangagumak"
+    },
+    {
+      "id": 1462,
+      "c": 1,
+      "n": "Tangagumak Warrior",
+      "cn": "坦加古马克战士",
+      "s": "TOH",
+      "u": "tangagumak-warrior"
+    },
+    {
+      "id": 1463,
+      "c": 1,
+      "n": "Tangagumak Shaman",
+      "cn": "坦加古马克萨满",
+      "s": "TOH",
+      "u": "tangagumak-shaman"
+    },
+    {
+      "id": 1464,
+      "c": 1,
+      "n": "Thunder Terrier",
+      "cn": "雷霆梗犬",
+      "s": "TOH",
+      "u": "thunder-terrier"
+    },
+    {
+      "id": 1465,
+      "c": 1,
+      "n": "Fey Giant Toad",
+      "cn": "精类巨蟾",
+      "s": "TOH",
+      "u": "fey-giant-toad"
+    },
+    {
+      "id": 1466,
+      "c": 1,
+      "n": "Black Troll",
+      "cn": "黑巨魔",
+      "s": "TOH",
+      "u": "black-troll"
+    },
+    {
+      "id": 1467,
+      "c": 1,
+      "n": "Sea Troll",
+      "cn": "海巨魔",
+      "s": "TOH",
+      "u": "sea-troll"
+    },
+    {
+      "id": 1468,
+      "c": 1,
+      "n": "Troll Pony",
+      "cn": "巨魔小马",
+      "s": "TOH",
+      "u": "troll-pony"
+    },
+    {
+      "id": 1469,
+      "c": 1,
+      "n": "Tusk Lord",
+      "cn": "长牙领主",
+      "s": "TOH",
+      "u": "tusk-lord"
+    },
+    {
+      "id": 1470,
+      "c": 1,
+      "n": "Unmasked Priest of Tsathoggus",
+      "cn": "萨托古斯无面具祭司",
+      "s": "TOH",
+      "u": "unmasked-priest-of-tsathoggus"
+    },
+    {
+      "id": 1471,
+      "c": 1,
+      "n": "Vargouille",
+      "cn": "瓦尔古伊",
+      "s": "TOH",
+      "u": "vargouille"
+    },
+    {
+      "id": 1472,
+      "c": 1,
+      "n": "Wakandagi",
+      "cn": "瓦坎达吉",
+      "s": "TOH",
+      "u": "wakandagi"
+    },
+    {
+      "id": 1473,
+      "c": 1,
+      "n": "Blood Weird",
+      "cn": "血畸怪",
+      "s": "TOH",
+      "u": "blood-weird"
+    },
+    {
+      "id": 1474,
+      "c": 1,
+      "n": "Fungus Weird",
+      "cn": "真菌畸怪",
+      "s": "TOH",
+      "u": "fungus-weird"
+    },
+    {
+      "id": 1475,
+      "c": 1,
+      "n": "Weredactyl",
+      "cn": "翼龙人",
+      "s": "TOH",
+      "u": "weredactyl"
+    },
+    {
+      "id": 1476,
+      "c": 1,
+      "n": "Witch Tree",
+      "cn": "女巫树",
+      "s": "TOH",
+      "u": "witch-tree"
+    },
+    {
+      "id": 1477,
+      "c": 1,
+      "n": "Shadow Wolf",
+      "cn": "暗影狼",
+      "s": "TOH",
+      "u": "shadow-wolf"
+    },
+    {
+      "id": 1478,
+      "c": 1,
+      "n": "Woodwose",
+      "cn": "林中野人",
+      "s": "TOH",
+      "u": "woodwose"
+    },
+    {
+      "id": 1479,
+      "c": 1,
+      "n": "Aqueous Zombie",
+      "cn": "水化丧尸",
+      "s": "TOH",
+      "u": "aqueous-zombie"
+    },
+    {
+      "id": 1480,
+      "c": 1,
+      "n": "Bramble Zombie",
+      "cn": "荆棘丧尸",
+      "s": "TOH",
+      "u": "bramble-zombie"
+    },
+    {
+      "id": 1481,
+      "c": 1,
+      "n": "Carcharodon Zombie",
+      "cn": "噬人鲨丧尸",
+      "s": "TOH",
+      "u": "carcharodon-zombie"
+    },
+    {
+      "id": 1482,
+      "c": 1,
+      "n": "Goblin Zombie",
+      "cn": "地精丧尸",
+      "s": "TOH",
+      "u": "goblin-zombie"
+    },
+    {
+      "id": 1483,
+      "c": 1,
+      "n": "Gug Zombie",
+      "cn": "古格丧尸",
+      "s": "TOH",
+      "u": "gug-zombie"
+    },
+    {
+      "id": 1484,
+      "c": 1,
+      "n": "Juju Zombie",
+      "cn": "巫毒丧尸",
+      "s": "TOH",
+      "u": "juju-zombie"
+    },
+    {
+      "id": 1485,
+      "c": 1,
+      "n": "Mummy Zombie",
+      "cn": "木乃伊丧尸",
+      "s": "TOH",
+      "u": "mummy-zombie"
+    },
+    {
+      "id": 1486,
+      "c": 1,
+      "n": "Otyugh Zombie",
+      "cn": "食腐兽丧尸",
+      "s": "TOH",
+      "u": "otyugh-zombie"
+    },
+    {
+      "id": 1487,
+      "c": 1,
+      "n": "Poisonous Snake Zombie",
+      "cn": "毒蛇丧尸",
+      "s": "TOH",
+      "u": "poisonous-snake-zombie"
+    },
+    {
+      "id": 1488,
+      "c": 1,
+      "n": "Sphinx Zombie",
+      "cn": "斯芬克斯丧尸",
+      "s": "TOH",
+      "u": "sphinx-zombie"
+    },
+    {
+      "id": 1489,
+      "c": 1,
+      "n": "Tiny Animated Object",
+      "cn": "微型活化物体",
+      "s": "TOH",
+      "u": "tiny-animated-object"
+    },
+    {
+      "id": 1490,
+      "c": 1,
+      "n": "Small Animated Object",
+      "cn": "小型活化物体",
+      "s": "TOH",
+      "u": "small-animated-object"
+    },
+    {
+      "id": 1491,
+      "c": 1,
+      "n": "Medium Animated Object",
+      "cn": "中型活化物体",
+      "s": "TOH",
+      "u": "medium-animated-object"
+    },
+    {
+      "id": 1492,
+      "c": 1,
+      "n": "Large Animated Object",
+      "cn": "大型活化物体",
+      "s": "TOH",
+      "u": "large-animated-object"
+    },
+    {
+      "id": 1493,
+      "c": 1,
+      "n": "Huge Animated Object",
+      "cn": "巨型活化物体",
+      "s": "TOH",
+      "u": "huge-animated-object"
+    },
+    {
+      "id": 1494,
+      "c": 1,
+      "n": "Chain",
+      "cn": "铁链",
+      "s": "TOH",
+      "u": "chain"
+    },
+    {
+      "id": 1495,
+      "c": 1,
+      "n": "Cart",
+      "cn": "马车",
+      "s": "TOH",
+      "u": "cart"
     }
   ],
   "m": {
@@ -9758,7 +11966,8 @@
       "DRAGONIX": 9002,
       "MME1": 9003,
       "ROH": 9100,
-      "COTC": 9101
+      "COTC": 9101,
+      "TOH": 9102
     }
   }
 }
