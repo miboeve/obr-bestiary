@@ -8935,13 +8935,830 @@
       "cn": "黑水源石虫 α",
       "s": "ROH",
       "u": "originium-slug-5"
+    },
+    {
+      "id": 1118,
+      "c": 1,
+      "n": "The Ghost of March",
+      "cn": "三月幽灵",
+      "s": "COTC",
+      "u": "the-ghost-of-march"
+    },
+    {
+      "id": 1119,
+      "c": 1,
+      "n": "Alemdar Mustafa Pasha",
+      "cn": "阿莱姆达尔·穆斯塔法帕夏",
+      "s": "COTC",
+      "u": "alemdar-mustafa-pasha"
+    },
+    {
+      "id": 1120,
+      "c": 1,
+      "n": "Haseki Sultan Bergüzar Hatun",
+      "cn": "哈塞基苏丹·贝尔居扎尔哈屯",
+      "s": "COTC",
+      "u": "haseki-sultan-berguzar-hatun"
+    },
+    {
+      "id": 1121,
+      "c": 1,
+      "n": "Padishah Abd-ul Mejid Khan",
+      "cn": "帕迪沙·阿卜杜勒-迈吉德汗",
+      "s": "COTC",
+      "u": "padishah-abd-ul-mejid-khan"
+    },
+    {
+      "id": 1122,
+      "c": 1,
+      "n": "Osman Hamdi Bey",
+      "cn": "奥斯曼·哈姆迪贝伊",
+      "s": "COTC",
+      "u": "osman-hamdi-bey"
+    },
+    {
+      "id": 1123,
+      "c": 1,
+      "n": "Ahra - The Wolf at the Door",
+      "cn": "阿赫拉，门前恶狼",
+      "s": "COTC",
+      "u": "ahra-the-wolf-at-the-door"
+    },
+    {
+      "id": 1124,
+      "c": 1,
+      "n": "Giannis the Cut",
+      "cn": "“利刃”扬尼斯",
+      "s": "COTC",
+      "u": "giannis-the-cut"
+    },
+    {
+      "id": 1125,
+      "c": 1,
+      "n": "Hano The Widow",
+      "cn": "寡妇哈诺",
+      "s": "COTC",
+      "u": "hano-the-widow"
+    },
+    {
+      "id": 1126,
+      "c": 1,
+      "n": "Mosolite Nazif",
+      "cn": "摩苏尔人纳齐夫",
+      "s": "COTC",
+      "u": "mosolite-nazif"
+    },
+    {
+      "id": 1127,
+      "c": 1,
+      "n": "Chic Manu",
+      "cn": "时髦马努",
+      "s": "COTC",
+      "u": "chic-manu"
+    },
+    {
+      "id": 1128,
+      "c": 1,
+      "n": "Sheraf the Strong Fur",
+      "cn": "“厚毛”谢拉夫",
+      "s": "COTC",
+      "u": "sheraf-the-strong-fur"
+    },
+    {
+      "id": 1129,
+      "c": 1,
+      "n": "Kore the Nightingale",
+      "cn": "“夜莺”科蕾",
+      "s": "COTC",
+      "u": "kore-the-nightingale"
+    },
+    {
+      "id": 1130,
+      "c": 1,
+      "n": "Mira",
+      "cn": "米拉",
+      "s": "COTC",
+      "u": "mira"
+    },
+    {
+      "id": 1131,
+      "c": 1,
+      "n": "Aziz Sefa Bey",
+      "cn": "阿齐兹·塞法贝伊",
+      "s": "COTC",
+      "u": "aziz-sefa-bey"
+    },
+    {
+      "id": 1132,
+      "c": 1,
+      "n": "Mervhan of Al-Ghaib",
+      "cn": "隐秘界的梅尔万",
+      "s": "COTC",
+      "u": "mervhan-of-al-ghaib"
+    },
+    {
+      "id": 1133,
+      "c": 1,
+      "n": "Hayriah the Unruly",
+      "cn": "桀骜的哈伊里耶",
+      "s": "COTC",
+      "u": "hayriah-the-unruly"
+    },
+    {
+      "id": 1134,
+      "c": 1,
+      "n": "Sir Joseph",
+      "cn": "约瑟夫爵士",
+      "s": "COTC",
+      "u": "sir-joseph"
+    },
+    {
+      "id": 1135,
+      "c": 1,
+      "n": "Swarm of Scorpions",
+      "cn": "蝎群",
+      "s": "COTC",
+      "u": "swarm-of-scorpions"
+    },
+    {
+      "id": 1136,
+      "c": 1,
+      "n": "Large Scorpion",
+      "cn": "大型蝎子",
+      "s": "COTC",
+      "u": "large-scorpion"
+    },
+    {
+      "id": 1137,
+      "c": 1,
+      "n": "Scorpion Queen",
+      "cn": "蝎后",
+      "s": "COTC",
+      "u": "scorpion-queen"
+    },
+    {
+      "id": 1138,
+      "c": 1,
+      "n": "Tiny Scorpions",
+      "cn": "微型蝎子",
+      "s": "COTC",
+      "u": "tiny-scorpions"
+    },
+    {
+      "id": 1139,
+      "c": 1,
+      "n": "Boyar Luca",
+      "cn": "波雅尔卢卡",
+      "s": "COTC",
+      "u": "boyar-luca"
+    },
+    {
+      "id": 1140,
+      "c": 1,
+      "n": "Njal the Tepegöz",
+      "cn": "“独眼巨人”尼雅尔",
+      "s": "COTC",
+      "u": "njal-the-tepegoz"
+    },
+    {
+      "id": 1141,
+      "c": 1,
+      "n": "Buraq the Janissary",
+      "cn": "耶尼切里布拉克",
+      "s": "COTC",
+      "u": "buraq-the-janissary"
+    },
+    {
+      "id": 1142,
+      "c": 1,
+      "n": "Donovan the Armorclad",
+      "cn": "铁甲多诺万",
+      "s": "COTC",
+      "u": "donovan-the-armorclad"
+    },
+    {
+      "id": 1143,
+      "c": 1,
+      "n": "Homayun the Arsonist",
+      "cn": "纵火者胡马雍",
+      "s": "COTC",
+      "u": "homayun-the-arsonist"
+    },
+    {
+      "id": 1144,
+      "c": 1,
+      "n": "Vlad the Impaler",
+      "cn": "穿刺公弗拉德",
+      "s": "COTC",
+      "u": "vlad-the-impaler"
+    },
+    {
+      "id": 1145,
+      "c": 1,
+      "n": "Quartz of Damascus",
+      "cn": "大马士革石英",
+      "s": "COTC",
+      "u": "quartz-of-damascus"
+    },
+    {
+      "id": 1146,
+      "c": 1,
+      "n": "Seyfeddin",
+      "cn": "赛费丁",
+      "s": "COTC",
+      "u": "seyfeddin"
+    },
+    {
+      "id": 1147,
+      "c": 1,
+      "n": "Ziya",
+      "cn": "齐亚",
+      "s": "COTC",
+      "u": "ziya"
+    },
+    {
+      "id": 1148,
+      "c": 1,
+      "n": "Hamza",
+      "cn": "哈姆扎",
+      "s": "COTC",
+      "u": "hamza"
+    },
+    {
+      "id": 1149,
+      "c": 1,
+      "n": "Shahmeran",
+      "cn": "沙赫梅兰",
+      "s": "COTC",
+      "u": "shahmeran"
+    },
+    {
+      "id": 1150,
+      "c": 1,
+      "n": "The Living Manor",
+      "cn": "活体庄园",
+      "s": "COTC",
+      "u": "the-living-manor"
+    },
+    {
+      "id": 1151,
+      "c": 1,
+      "n": "Arsenal",
+      "cn": "军械聚合体",
+      "s": "COTC",
+      "u": "arsenal"
+    },
+    {
+      "id": 1152,
+      "c": 1,
+      "n": "Bulk",
+      "cn": "重甲聚合体",
+      "s": "COTC",
+      "u": "bulk"
+    },
+    {
+      "id": 1153,
+      "c": 1,
+      "n": "Catharsis",
+      "cn": "宣泄魔",
+      "s": "COTC",
+      "u": "catharsis"
+    },
+    {
+      "id": 1154,
+      "c": 1,
+      "n": "Regent of the Eye (Unyielding Spirit of Mahmoud II)",
+      "cn": "眼睛摄政王（马哈茂德二世的不屈之灵）",
+      "s": "COTC",
+      "u": "regent-of-the-eye-unyielding-spirit-of-mahmoud-ii"
+    },
+    {
+      "id": 1155,
+      "c": 1,
+      "n": "Grim Golem",
+      "cn": "冷酷魔像",
+      "s": "COTC",
+      "u": "grim-golem"
+    },
+    {
+      "id": 1156,
+      "c": 1,
+      "n": "Ottoman Cannon",
+      "cn": "奥斯曼加农炮",
+      "s": "COTC",
+      "u": "ottoman-cannon"
+    },
+    {
+      "id": 1157,
+      "c": 1,
+      "n": "Armsmaster",
+      "cn": "军械官",
+      "s": "COTC",
+      "u": "armsmaster"
+    },
+    {
+      "id": 1158,
+      "c": 1,
+      "n": "Arcane Researcher",
+      "cn": "奥术研究者",
+      "s": "COTC",
+      "u": "arcane-researcher"
+    },
+    {
+      "id": 1159,
+      "c": 1,
+      "n": "The Avianist",
+      "cn": "驯鹰师",
+      "s": "COTC",
+      "u": "the-avianist"
+    },
+    {
+      "id": 1160,
+      "c": 1,
+      "n": "Bostanji-Bashi Ibrahim of the Black Hells",
+      "cn": "“黑狱”博斯坦吉统领易卜拉欣",
+      "s": "COTC",
+      "u": "bostanji-bashi-ibrahim-of-the-black-hells"
+    },
+    {
+      "id": 1161,
+      "c": 1,
+      "n": "Bostanji",
+      "cn": "博斯坦吉",
+      "s": "COTC",
+      "u": "bostanji"
+    },
+    {
+      "id": 1162,
+      "c": 1,
+      "n": "Devotee",
+      "cn": "虔信徒",
+      "s": "COTC",
+      "u": "devotee"
+    },
+    {
+      "id": 1163,
+      "c": 1,
+      "n": "Ephe",
+      "cn": "埃费",
+      "s": "COTC",
+      "u": "ephe"
+    },
+    {
+      "id": 1164,
+      "c": 1,
+      "n": "Firefighter",
+      "cn": "消防员",
+      "s": "COTC",
+      "u": "firefighter"
+    },
+    {
+      "id": 1165,
+      "c": 1,
+      "n": "Humbaraci",
+      "cn": "掷弹兵",
+      "s": "COTC",
+      "u": "humbaraci"
+    },
+    {
+      "id": 1166,
+      "c": 1,
+      "n": "Kabadayi",
+      "cn": "卡巴达伊",
+      "s": "COTC",
+      "u": "kabadayi"
+    },
+    {
+      "id": 1167,
+      "c": 1,
+      "n": "Lala",
+      "cn": "拉拉",
+      "s": "COTC",
+      "u": "lala"
+    },
+    {
+      "id": 1168,
+      "c": 1,
+      "n": "Levent",
+      "cn": "莱文特",
+      "s": "COTC",
+      "u": "levent"
+    },
+    {
+      "id": 1169,
+      "c": 1,
+      "n": "Masquerading Merchant",
+      "cn": "伪装商人",
+      "s": "COTC",
+      "u": "masquerading-merchant"
+    },
+    {
+      "id": 1170,
+      "c": 1,
+      "n": "Muneccim",
+      "cn": "星象师",
+      "s": "COTC",
+      "u": "muneccim"
+    },
+    {
+      "id": 1171,
+      "c": 1,
+      "n": "Muneccim Bashi",
+      "cn": "首席星象师",
+      "s": "COTC",
+      "u": "muneccim-bashi"
+    },
+    {
+      "id": 1172,
+      "c": 1,
+      "n": "White Sentinel",
+      "cn": "白色哨兵",
+      "s": "COTC",
+      "u": "white-sentinel"
+    },
+    {
+      "id": 1173,
+      "c": 1,
+      "n": "Mansur Officer",
+      "cn": "常胜军军官",
+      "s": "COTC",
+      "u": "mansur-officer"
+    },
+    {
+      "id": 1174,
+      "c": 1,
+      "n": "Mansur Enforcer",
+      "cn": "曼苏尔执法者",
+      "s": "COTC",
+      "u": "mansur-enforcer"
+    },
+    {
+      "id": 1175,
+      "c": 1,
+      "n": "Mansur Informer",
+      "cn": "常胜军密探",
+      "s": "COTC",
+      "u": "mansur-informer"
+    },
+    {
+      "id": 1176,
+      "c": 1,
+      "n": "Certain Agent",
+      "cn": "某组织特工",
+      "s": "COTC",
+      "u": "certain-agent"
+    },
+    {
+      "id": 1177,
+      "c": 1,
+      "n": "Certain Stalker",
+      "cn": "某组织潜行者",
+      "s": "COTC",
+      "u": "certain-stalker"
+    },
+    {
+      "id": 1178,
+      "c": 1,
+      "n": "Harem Young Sorceress",
+      "cn": "后宫年轻术士",
+      "s": "COTC",
+      "u": "harem-young-sorceress"
+    },
+    {
+      "id": 1179,
+      "c": 1,
+      "n": "Harem’s Elite Blade",
+      "cn": "后宫精锐之刃",
+      "s": "COTC",
+      "u": "harem-s-elite-blade"
+    },
+    {
+      "id": 1180,
+      "c": 1,
+      "n": "Harem’s Oracle",
+      "cn": "后宫神谕者",
+      "s": "COTC",
+      "u": "harem-s-oracle"
+    },
+    {
+      "id": 1181,
+      "c": 1,
+      "n": "Janissary Chelebi",
+      "cn": "耶尼切里切莱比",
+      "s": "COTC",
+      "u": "janissary-chelebi"
+    },
+    {
+      "id": 1182,
+      "c": 1,
+      "n": "Janissary Thunderbolt",
+      "cn": "耶尼切里雷霆卫",
+      "s": "COTC",
+      "u": "janissary-thunderbolt"
+    },
+    {
+      "id": 1183,
+      "c": 1,
+      "n": "Janissary Grim",
+      "cn": "耶尼切里严酷卫",
+      "s": "COTC",
+      "u": "janissary-grim"
+    },
+    {
+      "id": 1184,
+      "c": 1,
+      "n": "Janissary Magnificent",
+      "cn": "耶尼切里辉煌卫士",
+      "s": "COTC",
+      "u": "janissary-magnificent"
+    },
+    {
+      "id": 1185,
+      "c": 1,
+      "n": "Janissary Conqueror",
+      "cn": "耶尼切里征服者",
+      "s": "COTC",
+      "u": "janissary-conqueror"
+    },
+    {
+      "id": 1186,
+      "c": 1,
+      "n": "Janissary Ghazi",
+      "cn": "耶尼切里加齐",
+      "s": "COTC",
+      "u": "janissary-ghazi"
+    },
+    {
+      "id": 1187,
+      "c": 1,
+      "n": "Sekban Musketeer",
+      "cn": "塞克班火枪手",
+      "s": "COTC",
+      "u": "sekban-musketeer"
+    },
+    {
+      "id": 1188,
+      "c": 1,
+      "n": "Sekban Blademaster",
+      "cn": "塞克班剑术大师",
+      "s": "COTC",
+      "u": "sekban-blademaster"
+    },
+    {
+      "id": 1189,
+      "c": 1,
+      "n": "Sekban Spy",
+      "cn": "塞克班密探",
+      "s": "COTC",
+      "u": "sekban-spy"
+    },
+    {
+      "id": 1190,
+      "c": 1,
+      "n": "Sekban Commander",
+      "cn": "塞克班指挥官",
+      "s": "COTC",
+      "u": "sekban-commander"
+    },
+    {
+      "id": 1191,
+      "c": 1,
+      "n": "Elven Arcanist",
+      "cn": "精灵奥术师",
+      "s": "COTC",
+      "u": "elven-arcanist"
+    },
+    {
+      "id": 1192,
+      "c": 1,
+      "n": "Tiefling Dealmaker",
+      "cn": "提夫林交易者",
+      "s": "COTC",
+      "u": "tiefling-dealmaker"
+    },
+    {
+      "id": 1193,
+      "c": 1,
+      "n": "Bichura",
+      "cn": "比丘拉",
+      "s": "COTC",
+      "u": "bichura"
+    },
+    {
+      "id": 1194,
+      "c": 1,
+      "n": "Collector of Soul, The Naziat",
+      "cn": "收魂使·纳齐亚特",
+      "s": "COTC",
+      "u": "collector-of-soul-the-naziat"
+    },
+    {
+      "id": 1195,
+      "c": 1,
+      "n": "Collector of Soul, The Nashitat",
+      "cn": "收魂使·纳希塔特",
+      "s": "COTC",
+      "u": "collector-of-soul-the-nashitat"
+    },
+    {
+      "id": 1196,
+      "c": 1,
+      "n": "Devourer of Dreams, Albasti",
+      "cn": "噬梦魔，阿尔巴斯蒂",
+      "s": "COTC",
+      "u": "devourer-of-dreams-albasti"
+    },
+    {
+      "id": 1197,
+      "c": 1,
+      "n": "Abra",
+      "cn": "阿布拉",
+      "s": "COTC",
+      "u": "abra"
+    },
+    {
+      "id": 1198,
+      "c": 1,
+      "n": "Bukre",
+      "cn": "布克雷",
+      "s": "COTC",
+      "u": "bukre"
+    },
+    {
+      "id": 1199,
+      "c": 1,
+      "n": "Karbuga",
+      "cn": "卡尔布加",
+      "s": "COTC",
+      "u": "karbuga"
+    },
+    {
+      "id": 1200,
+      "c": 1,
+      "n": "Gulyabani",
+      "cn": "古利亚巴尼",
+      "s": "COTC",
+      "u": "gulyabani"
+    },
+    {
+      "id": 1201,
+      "c": 1,
+      "n": "Plague Stricken - Semi Sentient",
+      "cn": "半智能染疫者",
+      "s": "COTC",
+      "u": "plague-stricken-semi-sentient"
+    },
+    {
+      "id": 1202,
+      "c": 1,
+      "n": "Plague Stricken - Sentient",
+      "cn": "智能染疫者",
+      "s": "COTC",
+      "u": "plague-stricken-sentient"
+    },
+    {
+      "id": 1203,
+      "c": 1,
+      "n": "Scavenger",
+      "cn": "拾荒怪",
+      "s": "COTC",
+      "u": "scavenger"
+    },
+    {
+      "id": 1204,
+      "c": 1,
+      "n": "Cat Burglar",
+      "cn": "飞贼猫",
+      "s": "COTC",
+      "u": "cat-burglar"
+    },
+    {
+      "id": 1205,
+      "c": 1,
+      "n": "Cat Saberpaw",
+      "cn": "剑爪猫",
+      "s": "COTC",
+      "u": "cat-saberpaw"
+    },
+    {
+      "id": 1206,
+      "c": 1,
+      "n": "Cat Spook",
+      "cn": "幽影猫",
+      "s": "COTC",
+      "u": "cat-spook"
+    },
+    {
+      "id": 1207,
+      "c": 1,
+      "n": "Cat Officer",
+      "cn": "猫军官",
+      "s": "COTC",
+      "u": "cat-officer"
+    },
+    {
+      "id": 1208,
+      "c": 1,
+      "n": "Obur, The Spirit of Gluttony",
+      "cn": "奥布尔，暴食之灵",
+      "s": "COTC",
+      "u": "obur-the-spirit-of-gluttony"
+    },
+    {
+      "id": 1209,
+      "c": 1,
+      "n": "Stealer of Faces",
+      "cn": "窃面者",
+      "s": "COTC",
+      "u": "stealer-of-faces"
+    },
+    {
+      "id": 1210,
+      "c": 1,
+      "n": "Tall Spirit",
+      "cn": "高灵",
+      "s": "COTC",
+      "u": "tall-spirit"
+    },
+    {
+      "id": 1211,
+      "c": 1,
+      "n": "Ya’is",
+      "cn": "亚伊斯",
+      "s": "COTC",
+      "u": "ya-is"
+    },
+    {
+      "id": 1212,
+      "c": 1,
+      "n": "Chor",
+      "cn": "乔尔",
+      "s": "COTC",
+      "u": "chor"
+    },
+    {
+      "id": 1213,
+      "c": 1,
+      "n": "The Soul Whisperer",
+      "cn": "灵魂低语者",
+      "s": "COTC",
+      "u": "the-soul-whisperer"
+    },
+    {
+      "id": 1214,
+      "c": 1,
+      "n": "The Silver Tongue",
+      "cn": "银舌",
+      "s": "COTC",
+      "u": "the-silver-tongue"
+    },
+    {
+      "id": 1215,
+      "c": 1,
+      "n": "The Wicked Shade",
+      "cn": "邪影",
+      "s": "COTC",
+      "u": "the-wicked-shade"
+    },
+    {
+      "id": 1216,
+      "c": 1,
+      "n": "The Horrorist",
+      "cn": "骇惧者",
+      "s": "COTC",
+      "u": "the-horrorist"
+    },
+    {
+      "id": 1217,
+      "c": 1,
+      "n": "Shamhuresh",
+      "cn": "沙姆胡雷什",
+      "s": "COTC",
+      "u": "shamhuresh"
+    },
+    {
+      "id": 1218,
+      "c": 1,
+      "n": "Nar-as Samum",
+      "cn": "纳尔-阿斯·萨穆姆",
+      "s": "COTC",
+      "u": "nar-as-samum"
+    },
+    {
+      "id": 1219,
+      "c": 1,
+      "n": "Zawbaw’ah",
+      "cn": "扎乌巴阿",
+      "s": "COTC",
+      "u": "zawbaw-ah"
     }
   ],
   "m": {
     "s": {
       "DRAGONIX": 9002,
       "MME1": 9003,
-      "ROH": 9100
+      "ROH": 9100,
+      "COTC": 9101
     }
   }
 }
