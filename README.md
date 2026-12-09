@@ -9,22 +9,21 @@
 search/index.json                              总索引（x 条目 + m.s 来源映射）
 data/bestiary/bestiary-DRAGONIX.json           《致命住民图鉴》第一卷（318 只）
 data/bestiary/bestiary-MME1.json               《怪物图鉴扩展 I》5.5e（496 只）
-data/bestiary/bestiary-ROH.json                《罗德岛外勤指南》v0.41 生物图鉴（303 只）
 data/bestiary/bestiary-COTC.json               《历史秘闻：新月之城》生物图鉴（102 只）
 data/bestiary/bestiary-TOH.json                《恐怖典籍》Tome of Horrors 2020（276 只）
-dragonix_monsters.json / mme1_monsters.json / roh_monsters.json / cotc_monsters.json / toh_monsters.json   单文件合集
+dragonix_monsters.json / mme1_monsters.json / cotc_monsters.json / toh_monsters.json   单文件合集
 tools/build_library.py                         重新生成索引与数据文件
 archive/uldur_bosses.json                      奥迪尔首领 5 只（已移出库，仅留底）
+archive/roh_monsters.json                      罗德岛外勤指南 303 只（已移出库，仅留底）
 img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（256×256）
 ```
 
-内含 **1495 只**，五个来源：
+内含 **1192 只**，四个来源：
 
 | 来源代码 | 内容 | 数量 |
 |---|---|---|
 | `DRAGONIX` | 《德拉戈尼克斯致命住民图鉴》第一卷（5e） | 318 |
 | `MME1` | 《怪物图鉴扩展 I》5.5e | 496 |
-| `ROH` | 《罗德岛外勤指南》v0.41 第七章生物图鉴 | 303 |
 | `COTC` | 《历史秘闻：新月之城》生物图鉴 | 102 |
 | `TOH` | 《恐怖典籍》Tome of Horrors 2020 | 276 |
 
@@ -74,14 +73,13 @@ https://raw.githubusercontent.com/miboeve/obr-bestiary/main/mme1_monsters.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/search/index.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-DRAGONIX.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-MME1.json
-   https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-ROH.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-COTC.json
    https://purge.jsdelivr.net/gh/miboeve/obr-bestiary@main/data/bestiary/bestiary-TOH.json
    ```
 
 ## 格式要点（写错了插件就不认）
 
-- 索引必须是 `{ "x": [...], "m": { "s": { "DRAGONIX": 9002, "MME1": 9003, "ROH": 9100, "COTC": 9101, "TOH": 9102 } } }`
+- 索引必须是 `{ "x": [...], "m": { "s": { "DRAGONIX": 9002, "MME1": 9003, "COTC": 9101, "TOH": 9102 } } }`
 - `x[].c` **必须是数字**（1=怪物 / 2=法术 / 3=背景 / 4=物品 / 7=专长 / 10=种族），
   写成 `"c":"monster"` 会让详情面板显示 `?monster`
 - `x[].s` 是来源代码，决定去拉哪个 `bestiary-<SOURCE>.json`；

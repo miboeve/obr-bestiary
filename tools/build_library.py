@@ -20,10 +20,10 @@ import unicodedata
 
 # (来源代码, 单文件路径, 索引起始编号)
 # 2026-12-01：奥迪尔 5 只（HOMEBREW）已按用户要求移出库，源文件挪到 archive/
+# 2026-12-09：罗德岛外勤指南（ROH）已按用户要求移出库，源文件挪到 archive/
 SOURCES = [
     ("DRAGONIX", "dragonix_monsters.json", 9002),
     ("MME1", "mme1_monsters.json", 9003),
-    ("ROH", "roh_monsters.json", 9100),
     ("COTC", "cotc_monsters.json", 9101),
     ("TOH", "toh_monsters.json", 9102),
 ]
