@@ -11,7 +11,7 @@ data/bestiary/bestiary-DRAGONIX.json           《致命住民图鉴》第一卷
 data/bestiary/bestiary-MME1.json               《怪物图鉴扩展 I》5.5e（496 只）
 data/bestiary/bestiary-COTC.json               《历史秘闻：新月之城》生物图鉴（102 只）
 data/bestiary/bestiary-TOH.json                《恐怖典籍》Tome of Horrors 2020（276 只）
-data/bestiary/bestiary-CTH5E.json              克苏鲁神话 5e · 神话怪物（94 只）
+data/bestiary/bestiary-CTH5E.json              克苏鲁神话 5e · 神话怪物（102 只）
 data/bestiary/bestiary-IK.json                 钢铁国度怪物秘典（251 只）
 dragonix_ / mme1_ / cotc_ / toh_ / cth5e_monsters.json   单文件合集
 tools/build_library.py                         重新生成索引与数据文件
@@ -20,7 +20,7 @@ archive/roh_monsters.json                      罗德岛外勤指南 303 只（�
 img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（256×256）
 ```
 
-内含 **1537 只**，六个来源：
+内含 **1545 只**，六个来源：
 
 | 来源代码 | 内容 | 数量 |
 |---|---|---|
@@ -28,7 +28,7 @@ img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（25
 | `MME1` | 《怪物图鉴扩展 I》5.5e | 496 |
 | `COTC` | 《历史秘闻：新月之城》生物图鉴 | 102 |
 | `TOH` | 《恐怖典籍》Tome of Horrors 2020 | 276 |
-| `CTH5E` | 克苏鲁神话 5e · 神话怪物图鉴 | 94 |
+| `CTH5E` | 克苏鲁神话 5e · 神话怪物图鉴 + 克苏鲁团的怪物 | 102 |
 | `IK` | 钢铁国度怪物秘典（Monsternomicon + 失落篇章） | 251 |
 
 ## 接入方式

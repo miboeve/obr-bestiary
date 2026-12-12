@@ -10291,13 +10291,77 @@
     {
       "id": 1287,
       "c": 1,
+      "n": "Dreamlands Skeleton Archer",
+      "cn": "幻梦境骷髅弓箭手",
+      "s": "CTH5E",
+      "u": "dreamlands-skeleton-archer"
+    },
+    {
+      "id": 1288,
+      "c": 1,
+      "n": "Dreamlands Skeleton Mage",
+      "cn": "幻梦境骷髅法师",
+      "s": "CTH5E",
+      "u": "dreamlands-skeleton-mage"
+    },
+    {
+      "id": 1289,
+      "c": 1,
+      "n": "Dreamlands Skeleton Warrior",
+      "cn": "幻梦境骷髅战士",
+      "s": "CTH5E",
+      "u": "dreamlands-skeleton-warrior"
+    },
+    {
+      "id": 1290,
+      "c": 1,
+      "n": "Eldritch Host Allosaurus",
+      "cn": "诡异宿主异特龙",
+      "s": "CTH5E",
+      "u": "eldritch-host-allosaurus"
+    },
+    {
+      "id": 1291,
+      "c": 1,
+      "n": "Electro-Tank Ankylosaurus",
+      "cn": "电击坦克甲龙",
+      "s": "CTH5E",
+      "u": "electro-tank-ankylosaurus"
+    },
+    {
+      "id": 1292,
+      "c": 1,
+      "n": "Serpentfolk Dinosaur Rider",
+      "cn": "蛇人恐龙骑手",
+      "s": "CTH5E",
+      "u": "serpentfolk-dinosaur-rider"
+    },
+    {
+      "id": 1293,
+      "c": 1,
+      "n": "Serpentfolk Trapper",
+      "cn": "蛇人捕兽手",
+      "s": "CTH5E",
+      "u": "serpentfolk-trapper"
+    },
+    {
+      "id": 1294,
+      "c": 1,
+      "n": "Serpentfolk Warrior",
+      "cn": "蛇人战士",
+      "s": "CTH5E",
+      "u": "serpentfolk-warrior"
+    },
+    {
+      "id": 1295,
+      "c": 1,
       "n": "Dhunian Archon",
       "cn": "杜尼娅执政官",
       "s": "IK",
       "u": "dhunian-archon"
     },
     {
-      "id": 1288,
+      "id": 1296,
       "c": 1,
       "n": "Menite Archon",
       "cn": "曼诺斯执政官",
@@ -10305,7 +10369,7 @@
       "u": "menite-archon"
     },
     {
-      "id": 1289,
+      "id": 1297,
       "c": 1,
       "n": "Morrowan Archon",
       "cn": "莫柔执政官",
@@ -10313,7 +10377,7 @@
       "u": "morrowan-archon"
     },
     {
-      "id": 1290,
+      "id": 1298,
       "c": 1,
       "n": "Primal Archon",
       "cn": "原初执政官",
@@ -10321,7 +10385,7 @@
       "u": "primal-archon"
     },
     {
-      "id": 1291,
+      "id": 1299,
       "c": 1,
       "n": "Thamarite Archon",
       "cn": "莎玛执政官",
@@ -10329,7 +10393,7 @@
       "u": "thamarite-archon"
     },
     {
-      "id": 1292,
+      "id": 1300,
       "c": 1,
       "n": "Void Archon",
       "cn": "虚空执政官",
@@ -10337,7 +10401,7 @@
       "u": "void-archon"
     },
     {
-      "id": 1293,
+      "id": 1301,
       "c": 1,
       "n": "Common Argus",
       "cn": "普通阿格斯",
@@ -10345,7 +10409,7 @@
       "u": "common-argus"
     },
     {
-      "id": 1294,
+      "id": 1302,
       "c": 1,
       "n": "Winter Argus",
       "cn": "雪地阿格斯",
@@ -10353,7 +10417,7 @@
       "u": "winter-argus"
     },
     {
-      "id": 1295,
+      "id": 1303,
       "c": 1,
       "n": "Bog Trog",
       "cn": "沼泽族",
@@ -10361,7 +10425,7 @@
       "u": "bog-trog"
     },
     {
-      "id": 1296,
+      "id": 1304,
       "c": 1,
       "n": "Bog Trog Trawler",
       "cn": "沼泽族拖网手",
@@ -10369,7 +10433,7 @@
       "u": "bog-trog-trawler"
     },
     {
-      "id": 1297,
+      "id": 1305,
       "c": 1,
       "n": "Bog Trog Mist Speaker",
       "cn": "沼泽族雾语者",
@@ -10377,7 +10441,7 @@
       "u": "bog-trog-mist-speaker"
     },
     {
-      "id": 1298,
+      "id": 1306,
       "c": 1,
       "n": "Boneswarm",
       "cn": "骨群",
@@ -10385,7 +10449,7 @@
       "u": "boneswarm"
     },
     {
-      "id": 1299,
+      "id": 1307,
       "c": 1,
       "n": "Burrow-Mawg",
       "cn": "掘地魔口",
@@ -10393,7 +10457,7 @@
       "u": "burrow-mawg"
     },
     {
-      "id": 1300,
+      "id": 1308,
       "c": 1,
       "n": "Swarm of Buzzard Beetles",
       "cn": "秃鹫甲虫集群",
@@ -10401,7 +10465,7 @@
       "u": "swarm-of-buzzard-beetles"
     },
     {
-      "id": 1301,
+      "id": 1309,
       "c": 1,
       "n": "Cataphract Beetle",
       "cn": "甲骑甲虫",
@@ -10409,7 +10473,7 @@
       "u": "cataphract-beetle"
     },
     {
-      "id": 1302,
+      "id": 1310,
       "c": 1,
       "n": "Cephalyx Cognifex",
       "cn": "塞法利克斯知核者",
@@ -10417,7 +10481,7 @@
       "u": "cephalyx-cognifex"
     },
     {
-      "id": 1303,
+      "id": 1311,
       "c": 1,
       "n": "Cephalyx Drudge",
       "cn": "塞法利克斯苦工",
@@ -10425,7 +10489,7 @@
       "u": "cephalyx-drudge"
     },
     {
-      "id": 1304,
+      "id": 1312,
       "c": 1,
       "n": "Cephalyx Slaver",
       "cn": "塞法利克斯奴役者",
@@ -10433,7 +10497,7 @@
       "u": "cephalyx-slaver"
     },
     {
-      "id": 1305,
+      "id": 1313,
       "c": 1,
       "n": "Subduer",
       "cn": "塞法利克斯镇压者",
@@ -10441,7 +10505,7 @@
       "u": "subduer"
     },
     {
-      "id": 1306,
+      "id": 1314,
       "c": 1,
       "n": "Warden",
       "cn": "塞法利克斯看守者",
@@ -10449,7 +10513,7 @@
       "u": "warden"
     },
     {
-      "id": 1307,
+      "id": 1315,
       "c": 1,
       "n": "Wrecker",
       "cn": "塞法利克斯破坏者",
@@ -10457,7 +10521,7 @@
       "u": "wrecker"
     },
     {
-      "id": 1308,
+      "id": 1316,
       "c": 1,
       "n": "Croak Hunter",
       "cn": "呱呱猎手",
@@ -10465,7 +10529,7 @@
       "u": "croak-hunter"
     },
     {
-      "id": 1309,
+      "id": 1317,
       "c": 1,
       "n": "Croak Sorcerer",
       "cn": "呱呱术士",
@@ -10473,7 +10537,7 @@
       "u": "croak-sorcerer"
     },
     {
-      "id": 1310,
+      "id": 1318,
       "c": 1,
       "n": "Crypt Spider",
       "cn": "墓穴蜘蛛",
@@ -10481,7 +10545,7 @@
       "u": "crypt-spider"
     },
     {
-      "id": 1311,
+      "id": 1319,
       "c": 1,
       "n": "Deathbound Revenant",
       "cn": "死缚亡魂",
@@ -10489,7 +10553,7 @@
       "u": "deathbound-revenant"
     },
     {
-      "id": 1312,
+      "id": 1320,
       "c": 1,
       "n": "Deathjack",
       "cn": "死亡杰克",
@@ -10497,7 +10561,7 @@
       "u": "deathjack"
     },
     {
-      "id": 1313,
+      "id": 1321,
       "c": 1,
       "n": "Deathless",
       "cn": "不死卫",
@@ -10505,7 +10569,7 @@
       "u": "deathless"
     },
     {
-      "id": 1314,
+      "id": 1322,
       "c": 1,
       "n": "Devil Rat",
       "cn": "魔鬼鼠",
@@ -10513,7 +10577,7 @@
       "u": "devil-rat"
     },
     {
-      "id": 1315,
+      "id": 1323,
       "c": 1,
       "n": "Swarm of Devil Rats",
       "cn": "魔鬼鼠集群",
@@ -10521,7 +10585,7 @@
       "u": "swarm-of-devil-rats"
     },
     {
-      "id": 1316,
+      "id": 1324,
       "c": 1,
       "n": "Putrid Devil Rat",
       "cn": "腐臭魔鬼鼠",
@@ -10529,7 +10593,7 @@
       "u": "putrid-devil-rat"
     },
     {
-      "id": 1317,
+      "id": 1325,
       "c": 1,
       "n": "Devil Rat Matriarch",
       "cn": "魔鬼鼠主母",
@@ -10537,7 +10601,7 @@
       "u": "devil-rat-matriarch"
     },
     {
-      "id": 1318,
+      "id": 1326,
       "c": 1,
       "n": "Dracodile",
       "cn": "龙鳄",
@@ -10545,7 +10609,7 @@
       "u": "dracodile"
     },
     {
-      "id": 1319,
+      "id": 1327,
       "c": 1,
       "n": "Dragonspawn",
       "cn": "龙裔孽生体",
@@ -10553,7 +10617,7 @@
       "u": "dragonspawn"
     },
     {
-      "id": 1320,
+      "id": 1328,
       "c": 1,
       "n": "Dragonspawn, Lesser",
       "cn": "次级龙裔孽生体",
@@ -10561,7 +10625,7 @@
       "u": "dragonspawn-lesser"
     },
     {
-      "id": 1321,
+      "id": 1329,
       "c": 1,
       "n": "Deep Drake",
       "cn": "深渊龙兽",
@@ -10569,7 +10633,7 @@
       "u": "deep-drake"
     },
     {
-      "id": 1322,
+      "id": 1330,
       "c": 1,
       "n": "Fog Drake",
       "cn": "雾龙兽",
@@ -10577,7 +10641,7 @@
       "u": "fog-drake"
     },
     {
-      "id": 1323,
+      "id": 1331,
       "c": 1,
       "n": "Frost Drake",
       "cn": "霜龙兽",
@@ -10585,7 +10649,7 @@
       "u": "frost-drake"
     },
     {
-      "id": 1324,
+      "id": 1332,
       "c": 1,
       "n": "Sea Drake",
       "cn": "海龙兽",
@@ -10593,7 +10657,7 @@
       "u": "sea-drake"
     },
     {
-      "id": 1325,
+      "id": 1333,
       "c": 1,
       "n": "Dread",
       "cn": "恐惧魔",
@@ -10601,7 +10665,7 @@
       "u": "dread"
     },
     {
-      "id": 1326,
+      "id": 1334,
       "c": 1,
       "n": "Dregg",
       "cn": "德雷格",
@@ -10609,7 +10673,7 @@
       "u": "dregg"
     },
     {
-      "id": 1327,
+      "id": 1335,
       "c": 1,
       "n": "Dregg Pain Monger",
       "cn": "德雷格施痛者",
@@ -10617,7 +10681,7 @@
       "u": "dregg-pain-monger"
     },
     {
-      "id": 1328,
+      "id": 1336,
       "c": 1,
       "n": "Dune Prowler",
       "cn": "沙丘潜行者",
@@ -10625,7 +10689,7 @@
       "u": "dune-prowler"
     },
     {
-      "id": 1329,
+      "id": 1337,
       "c": 1,
       "n": "Duskwolf",
       "cn": "暮狼",
@@ -10633,7 +10697,7 @@
       "u": "duskwolf"
     },
     {
-      "id": 1330,
+      "id": 1338,
       "c": 1,
       "n": "Eldritch",
       "cn": "妖灵",
@@ -10641,7 +10705,7 @@
       "u": "eldritch"
     },
     {
-      "id": 1331,
+      "id": 1339,
       "c": 1,
       "n": "Sythyss Mercenary Veteran",
       "cn": "西提斯佣兵老兵",
@@ -10649,7 +10713,7 @@
       "u": "sythyss-mercenary-veteran"
     },
     {
-      "id": 1332,
+      "id": 1340,
       "c": 1,
       "n": "Entombed",
       "cn": "殉葬者",
@@ -10657,7 +10721,7 @@
       "u": "entombed"
     },
     {
-      "id": 1333,
+      "id": 1341,
       "c": 1,
       "n": "Excruciator",
       "cn": "拷问者",
@@ -10665,7 +10729,7 @@
       "u": "excruciator"
     },
     {
-      "id": 1334,
+      "id": 1342,
       "c": 1,
       "n": "Farrow",
       "cn": "法罗",
@@ -10673,7 +10737,7 @@
       "u": "farrow"
     },
     {
-      "id": 1335,
+      "id": 1343,
       "c": 1,
       "n": "Farrow Shaman",
       "cn": "法罗萨满",
@@ -10681,7 +10745,7 @@
       "u": "farrow-shaman"
     },
     {
-      "id": 1336,
+      "id": 1344,
       "c": 1,
       "n": "Farrow Warlord",
       "cn": "法罗军阀",
@@ -10689,7 +10753,7 @@
       "u": "farrow-warlord"
     },
     {
-      "id": 1337,
+      "id": 1345,
       "c": 1,
       "n": "Farrow Brute",
       "cn": "法罗蛮兵",
@@ -10697,7 +10761,7 @@
       "u": "farrow-brute"
     },
     {
-      "id": 1338,
+      "id": 1346,
       "c": 1,
       "n": "Giant Farrow",
       "cn": "巨型法罗",
@@ -10705,7 +10769,7 @@
       "u": "giant-farrow"
     },
     {
-      "id": 1339,
+      "id": 1347,
       "c": 1,
       "n": "Feralgeist",
       "cn": "野性幽魂",
@@ -10713,7 +10777,7 @@
       "u": "feralgeist"
     },
     {
-      "id": 1340,
+      "id": 1348,
       "c": 1,
       "n": "Gatorman",
       "cn": "鳄鱼人",
@@ -10721,7 +10785,7 @@
       "u": "gatorman"
     },
     {
-      "id": 1341,
+      "id": 1349,
       "c": 1,
       "n": "Gatorman Bokor",
       "cn": "鳄鱼人博科尔",
@@ -10729,7 +10793,7 @@
       "u": "gatorman-bokor"
     },
     {
-      "id": 1342,
+      "id": 1350,
       "c": 1,
       "n": "Gatorman Husk",
       "cn": "鳄鱼人空壳",
@@ -10737,7 +10801,7 @@
       "u": "gatorman-husk"
     },
     {
-      "id": 1343,
+      "id": 1351,
       "c": 1,
       "n": "Gatorman Soul Slave",
       "cn": "鳄鱼人灵魂奴隶",
@@ -10745,7 +10809,7 @@
       "u": "gatorman-soul-slave"
     },
     {
-      "id": 1344,
+      "id": 1352,
       "c": 1,
       "n": "Gorax",
       "cn": "格拉克斯",
@@ -10753,7 +10817,7 @@
       "u": "gorax"
     },
     {
-      "id": 1345,
+      "id": 1353,
       "c": 1,
       "n": "Scarsfell Griffon",
       "cn": "利爪格里芬",
@@ -10761,7 +10825,7 @@
       "u": "scarsfell-griffon"
     },
     {
-      "id": 1346,
+      "id": 1354,
       "c": 1,
       "n": "Boatman",
       "cn": "船夫",
@@ -10769,7 +10833,7 @@
       "u": "boatman"
     },
     {
-      "id": 1347,
+      "id": 1355,
       "c": 1,
       "n": "Cask Imp",
       "cn": "酒桶小鬼",
@@ -10777,7 +10841,7 @@
       "u": "cask-imp"
     },
     {
-      "id": 1348,
+      "id": 1356,
       "c": 1,
       "n": "Dread Rot",
       "cn": "怖腐怪",
@@ -10785,7 +10849,7 @@
       "u": "dread-rot"
     },
     {
-      "id": 1349,
+      "id": 1357,
       "c": 1,
       "n": "Glimmer Imp",
       "cn": "微光小鬼",
@@ -10793,7 +10857,7 @@
       "u": "glimmer-imp"
     },
     {
-      "id": 1350,
+      "id": 1358,
       "c": 1,
       "n": "Gremlin",
       "cn": "小精怪",
@@ -10801,7 +10865,7 @@
       "u": "gremlin"
     },
     {
-      "id": 1351,
+      "id": 1359,
       "c": 1,
       "n": "Hollowman",
       "cn": "空心人",
@@ -10809,7 +10873,7 @@
       "u": "hollowman"
     },
     {
-      "id": 1352,
+      "id": 1360,
       "c": 1,
       "n": "Murder Crow",
       "cn": "杀人鸦",
@@ -10817,7 +10881,7 @@
       "u": "murder-crow-2"
     },
     {
-      "id": 1353,
+      "id": 1361,
       "c": 1,
       "n": "Trapperkin",
       "cn": "捕人怪",
@@ -10825,7 +10889,7 @@
       "u": "trapperkin"
     },
     {
-      "id": 1354,
+      "id": 1362,
       "c": 1,
       "n": "暮光姐妹（海德伦） Twilight Sisters (Heidrun)",
       "cn": "暮光姐妹（海德伦） Twilight Sisters (Heidrun)",
@@ -10833,7 +10897,7 @@
       "u": "暮光姐妹-海德伦-twilight-sisters-heidrun"
     },
     {
-      "id": 1355,
+      "id": 1363,
       "c": 1,
       "n": "暮光姐妹（阿格萝娜） Twilight Sisters (Agrona)",
       "cn": "暮光姐妹（阿格萝娜） Twilight Sisters (Agrona)",
@@ -10841,7 +10905,7 @@
       "u": "暮光姐妹-阿格萝娜-twilight-sisters-agrona"
     },
     {
-      "id": 1356,
+      "id": 1364,
       "c": 1,
       "n": "Witchwood",
       "cn": "女巫树",
@@ -10849,7 +10913,7 @@
       "u": "witchwood"
     },
     {
-      "id": 1357,
+      "id": 1365,
       "c": 1,
       "n": "Frightmare",
       "cn": "惊骇梦魔",
@@ -10857,7 +10921,7 @@
       "u": "frightmare"
     },
     {
-      "id": 1358,
+      "id": 1366,
       "c": 1,
       "n": "Gorehound",
       "cn": "噬血猎犬",
@@ -10865,7 +10929,7 @@
       "u": "gorehound"
     },
     {
-      "id": 1359,
+      "id": 1367,
       "c": 1,
       "n": "Rattler",
       "cn": "响尾链魔",
@@ -10873,7 +10937,7 @@
       "u": "rattler"
     },
     {
-      "id": 1360,
+      "id": 1368,
       "c": 1,
       "n": "Moans",
       "cn": "剥皮哀叹 Skin &",
@@ -10881,7 +10945,7 @@
       "u": "moans"
     },
     {
-      "id": 1361,
+      "id": 1369,
       "c": 1,
       "n": "Slaughterhouse",
       "cn": "杀戮房",
@@ -10889,7 +10953,7 @@
       "u": "slaughterhouse"
     },
     {
-      "id": 1362,
+      "id": 1370,
       "c": 1,
       "n": "Hollowed",
       "cn": "空壳者",
@@ -10897,7 +10961,7 @@
       "u": "hollowed"
     },
     {
-      "id": 1363,
+      "id": 1371,
       "c": 1,
       "n": "Hornbeak Trask",
       "cn": "角喙特拉斯克",
@@ -10905,7 +10969,7 @@
       "u": "hornbeak-trask"
     },
     {
-      "id": 1364,
+      "id": 1372,
       "c": 1,
       "n": "Hull Grinder",
       "cn": "碎船怪",
@@ -10913,7 +10977,7 @@
       "u": "hull-grinder"
     },
     {
-      "id": 1365,
+      "id": 1373,
       "c": 1,
       "n": "Curator",
       "cn": "看护者",
@@ -10921,7 +10985,7 @@
       "u": "curator"
     },
     {
-      "id": 1366,
+      "id": 1374,
       "c": 1,
       "n": "Desolator",
       "cn": "荒芜者",
@@ -10929,7 +10993,7 @@
       "u": "desolator"
     },
     {
-      "id": 1367,
+      "id": 1375,
       "c": 1,
       "n": "Foreboder",
       "cn": "预兆者",
@@ -10937,7 +11001,7 @@
       "u": "foreboder"
     },
     {
-      "id": 1368,
+      "id": 1376,
       "c": 1,
       "n": "Griever",
       "cn": "悲恸者",
@@ -10945,7 +11009,7 @@
       "u": "griever"
     },
     {
-      "id": 1369,
+      "id": 1377,
       "c": 1,
       "n": "Howler",
       "cn": "嚎叫者",
@@ -10953,7 +11017,7 @@
       "u": "howler"
     },
     {
-      "id": 1370,
+      "id": 1378,
       "c": 1,
       "n": "Lamenter",
       "cn": "哀悼者",
@@ -10961,7 +11025,7 @@
       "u": "lamenter"
     },
     {
-      "id": 1371,
+      "id": 1379,
       "c": 1,
       "n": "Shrieker",
       "cn": "尖啸者",
@@ -10969,7 +11033,7 @@
       "u": "shrieker"
     },
     {
-      "id": 1372,
+      "id": 1380,
       "c": 1,
       "n": "Soul Stalker",
       "cn": "灵魂潜猎者",
@@ -10977,7 +11041,7 @@
       "u": "soul-stalker"
     },
     {
-      "id": 1373,
+      "id": 1381,
       "c": 1,
       "n": "Umbral Reaver",
       "cn": "幽影劫掠者",
@@ -10985,7 +11049,7 @@
       "u": "umbral-reaver"
     },
     {
-      "id": 1374,
+      "id": 1382,
       "c": 1,
       "n": "Iron Lich",
       "cn": "铁巫妖",
@@ -10993,7 +11057,7 @@
       "u": "iron-lich"
     },
     {
-      "id": 1375,
+      "id": 1383,
       "c": 1,
       "n": "Iron Maiden",
       "cn": "铁处女",
@@ -11001,7 +11065,7 @@
       "u": "iron-maiden"
     },
     {
-      "id": 1376,
+      "id": 1384,
       "c": 1,
       "n": "Junker Hulk",
       "cn": "废铁巨汉",
@@ -11009,7 +11073,7 @@
       "u": "junker-hulk"
     },
     {
-      "id": 1377,
+      "id": 1385,
       "c": 1,
       "n": "Lord of the Feast",
       "cn": "盛宴之主",
@@ -11017,7 +11081,7 @@
       "u": "lord-of-the-feast"
     },
     {
-      "id": 1378,
+      "id": 1386,
       "c": 1,
       "n": "Machine Wraith",
       "cn": "机械幽灵",
@@ -11025,7 +11089,7 @@
       "u": "machine-wraith"
     },
     {
-      "id": 1379,
+      "id": 1387,
       "c": 1,
       "n": "Mechanithrall",
       "cn": "机械奴仆",
@@ -11033,7 +11097,7 @@
       "u": "mechanithrall"
     },
     {
-      "id": 1380,
+      "id": 1388,
       "c": 1,
       "n": "Bile Thrall",
       "cn": "胆汁奴仆",
@@ -11041,7 +11105,7 @@
       "u": "bile-thrall"
     },
     {
-      "id": 1381,
+      "id": 1389,
       "c": 1,
       "n": "Bloat Thrall",
       "cn": "臃肿奴仆",
@@ -11049,7 +11113,7 @@
       "u": "bloat-thrall"
     },
     {
-      "id": 1382,
+      "id": 1390,
       "c": 1,
       "n": "Brute Thrall",
       "cn": "蛮兽奴仆",
@@ -11057,7 +11121,7 @@
       "u": "brute-thrall"
     },
     {
-      "id": 1383,
+      "id": 1391,
       "c": 1,
       "n": "Soulhunter",
       "cn": "猎魂者",
@@ -11065,7 +11129,7 @@
       "u": "soulhunter"
     },
     {
-      "id": 1384,
+      "id": 1392,
       "c": 1,
       "n": "Pistol Wraith",
       "cn": "手枪幽灵",
@@ -11073,7 +11137,7 @@
       "u": "pistol-wraith"
     },
     {
-      "id": 1385,
+      "id": 1393,
       "c": 1,
       "n": "Raevhan Buffalo",
       "cn": "雷凡水牛",
@@ -11081,7 +11145,7 @@
       "u": "raevhan-buffalo"
     },
     {
-      "id": 1386,
+      "id": 1394,
       "c": 1,
       "n": "Razorbat Swarm",
       "cn": "剃刀蝠集群",
@@ -11089,7 +11153,7 @@
       "u": "razorbat-swarm"
     },
     {
-      "id": 1387,
+      "id": 1395,
       "c": 1,
       "n": "Riven",
       "cn": "裂魂者",
@@ -11097,7 +11161,7 @@
       "u": "riven"
     },
     {
-      "id": 1388,
+      "id": 1396,
       "c": 1,
       "n": "Saqu",
       "cn": "萨克",
@@ -11105,7 +11169,7 @@
       "u": "saqu"
     },
     {
-      "id": 1389,
+      "id": 1397,
       "c": 1,
       "n": "Satyr",
       "cn": "萨特",
@@ -11113,7 +11177,7 @@
       "u": "satyr"
     },
     {
-      "id": 1390,
+      "id": 1398,
       "c": 1,
       "n": "Scylla Flock",
       "cn": "斯库拉鸟群",
@@ -11121,7 +11185,7 @@
       "u": "scylla-flock"
     },
     {
-      "id": 1391,
+      "id": 1399,
       "c": 1,
       "n": "Sepulchral Lurker",
       "cn": "墓穴潜伏者",
@@ -11129,7 +11193,7 @@
       "u": "sepulchral-lurker"
     },
     {
-      "id": 1392,
+      "id": 1400,
       "c": 1,
       "n": "Skigg",
       "cn": "斯奇格",
@@ -11137,7 +11201,7 @@
       "u": "skigg"
     },
     {
-      "id": 1393,
+      "id": 1401,
       "c": 1,
       "n": "Spine Ripper",
       "cn": "撕脊兽",
@@ -11145,7 +11209,7 @@
       "u": "spine-ripper"
     },
     {
-      "id": 1394,
+      "id": 1402,
       "c": 1,
       "n": "Light Laborjack",
       "cn": "轻型劳工机甲",
@@ -11153,7 +11217,7 @@
       "u": "light-laborjack"
     },
     {
-      "id": 1395,
+      "id": 1403,
       "c": 1,
       "n": "Heavy Laborjack",
       "cn": "重型劳工机甲",
@@ -11161,7 +11225,7 @@
       "u": "heavy-laborjack"
     },
     {
-      "id": 1396,
+      "id": 1404,
       "c": 1,
       "n": "Mercenary Light Warjack",
       "cn": "佣兵轻型战斗机甲",
@@ -11169,7 +11233,7 @@
       "u": "mercenary-light-warjack"
     },
     {
-      "id": 1397,
+      "id": 1405,
       "c": 1,
       "n": "Black Tatzylwurm",
       "cn": "黑塔兹蠕虫",
@@ -11177,7 +11241,7 @@
       "u": "black-tatzylwurm"
     },
     {
-      "id": 1398,
+      "id": 1406,
       "c": 1,
       "n": "Painted Tatzylwurm",
       "cn": "彩绘塔兹蠕虫",
@@ -11185,7 +11249,7 @@
       "u": "painted-tatzylwurm"
     },
     {
-      "id": 1399,
+      "id": 1407,
       "c": 1,
       "n": "Pale Tatzylwurm",
       "cn": "苍白塔兹蠕虫",
@@ -11193,7 +11257,7 @@
       "u": "pale-tatzylwurm"
     },
     {
-      "id": 1400,
+      "id": 1408,
       "c": 1,
       "n": "Tatzylwurm Viper",
       "cn": "毒蛇塔兹蠕虫",
@@ -11201,7 +11265,7 @@
       "u": "tatzylwurm-viper"
     },
     {
-      "id": 1401,
+      "id": 1409,
       "c": 1,
       "n": "Thornwood Mauler",
       "cn": "荆棘森林重击兽",
@@ -11209,7 +11273,7 @@
       "u": "thornwood-mauler"
     },
     {
-      "id": 1402,
+      "id": 1410,
       "c": 1,
       "n": "Risen Thrall",
       "cn": "复生奴仆",
@@ -11217,7 +11281,7 @@
       "u": "risen-thrall"
     },
     {
-      "id": 1403,
+      "id": 1411,
       "c": 1,
       "n": "Thrall Warrior",
       "cn": "奴仆战士",
@@ -11225,7 +11289,7 @@
       "u": "thrall-warrior"
     },
     {
-      "id": 1404,
+      "id": 1412,
       "c": 1,
       "n": "Thrullg",
       "cn": "苏格兽",
@@ -11233,7 +11297,7 @@
       "u": "thrullg"
     },
     {
-      "id": 1405,
+      "id": 1413,
       "c": 1,
       "n": "Totem Hunter",
       "cn": "图腾猎手",
@@ -11241,7 +11305,7 @@
       "u": "totem-hunter"
     },
     {
-      "id": 1406,
+      "id": 1414,
       "c": 1,
       "n": "Common Troll",
       "cn": "普通巨魔",
@@ -11249,7 +11313,7 @@
       "u": "common-troll"
     },
     {
-      "id": 1407,
+      "id": 1415,
       "c": 1,
       "n": "Dire Troll",
       "cn": "恐怖巨魔",
@@ -11257,7 +11321,7 @@
       "u": "dire-troll"
     },
     {
-      "id": 1408,
+      "id": 1416,
       "c": 1,
       "n": "Night Troll",
       "cn": "夜幕巨魔",
@@ -11265,7 +11329,7 @@
       "u": "night-troll"
     },
     {
-      "id": 1409,
+      "id": 1417,
       "c": 1,
       "n": "Pyre Troll",
       "cn": "喷火巨魔",
@@ -11273,7 +11337,7 @@
       "u": "pyre-troll"
     },
     {
-      "id": 1410,
+      "id": 1418,
       "c": 1,
       "n": "Slag Troll",
       "cn": "毒渣巨魔",
@@ -11281,7 +11345,7 @@
       "u": "slag-troll"
     },
     {
-      "id": 1411,
+      "id": 1419,
       "c": 1,
       "n": "Swamp Troll",
       "cn": "沼泽巨魔",
@@ -11289,7 +11353,7 @@
       "u": "swamp-troll"
     },
     {
-      "id": 1412,
+      "id": 1420,
       "c": 1,
       "n": "Winter Troll",
       "cn": "寒冬巨魔",
@@ -11297,7 +11361,7 @@
       "u": "winter-troll"
     },
     {
-      "id": 1413,
+      "id": 1421,
       "c": 1,
       "n": "Vektiss",
       "cn": "维克提斯",
@@ -11305,7 +11369,7 @@
       "u": "vektiss"
     },
     {
-      "id": 1414,
+      "id": 1422,
       "c": 1,
       "n": "Feral Warpwolf",
       "cn": "狂野次元狼",
@@ -11313,7 +11377,7 @@
       "u": "feral-warpwolf"
     },
     {
-      "id": 1415,
+      "id": 1423,
       "c": 1,
       "n": "Widow Bear",
       "cn": "寡妇熊",
@@ -11321,7 +11385,7 @@
       "u": "widow-bear"
     },
     {
-      "id": 1416,
+      "id": 1424,
       "c": 1,
       "n": "Wold Guardian",
       "cn": "林野守护者",
@@ -11329,7 +11393,7 @@
       "u": "wold-guardian"
     },
     {
-      "id": 1417,
+      "id": 1425,
       "c": 1,
       "n": "Woldwarden",
       "cn": "林野看守者",
@@ -11337,7 +11401,7 @@
       "u": "woldwarden"
     },
     {
-      "id": 1418,
+      "id": 1426,
       "c": 1,
       "n": "Woldwatcher",
       "cn": "林野守望者",
@@ -11345,7 +11409,7 @@
       "u": "woldwatcher"
     },
     {
-      "id": 1419,
+      "id": 1427,
       "c": 1,
       "n": "Wold Wight",
       "cn": "林野尸鬼",
@@ -11353,7 +11417,7 @@
       "u": "wold-wight"
     },
     {
-      "id": 1420,
+      "id": 1428,
       "c": 1,
       "n": "Woldwyrd",
       "cn": "林野石卫",
@@ -11361,7 +11425,7 @@
       "u": "woldwyrd"
     },
     {
-      "id": 1421,
+      "id": 1429,
       "c": 1,
       "n": "Death Archon",
       "cn": "死亡执政官",
@@ -11369,7 +11433,7 @@
       "u": "death-archon"
     },
     {
-      "id": 1422,
+      "id": 1430,
       "c": 1,
       "n": "Defiled Archon",
       "cn": "亵渎执政官",
@@ -11377,7 +11441,7 @@
       "u": "defiled-archon"
     },
     {
-      "id": 1423,
+      "id": 1431,
       "c": 1,
       "n": "Argus Moonhound",
       "cn": "月犬阿格斯",
@@ -11385,7 +11449,7 @@
       "u": "argus-moonhound"
     },
     {
-      "id": 1424,
+      "id": 1432,
       "c": 1,
       "n": "Blackhide",
       "cn": "黑皮兽",
@@ -11393,7 +11457,7 @@
       "u": "blackhide"
     },
     {
-      "id": 1425,
+      "id": 1433,
       "c": 1,
       "n": "Bog Constrictor",
       "cn": "沼泽绞蟒",
@@ -11401,7 +11465,7 @@
       "u": "bog-constrictor"
     },
     {
-      "id": 1426,
+      "id": 1434,
       "c": 1,
       "n": "Bog Gulper",
       "cn": "沼泽吞噬者",
@@ -11409,7 +11473,7 @@
       "u": "bog-gulper"
     },
     {
-      "id": 1427,
+      "id": 1435,
       "c": 1,
       "n": "Bog Trog Big Fish",
       "cn": "沼泽族「大鱼」",
@@ -11417,7 +11481,7 @@
       "u": "bog-trog-big-fish"
     },
     {
-      "id": 1428,
+      "id": 1436,
       "c": 1,
       "n": "Bog Trog Dartfisher",
       "cn": "沼泽族掷镖渔手",
@@ -11425,7 +11489,7 @@
       "u": "bog-trog-dartfisher"
     },
     {
-      "id": 1429,
+      "id": 1437,
       "c": 1,
       "n": "Bog Trog Guard",
       "cn": "沼泽族守卫",
@@ -11433,7 +11497,7 @@
       "u": "bog-trog-guard"
     },
     {
-      "id": 1430,
+      "id": 1438,
       "c": 1,
       "n": "Bone Shaker",
       "cn": "震骨怪",
@@ -11441,7 +11505,7 @@
       "u": "bone-shaker"
     },
     {
-      "id": 1431,
+      "id": 1439,
       "c": 1,
       "n": "Cane Leech",
       "cn": "蔗蛭",
@@ -11449,7 +11513,7 @@
       "u": "cane-leech"
     },
     {
-      "id": 1432,
+      "id": 1440,
       "c": 1,
       "n": "Cavewort",
       "cn": "洞穴草",
@@ -11457,7 +11521,7 @@
       "u": "cavewort"
     },
     {
-      "id": 1433,
+      "id": 1441,
       "c": 1,
       "n": "Croak Raider",
       "cn": "呱呱掠袭者",
@@ -11465,7 +11529,7 @@
       "u": "croak-raider"
     },
     {
-      "id": 1434,
+      "id": 1442,
       "c": 1,
       "n": "Croak Trapper",
       "cn": "呱呱设陷者",
@@ -11473,7 +11537,7 @@
       "u": "croak-trapper"
     },
     {
-      "id": 1435,
+      "id": 1443,
       "c": 1,
       "n": "Croak Underchief",
       "cn": "呱呱副酋长",
@@ -11481,7 +11545,7 @@
       "u": "croak-underchief"
     },
     {
-      "id": 1436,
+      "id": 1444,
       "c": 1,
       "n": "Disembodied",
       "cn": "离体者",
@@ -11489,7 +11553,7 @@
       "u": "disembodied"
     },
     {
-      "id": 1437,
+      "id": 1445,
       "c": 1,
       "n": "Dragon Fish",
       "cn": "龙鱼",
@@ -11497,7 +11561,7 @@
       "u": "dragon-fish"
     },
     {
-      "id": 1438,
+      "id": 1446,
       "c": 1,
       "n": "Swarm of Dragon Fish",
       "cn": "龙鱼集群",
@@ -11505,7 +11569,7 @@
       "u": "swarm-of-dragon-fish"
     },
     {
-      "id": 1439,
+      "id": 1447,
       "c": 1,
       "n": "Farrow Battle Boar",
       "cn": "格斗野猪",
@@ -11513,7 +11577,7 @@
       "u": "farrow-battle-boar"
     },
     {
-      "id": 1440,
+      "id": 1448,
       "c": 1,
       "n": "Farrow Warlock",
       "cn": "法罗战巫",
@@ -11521,7 +11585,7 @@
       "u": "farrow-warlock"
     },
     {
-      "id": 1441,
+      "id": 1449,
       "c": 1,
       "n": "Farrow Road Hog",
       "cn": "路霸野猪",
@@ -11529,7 +11593,7 @@
       "u": "farrow-road-hog"
     },
     {
-      "id": 1442,
+      "id": 1450,
       "c": 1,
       "n": "Farrow Splatter Boar",
       "cn": "喷溅野猪",
@@ -11537,7 +11601,7 @@
       "u": "farrow-splatter-boar"
     },
     {
-      "id": 1443,
+      "id": 1451,
       "c": 1,
       "n": "Farrow War Hog",
       "cn": "战猪",
@@ -11545,7 +11609,7 @@
       "u": "farrow-war-hog"
     },
     {
-      "id": 1444,
+      "id": 1452,
       "c": 1,
       "n": "Gallows Tree",
       "cn": "绞刑树",
@@ -11553,7 +11617,7 @@
       "u": "gallows-tree"
     },
     {
-      "id": 1445,
+      "id": 1453,
       "c": 1,
       "n": "Gatorfolk Spirit Eater",
       "cn": "鳄民噬灵者",
@@ -11561,7 +11625,7 @@
       "u": "gatorfolk-spirit-eater"
     },
     {
-      "id": 1446,
+      "id": 1454,
       "c": 1,
       "n": "Gatorfolk Trophy Hunter",
       "cn": "鳄民战利猎手",
@@ -11569,7 +11633,7 @@
       "u": "gatorfolk-trophy-hunter"
     },
     {
-      "id": 1447,
+      "id": 1455,
       "c": 1,
       "n": "Gatorfolk Vault Protector",
       "cn": "鳄民墓库守护者",
@@ -11577,7 +11641,7 @@
       "u": "gatorfolk-vault-protector"
     },
     {
-      "id": 1448,
+      "id": 1456,
       "c": 1,
       "n": "Gorol",
       "cn": "戈罗尔",
@@ -11585,7 +11649,7 @@
       "u": "gorol"
     },
     {
-      "id": 1449,
+      "id": 1457,
       "c": 1,
       "n": "Gorol Alpha",
       "cn": "戈罗尔头兽",
@@ -11593,7 +11657,7 @@
       "u": "gorol-alpha"
     },
     {
-      "id": 1450,
+      "id": 1458,
       "c": 1,
       "n": "Ikoskit",
       "cn": "伊科斯奇特",
@@ -11601,7 +11665,7 @@
       "u": "ikoskit"
     },
     {
-      "id": 1451,
+      "id": 1459,
       "c": 1,
       "n": "Ironback",
       "cn": "铁背兽",
@@ -11609,7 +11673,7 @@
       "u": "ironback"
     },
     {
-      "id": 1452,
+      "id": 1460,
       "c": 1,
       "n": "Lemax",
       "cn": "莱马克斯",
@@ -11617,7 +11681,7 @@
       "u": "lemax"
     },
     {
-      "id": 1453,
+      "id": 1461,
       "c": 1,
       "n": "Lethean",
       "cn": "勒忒安",
@@ -11625,7 +11689,7 @@
       "u": "lethean"
     },
     {
-      "id": 1454,
+      "id": 1462,
       "c": 1,
       "n": "Lethean Chieftain",
       "cn": "勒忒安酋长",
@@ -11633,7 +11697,7 @@
       "u": "lethean-chieftain"
     },
     {
-      "id": 1455,
+      "id": 1463,
       "c": 1,
       "n": "Lethean Mystic",
       "cn": "勒忒安秘术师",
@@ -11641,7 +11705,7 @@
       "u": "lethean-mystic"
     },
     {
-      "id": 1456,
+      "id": 1464,
       "c": 1,
       "n": "Pureblood Warpwolf",
       "cn": "纯种次元狼",
@@ -11649,7 +11713,7 @@
       "u": "pureblood-warpwolf"
     },
     {
-      "id": 1457,
+      "id": 1465,
       "c": 1,
       "n": "Screecher",
       "cn": "尖啸兽",
@@ -11657,7 +11721,7 @@
       "u": "screecher"
     },
     {
-      "id": 1458,
+      "id": 1466,
       "c": 1,
       "n": "Shagmar",
       "cn": "沙格玛",
@@ -11665,7 +11729,7 @@
       "u": "shagmar"
     },
     {
-      "id": 1459,
+      "id": 1467,
       "c": 1,
       "n": "Snapper",
       "cn": "咬人龟",
@@ -11673,7 +11737,7 @@
       "u": "snapper"
     },
     {
-      "id": 1460,
+      "id": 1468,
       "c": 1,
       "n": "Swamp Gobber Chieftain",
       "cn": "沼泽地精酋长",
@@ -11681,7 +11745,7 @@
       "u": "swamp-gobber-chieftain"
     },
     {
-      "id": 1461,
+      "id": 1469,
       "c": 1,
       "n": "Swamp Gobber Fumigator",
       "cn": "沼泽地精熏蒸者",
@@ -11689,7 +11753,7 @@
       "u": "swamp-gobber-fumigator"
     },
     {
-      "id": 1462,
+      "id": 1470,
       "c": 1,
       "n": "Swamp Gobber Plunderer",
       "cn": "沼泽地精劫掠者",
@@ -11697,7 +11761,7 @@
       "u": "swamp-gobber-plunderer"
     },
     {
-      "id": 1463,
+      "id": 1471,
       "c": 1,
       "n": "Swamp Horror",
       "cn": "沼泽恐魔",
@@ -11705,7 +11769,7 @@
       "u": "swamp-horror"
     },
     {
-      "id": 1464,
+      "id": 1472,
       "c": 1,
       "n": "Swamp Spirit",
       "cn": "沼泽精魂",
@@ -11713,7 +11777,7 @@
       "u": "swamp-spirit"
     },
     {
-      "id": 1465,
+      "id": 1473,
       "c": 1,
       "n": "Coral Tatzylwurm",
       "cn": "珊瑚塔兹蠕虫",
@@ -11721,7 +11785,7 @@
       "u": "coral-tatzylwurm"
     },
     {
-      "id": 1466,
+      "id": 1474,
       "c": 1,
       "n": "Feathered Tatzylwurm",
       "cn": "羽饰塔兹蠕虫",
@@ -11729,7 +11793,7 @@
       "u": "feathered-tatzylwurm"
     },
     {
-      "id": 1467,
+      "id": 1475,
       "c": 1,
       "n": "Deepborn Dire Troll",
       "cn": "深裔恐怖巨魔",
@@ -11737,7 +11801,7 @@
       "u": "deepborn-dire-troll"
     },
     {
-      "id": 1468,
+      "id": 1476,
       "c": 1,
       "n": "Earthborn Dire Troll",
       "cn": "地生恐怖巨魔",
@@ -11745,7 +11809,7 @@
       "u": "earthborn-dire-troll"
     },
     {
-      "id": 1469,
+      "id": 1477,
       "c": 1,
       "n": "Troll Glacier King",
       "cn": "冰川之王",
@@ -11753,7 +11817,7 @@
       "u": "troll-glacier-king"
     },
     {
-      "id": 1470,
+      "id": 1478,
       "c": 1,
       "n": "Troll Mountain King",
       "cn": "山王",
@@ -11761,7 +11825,7 @@
       "u": "troll-mountain-king"
     },
     {
-      "id": 1471,
+      "id": 1479,
       "c": 1,
       "n": "Northern Dire Troll",
       "cn": "北境恐怖巨魔",
@@ -11769,7 +11833,7 @@
       "u": "northern-dire-troll"
     },
     {
-      "id": 1472,
+      "id": 1480,
       "c": 1,
       "n": "Painted Troll",
       "cn": "彩绘巨魔",
@@ -11777,7 +11841,7 @@
       "u": "painted-troll"
     },
     {
-      "id": 1473,
+      "id": 1481,
       "c": 1,
       "n": "Reef Troll",
       "cn": "礁石巨魔",
@@ -11785,7 +11849,7 @@
       "u": "reef-troll"
     },
     {
-      "id": 1474,
+      "id": 1482,
       "c": 1,
       "n": "Troll Sea King",
       "cn": "海王",
@@ -11793,7 +11857,7 @@
       "u": "troll-sea-king"
     },
     {
-      "id": 1475,
+      "id": 1483,
       "c": 1,
       "n": "Tunnel Terror",
       "cn": "隧道恐魔",
@@ -11801,7 +11865,7 @@
       "u": "tunnel-terror"
     },
     {
-      "id": 1476,
+      "id": 1484,
       "c": 1,
       "n": "Urthek",
       "cn": "乌尔塞克",
@@ -11809,7 +11873,7 @@
       "u": "urthek"
     },
     {
-      "id": 1477,
+      "id": 1485,
       "c": 1,
       "n": "Void Leech",
       "cn": "虚空蛭",
@@ -11817,7 +11881,7 @@
       "u": "void-leech"
     },
     {
-      "id": 1478,
+      "id": 1486,
       "c": 1,
       "n": "Warpborn Skinwalker",
       "cn": "次元裔化形者",
@@ -11825,7 +11889,7 @@
       "u": "warpborn-skinwalker"
     },
     {
-      "id": 1479,
+      "id": 1487,
       "c": 1,
       "n": "Warpborn Skinwalker Alpha",
       "cn": "次元裔化形者头兽",
@@ -11833,7 +11897,7 @@
       "u": "warpborn-skinwalker-alpha"
     },
     {
-      "id": 1480,
+      "id": 1488,
       "c": 1,
       "n": "Woldstalker",
       "cn": "林野猎手",
@@ -11841,7 +11905,7 @@
       "u": "woldstalker"
     },
     {
-      "id": 1481,
+      "id": 1489,
       "c": 1,
       "n": "Woldwrath",
       "cn": "林野之怒",
@@ -11849,7 +11913,7 @@
       "u": "woldwrath"
     },
     {
-      "id": 1482,
+      "id": 1490,
       "c": 1,
       "n": "Wyldgeist",
       "cn": "荒野幽魂",
@@ -11857,7 +11921,7 @@
       "u": "wyldgeist"
     },
     {
-      "id": 1483,
+      "id": 1491,
       "c": 1,
       "n": "Blight Archon",
       "cn": "腐化执政官",
@@ -11865,7 +11929,7 @@
       "u": "blight-archon"
     },
     {
-      "id": 1484,
+      "id": 1492,
       "c": 1,
       "n": "Blighted Nyss Abbot",
       "cn": "腐化尼斯族修士",
@@ -11873,7 +11937,7 @@
       "u": "blighted-nyss-abbot"
     },
     {
-      "id": 1485,
+      "id": 1493,
       "c": 1,
       "n": "Blighted Nyss Champion",
       "cn": "腐化尼斯族冠军斗士",
@@ -11881,7 +11945,7 @@
       "u": "blighted-nyss-champion"
     },
     {
-      "id": 1486,
+      "id": 1494,
       "c": 1,
       "n": "Blighted Nyss Hex Hunter",
       "cn": "腐化尼斯族咒猎者",
@@ -11889,7 +11953,7 @@
       "u": "blighted-nyss-hex-hunter"
     },
     {
-      "id": 1487,
+      "id": 1495,
       "c": 1,
       "n": "Blighted Nyss Ice Witch",
       "cn": "腐化尼斯族冰女巫",
@@ -11897,7 +11961,7 @@
       "u": "blighted-nyss-ice-witch"
     },
     {
-      "id": 1488,
+      "id": 1496,
       "c": 1,
       "n": "Blighted Nyss Legionnaire",
       "cn": "腐化尼斯族军团士兵",
@@ -11905,7 +11969,7 @@
       "u": "blighted-nyss-legionnaire"
     },
     {
-      "id": 1489,
+      "id": 1497,
       "c": 1,
       "n": "Blighted Nyss Spell Martyr",
       "cn": "腐化尼斯族法术殉道者",
@@ -11913,7 +11977,7 @@
       "u": "blighted-nyss-spell-martyr"
     },
     {
-      "id": 1490,
+      "id": 1498,
       "c": 1,
       "n": "Blighted Nyss Raptor",
       "cn": "腐化尼斯族掠袭者",
@@ -11921,7 +11985,7 @@
       "u": "blighted-nyss-raptor"
     },
     {
-      "id": 1491,
+      "id": 1499,
       "c": 1,
       "n": "Blighted Ulk",
       "cn": "腐化尼斯族乌尔克",
@@ -11929,7 +11993,7 @@
       "u": "blighted-ulk"
     },
     {
-      "id": 1492,
+      "id": 1500,
       "c": 1,
       "n": "Blighted Nyss Shepherd",
       "cn": "腐化尼斯族牧者",
@@ -11937,7 +12001,7 @@
       "u": "blighted-nyss-shepherd"
     },
     {
-      "id": 1493,
+      "id": 1501,
       "c": 1,
       "n": "Blighted Nyss Soldier",
       "cn": "腐化尼斯族士兵",
@@ -11945,7 +12009,7 @@
       "u": "blighted-nyss-soldier"
     },
     {
-      "id": 1494,
+      "id": 1502,
       "c": 1,
       "n": "Blighted Nyss Warlock",
       "cn": "腐化尼斯族战巫",
@@ -11953,7 +12017,7 @@
       "u": "blighted-nyss-warlock"
     },
     {
-      "id": 1495,
+      "id": 1503,
       "c": 1,
       "n": "Blighted Nyss Warlord",
       "cn": "腐化尼斯族战争领主",
@@ -11961,7 +12025,7 @@
       "u": "blighted-nyss-warlord"
     },
     {
-      "id": 1496,
+      "id": 1504,
       "c": 1,
       "n": "Chosen of Everblight",
       "cn": "腐化食人魔·恒荒选民",
@@ -11969,7 +12033,7 @@
       "u": "chosen-of-everblight"
     },
     {
-      "id": 1497,
+      "id": 1505,
       "c": 1,
       "n": "Blighted Ogrun Warmonger",
       "cn": "腐化食人魔好战者",
@@ -11977,7 +12041,7 @@
       "u": "blighted-ogrun-warmonger"
     },
     {
-      "id": 1498,
+      "id": 1506,
       "c": 1,
       "n": "War Chief",
       "cn": "好战者战争酋长",
@@ -11985,7 +12049,7 @@
       "u": "war-chief"
     },
     {
-      "id": 1499,
+      "id": 1507,
       "c": 1,
       "n": "Blighted Ogrun Warspear",
       "cn": "腐化食人魔战矛兵",
@@ -11993,7 +12057,7 @@
       "u": "blighted-ogrun-warspear"
     },
     {
-      "id": 1500,
+      "id": 1508,
       "c": 1,
       "n": "Warspear Chieftain",
       "cn": "战矛酋长",
@@ -12001,7 +12065,7 @@
       "u": "warspear-chieftain"
     },
     {
-      "id": 1501,
+      "id": 1509,
       "c": 1,
       "n": "Blighted Rotwing",
       "cn": "腐化翼兽",
@@ -12009,7 +12073,7 @@
       "u": "blighted-rotwing"
     },
     {
-      "id": 1502,
+      "id": 1510,
       "c": 1,
       "n": "Forsaken",
       "cn": "遗弃者",
@@ -12017,7 +12081,7 @@
       "u": "forsaken"
     },
     {
-      "id": 1503,
+      "id": 1511,
       "c": 1,
       "n": "Grotesque",
       "cn": "怪诞魔",
@@ -12025,7 +12089,7 @@
       "u": "grotesque"
     },
     {
-      "id": 1504,
+      "id": 1512,
       "c": 1,
       "n": "Grotesque Assassin",
       "cn": "怪诞魔刺客",
@@ -12033,7 +12097,7 @@
       "u": "grotesque-assassin"
     },
     {
-      "id": 1505,
+      "id": 1513,
       "c": 1,
       "n": "Grotesque Banshee",
       "cn": "怪诞魔报丧女妖",
@@ -12041,7 +12105,7 @@
       "u": "grotesque-banshee"
     },
     {
-      "id": 1506,
+      "id": 1514,
       "c": 1,
       "n": "Hellion",
       "cn": "邪翼兽",
@@ -12049,7 +12113,7 @@
       "u": "hellion"
     },
     {
-      "id": 1507,
+      "id": 1515,
       "c": 1,
       "n": "Hellmouth",
       "cn": "地狱巨口",
@@ -12057,7 +12121,7 @@
       "u": "hellmouth"
     },
     {
-      "id": 1508,
+      "id": 1516,
       "c": 1,
       "n": "Incubus",
       "cn": "梦魔",
@@ -12065,7 +12129,7 @@
       "u": "incubus"
     },
     {
-      "id": 1509,
+      "id": 1517,
       "c": 1,
       "n": "Strider Blightblade",
       "cn": "逐风者腐刃",
@@ -12073,7 +12137,7 @@
       "u": "strider-blightblade"
     },
     {
-      "id": 1510,
+      "id": 1518,
       "c": 1,
       "n": "Strider Deathstalker",
       "cn": "逐风者死亡潜行者",
@@ -12081,7 +12145,7 @@
       "u": "strider-deathstalker"
     },
     {
-      "id": 1511,
+      "id": 1519,
       "c": 1,
       "n": "Strider Scout",
       "cn": "逐风者斥候",
@@ -12089,7 +12153,7 @@
       "u": "strider-scout"
     },
     {
-      "id": 1512,
+      "id": 1520,
       "c": 1,
       "n": "Succubus",
       "cn": "魅魔",
@@ -12097,7 +12161,7 @@
       "u": "succubus"
     },
     {
-      "id": 1513,
+      "id": 1521,
       "c": 1,
       "n": "Virtue",
       "cn": "卓越龙裔",
@@ -12105,7 +12169,7 @@
       "u": "virtue"
     },
     {
-      "id": 1514,
+      "id": 1522,
       "c": 1,
       "n": "Virtue Champion",
       "cn": "卓越龙裔冠军",
@@ -12113,7 +12177,7 @@
       "u": "virtue-champion"
     },
     {
-      "id": 1515,
+      "id": 1523,
       "c": 1,
       "n": "Afflictor",
       "cn": "折磨者",
@@ -12121,7 +12185,7 @@
       "u": "afflictor"
     },
     {
-      "id": 1516,
+      "id": 1524,
       "c": 1,
       "n": "Angelius",
       "cn": "天使龙",
@@ -12129,7 +12193,7 @@
       "u": "angelius"
     },
     {
-      "id": 1517,
+      "id": 1525,
       "c": 1,
       "n": "Archangel",
       "cn": "大天使",
@@ -12137,7 +12201,7 @@
       "u": "archangel"
     },
     {
-      "id": 1518,
+      "id": 1526,
       "c": 1,
       "n": "Blightbringer",
       "cn": "腐疫使者",
@@ -12145,7 +12209,7 @@
       "u": "blightbringer"
     },
     {
-      "id": 1519,
+      "id": 1527,
       "c": 1,
       "n": "Blight Wasp",
       "cn": "腐化蜂群",
@@ -12153,7 +12217,7 @@
       "u": "blight-wasp"
     },
     {
-      "id": 1520,
+      "id": 1528,
       "c": 1,
       "n": "Carnivean",
       "cn": "掠食龙",
@@ -12161,7 +12225,7 @@
       "u": "carnivean"
     },
     {
-      "id": 1521,
+      "id": 1529,
       "c": 1,
       "n": "Harrier",
       "cn": "猎手",
@@ -12169,7 +12233,7 @@
       "u": "harrier"
     },
     {
-      "id": 1522,
+      "id": 1530,
       "c": 1,
       "n": "Hydrix Heavy",
       "cn": "海德瑞克斯",
@@ -12177,7 +12241,7 @@
       "u": "hydrix-heavy"
     },
     {
-      "id": 1523,
+      "id": 1531,
       "c": 1,
       "n": "Vypex",
       "cn": "维佩克斯",
@@ -12185,7 +12249,7 @@
       "u": "vypex"
     },
     {
-      "id": 1524,
+      "id": 1532,
       "c": 1,
       "n": "Naga Nightlurker",
       "cn": "娜迦夜潜伏者",
@@ -12193,7 +12257,7 @@
       "u": "naga-nightlurker"
     },
     {
-      "id": 1525,
+      "id": 1533,
       "c": 1,
       "n": "Nephilim Bloodseer",
       "cn": "涅法利姆血视者",
@@ -12201,7 +12265,7 @@
       "u": "nephilim-bloodseer"
     },
     {
-      "id": 1526,
+      "id": 1534,
       "c": 1,
       "n": "Nephilim Bolt Thrower",
       "cn": "涅法利姆投枪手",
@@ -12209,7 +12273,7 @@
       "u": "nephilim-bolt-thrower"
     },
     {
-      "id": 1527,
+      "id": 1535,
       "c": 1,
       "n": "Nephilim Protector",
       "cn": "涅法利姆护卫者",
@@ -12217,7 +12281,7 @@
       "u": "nephilim-protector"
     },
     {
-      "id": 1528,
+      "id": 1536,
       "c": 1,
       "n": "Nephilim Soldier",
       "cn": "涅法利姆士兵",
@@ -12225,7 +12289,7 @@
       "u": "nephilim-soldier"
     },
     {
-      "id": 1529,
+      "id": 1537,
       "c": 1,
       "n": "Neraph",
       "cn": "涅拉芬",
@@ -12233,7 +12297,7 @@
       "u": "neraph"
     },
     {
-      "id": 1530,
+      "id": 1538,
       "c": 1,
       "n": "Raek",
       "cn": "掠食兽",
@@ -12241,7 +12305,7 @@
       "u": "raek"
     },
     {
-      "id": 1531,
+      "id": 1539,
       "c": 1,
       "n": "Ravagore",
       "cn": "灾祸龙",
@@ -12249,7 +12313,7 @@
       "u": "ravagore"
     },
     {
-      "id": 1532,
+      "id": 1540,
       "c": 1,
       "n": "Scythean",
       "cn": "镰刀龙",
@@ -12257,7 +12321,7 @@
       "u": "scythean"
     },
     {
-      "id": 1533,
+      "id": 1541,
       "c": 1,
       "n": "Seraph",
       "cn": "塞拉芬",
@@ -12265,7 +12329,7 @@
       "u": "seraph"
     },
     {
-      "id": 1534,
+      "id": 1542,
       "c": 1,
       "n": "Shredder",
       "cn": "撕裂兽",
@@ -12273,7 +12337,7 @@
       "u": "shredder"
     },
     {
-      "id": 1535,
+      "id": 1543,
       "c": 1,
       "n": "Stinger",
       "cn": "毒刺兽",
@@ -12281,7 +12345,7 @@
       "u": "stinger"
     },
     {
-      "id": 1536,
+      "id": 1544,
       "c": 1,
       "n": "Teraph",
       "cn": "泰拉芬",
@@ -12289,7 +12353,7 @@
       "u": "teraph"
     },
     {
-      "id": 1537,
+      "id": 1545,
       "c": 1,
       "n": "Throne of Everblight",
       "cn": "恒荒王座",
