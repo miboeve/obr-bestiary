@@ -27,6 +27,7 @@ SOURCES = [
     ("COTC", "cotc_monsters.json", 9101),
     ("TOH", "toh_monsters.json", 9102),
     ("CTH5E", "cth5e_monsters.json", 9103),
+    ("IK", "ik_monsters.json", 9104),
 ]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
