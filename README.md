@@ -15,6 +15,8 @@ data/bestiary/bestiary-CTH5E.json              克苏鲁神话 5e · 神话怪�
 data/bestiary/bestiary-IK.json                 钢铁国度怪物秘典（251 只）
 dragonix_ / mme1_ / cotc_ / toh_ / cth5e_monsters.json   单文件合集
 tools/build_library.py                         重新生成索引与数据文件
+tools/render_index.mjs                         生成离线全量查询页（../怪物图鉴-全量查询.html）
+tools/vendor/                                  statblock.js / i18n.js / style.css（与插件同源渲染器）
 archive/uldur_bosses.json                      奥迪尔首领 5 只（已移出库，仅留底）
 archive/roh_monsters.json                      罗德岛外勤指南 303 只（已移出库，仅留底）
 img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（256×256）
@@ -30,6 +32,17 @@ img/tokens/<SOURCE>/<slug>.webp                68 只怪物的 token 立绘（25
 | `TOH` | 《恐怖典籍》Tome of Horrors 2020 | 276 |
 | `CTH5E` | 克苏鲁神话 5e · 神话怪物图鉴 + 克苏鲁团的怪物 | 102 |
 | `IK` | 钢铁国度怪物秘典（Monsternomicon + 失落篇章） | 251 |
+
+## 离线查询页
+
+`怪物图鉴-全量查询.html` —— 单文件、双击即开、不联网也能用。内嵌全部怪物数据与插件同源渲染器，
+支持中文名/英文名搜索（空格分隔多条件）、按来源勾选、按 CR 区间筛选，列表分页加载。
+
+数据更新后重新生成：
+
+```bash
+node tools/render_index.mjs
+```
 
 ## 接入方式
 
