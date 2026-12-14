@@ -9635,26 +9635,26 @@
     {
       "id": 1205,
       "c": 1,
-      "n": "黑山羊幼崽幼年体 Adolescent Dark Young",
-      "cn": "黑山羊幼崽幼年体 Adolescent Dark Young",
+      "n": "Adolescent Dark Young",
+      "cn": "黑山羊幼崽幼年体",
       "s": "CTH5E",
-      "u": "黑山羊幼崽幼年体-adolescent-dark-young"
+      "u": "adolescent-dark-young"
     },
     {
       "id": 1206,
       "c": 1,
-      "n": "黑山羊幼崽成熟体 Adult Dark Young",
-      "cn": "黑山羊幼崽成熟体 Adult Dark Young",
+      "n": "Adult Dark Young",
+      "cn": "黑山羊幼崽成熟体",
       "s": "CTH5E",
-      "u": "黑山羊幼崽成熟体-adult-dark-young"
+      "u": "adult-dark-young"
     },
     {
       "id": 1207,
       "c": 1,
-      "n": "黑山羊幼崽完全体 Mature Dark Young",
-      "cn": "黑山羊幼崽完全体 Mature Dark Young",
+      "n": "Mature Dark Young",
+      "cn": "黑山羊幼崽完全体",
       "s": "CTH5E",
-      "u": "黑山羊幼崽完全体-mature-dark-young"
+      "u": "mature-dark-young"
     },
     {
       "id": 1208,
@@ -9907,26 +9907,26 @@
     {
       "id": 1239,
       "c": 1,
-      "n": "米·戈斥候Mi-go Scout",
-      "cn": "米·戈斥候Mi-go Scout",
+      "n": "Mi-go Scout",
+      "cn": "米·戈斥候",
       "s": "CTH5E",
-      "u": "米-戈斥候mi-go-scout"
+      "u": "mi-go-scout"
     },
     {
       "id": 1240,
       "c": 1,
-      "n": "米·戈战士Mi-go Warrior",
-      "cn": "米·戈战士Mi-go Warrior",
+      "n": "Mi-go Warrior",
+      "cn": "米·戈战士",
       "s": "CTH5E",
-      "u": "米-戈战士mi-go-warrior"
+      "u": "mi-go-warrior"
     },
     {
       "id": 1241,
       "c": 1,
-      "n": "米·戈次元行者 Mi-go Dimension Walker",
-      "cn": "米·戈次元行者 Mi-go Dimension Walker",
+      "n": "Mi-go Dimension Walker",
+      "cn": "米·戈次元行者",
       "s": "CTH5E",
-      "u": "米-戈次元行者-mi-go-dimension-walker"
+      "u": "mi-go-dimension-walker"
     },
     {
       "id": 1242,
@@ -10035,10 +10035,10 @@
     {
       "id": 1255,
       "c": 1,
-      "n": "莎布·尼古拉丝的高阶祭司 High Priest of Shub-Niggurath",
-      "cn": "莎布·尼古拉丝的高阶祭司 High Priest of Shub-Niggurath",
+      "n": "High Priest of Shub-Niggurath",
+      "cn": "莎布·尼古拉丝的高阶祭司",
       "s": "CTH5E",
-      "u": "莎布-尼古拉丝的高阶祭司-high-priest-of-shub-niggurath"
+      "u": "high-priest-of-shub-niggurath"
     },
     {
       "id": 1256,
@@ -10235,10 +10235,10 @@
     {
       "id": 1280,
       "c": 1,
-      "n": "未来伊斯人Future Yithian",
-      "cn": "未来伊斯人Future Yithian",
+      "n": "Future Yithian",
+      "cn": "未来伊斯人",
       "s": "CTH5E",
-      "u": "未来伊斯人future-yithian"
+      "u": "future-yithian"
     },
     {
       "id": 1281,
@@ -10939,10 +10939,10 @@
     {
       "id": 1368,
       "c": 1,
-      "n": "Moans",
-      "cn": "剥皮哀叹 Skin &",
+      "n": "Skin & Moans",
+      "cn": "剥皮哀叹",
       "s": "IK",
-      "u": "moans"
+      "u": "skin-moans"
     },
     {
       "id": 1369,
